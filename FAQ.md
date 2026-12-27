@@ -1,45 +1,22 @@
-# NCAA 2.1 questions and examples
+# NCAA 2.2 examples
 
-### May I sell a mod for a proprietary game?
+| Situation | Result under the license |
+| --- | --- |
+| I privately install unchanged mods and ask for unrelated game advice. | Section 2.4 exempts personal play from formal records. Unrelated advice without Material does not count. Using Claude to analyze mod files still violates the ban. |
+| I publish a mod pack or start editing code. | Complete ordinary checks before changing roles. Private-player relief no longer applies to that activity. |
+| A tool I used last year is acquired by Anthropic. | Earlier lawful use and completed outputs remain unaffected. Stop using the tool at actual closing, including offline old builds. Continuing to run it counts. |
+| A new upstream version used Claude. | An unaffected locked build remains eligible if the affected version or maintenance path was never adopted. Rollback after adoption does not cure exclusion. |
+| A private employee contributes independently. | Affiliation alone is insufficient. Company direction, actual benefit, use of restricted tools or missing rights can block acceptance. |
+| Another model was trained with Claude labels. | Deliberate distillation or a material contribution to learned capability counts. Incidental overlap alone does not. Independent unrelated AI training is not categorically barred. |
+| I bought art or need a proprietary game. | Document lawful acquisition for independent third-party assets and the host. Publish your original editable work and lawful changes. Commissioned work requires sufficient rights. |
+| We run an invite-only customer beta. | Publish by that point. Only controlled, isolated development testing solely for release preparation may precede publication. |
+| I want to release my signed contribution under MIT as well. | A parallel grant allowing excluded use conflicts with Section 13. Prior grants are not erased. Resolve conflicts before inclusion. |
+| A previously working archive goes offline. | Repair promptly within seven calendar days or supply a mirror. Pause new distribution without a working link. Extend availability by the interruption. |
+| A source archive never matched the binary. | No outage grace. Suspend affected activity, correct, verify and keep lawful compliance access. |
+| An attacker sends an unsolicited patch. | An unused, unadopted submission alone does not count. If planted work was adopted, contain it and follow Sections 17-18. |
+| A reviewer rejects a claim. | Disclose the adverse review and reasons for any change of reviewer. A passing report alone does not immediately restore use. |
+| A clean branch is restored. | Verified clean descendants may inherit clearance for that event. An old affected branch must establish cleanup separately. |
+| A second injection occurs. | Stop again. Expanded independent review, tested remediation and monitoring are required. Repetition alone is not an automatic denial. |
+| A licensor cannot be reached. | Use authorized representation or effective substituted service with full review, or obtain a binding ruling. Posting alone does not start the clock. |
 
-Yes, if eligible. Publish the entire covered mod, including its custom integration code and required changes. Identify the host game, independent SDKs and licensed assets with versions and lawful acquisition instructions. You need not distribute the game's source. The host exception does not waive eligibility checks.
-
-### Can I keep a dedicated backend private?
-
-No. Splitting front end and back end into separate repositories or communicating over an API does not exclude a dedicated component. An independent general service may qualify under Section 11.3. Internal production also triggers publication.
-
-### What if I only use Claude for tests or rewrite its answer?
-
-Either counts. An automatic fallback counts when actually used. A disabled option alone does not. Pause if you cannot verify a route that already handled project work.
-
-### Does every AI model trained on public data count as Claude-derived?
-
-No. Incidental overlap alone is insufficient. Claude weights, deliberate distillation and teacher-based imitation are covered. Independent unrelated training remains subject to the other terms. Delivering its results to Anthropic is not allowed.
-
-### Can an Anthropic employee contribute privately?
-
-Only in a genuinely independent capacity, with the necessary rights and no company direction or benefit. The same product bans and signed assurances apply.
-
-### What if a dependency later adopts Claude?
-
-Check the build and maintenance path actually used. An unrelated unadopted release alone does not taint a clean build. A fork continuing an excluded core implementation cannot avoid that history by calling itself a library.
-
-### Does an unsolicited malicious patch disqualify everyone?
-
-An unsolicited submission neither adopted nor used does not count. If an attacker plants restricted work through a compromised account, insider or build pipeline, stop and follow Sections 17-18. A mistake or ordinary ignorance is insufficient. A reviewer cannot restore use merely by delivering a report.
-
-### What happens if a licensor objects or cannot be reached?
-
-A timely reasoned objection blocks restoration pending resolution. Keep delivery receipts for all affected licensors. Failed delivery requires confirmed delivery and review or a binding determination. Silence by itself is never enough.
-
-### Must I identify every anonymous visitor?
-
-No. Public source access does not authorize Anthropic. Check controlled transactions and accounts, investigate credible reports and block identified prohibited routes. Publication cannot technically prevent anonymous copying.
-
-### What if I forgot a credit?
-
-Stop ordinary affected activities, correct the notice and verify eligibility. The limited compliance permission preserves existing lawful source access. It does not allow new releases or cure prohibited product use.
-
-### Can I translate or modify the license?
-
-An unofficial translation may accompany the controlling English original. A modified text must carry a different name and identifier. Earlier software grants remain separate.
+See [LICENSE](LICENSE) for the controlling conditions and [COMPLIANCE.md](COMPLIANCE.md) for evidence and timelines.

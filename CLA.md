@@ -1,29 +1,30 @@
-# NCAA 2.1 contribution agreement
+# NCAA 2.2 rights undertaking
 
-**Private record.** Sign before merging external work. Attach the exact English LICENSE or identify a fixed, accessible copy. A founding rights holder may also sign this undertaking for the identified work.
+Keep completed records private. Attach the exact English LICENSE or a fixed copy. Complete before external work is merged and before founding or internal original contributions are first published. Do not sign if existing rights conflict.
 
-| Required detail | Entry |
+| Field | Entry |
 | --- | --- |
-| Project, repository and maintainer | ____ |
-| Contributor or rights holder and contact | ____ |
-| Representative and authority, if applicable | ____ |
-| Revisions, assets or defined future submissions | ____ |
-| License version and fixed text reference | NCAA 2.1 / ____ |
-| Employer approvals, prior grants and third-party rights | ____ |
-| Origin, tools, evidence references and disclosed limitations | ____ |
+| Project, repository, maintainer and beneficiary or counterpart | ____ |
+| Signer, rights holder, contact and representative authority | ____ |
+| Role (founder, internal, external or commissioned) | ____ |
+| Files, assets, revisions or defined future submissions | ____ |
+| Exact license reference | NCAA 2.2 / ____ |
+| Employer permission, prior grants and third-party terms | ____ |
+| Tool and provenance evidence references | ____ |
 
-## Undertaking
+## Signed promise
 
-I have reviewed the attached license, including its permanent exclusions, source publication, patent, recordkeeping and cleanup requirements. I adopt Section 13.2 in full for the scope above.
+I adopt Section 13.2 of the attached NCAA 2.2 text in full for the identified work. I understand that this limits my ability to license the same contribution elsewhere.
 
-- I control the necessary rights, have obtained required employer and third-party approvals and have disclosed prior grants, third-party sources and restrictions.
-- I used no Restricted Product or restricted output in this contribution, including through contractors, rewriting, model chains or automated routing.
-- I retain my rights and grant eligible recipients direct rights under NCAA 2.1, including the applicable patent license in Section 3.
-- I will not separately authorize Anthropic, persons acting for it or excluded Projects to use this contribution. I will not arrange indirect grants or transfers to evade this commitment. Before transferring relevant rights I will require successors to assume this undertaking in writing. Existing independent grants are unaffected.
-- I will promptly report inaccuracies, cooperate with remediation and reconfirm changed provenance or authority.
+- I control the necessary rights and have disclosed approvals, sources, prior grants and restrictions. I used no Restricted Product or restricted output for this contribution.
+- I retain my rights and directly grant eligible recipients the rights in NCAA 2.2, including applicable Section 3 patent rights.
+- I will not offer, grant or arrange rights in this same contribution permitting use by Anthropic, anyone acting for it or an excluded Project. This includes permissive public releases, dual licensing, waivers, public-domain dedications and indirect grants, regardless of intent.
+- Before transferring relevant rights I will obtain written assumption of this promise. I will reconfirm changed authority or provenance, report inaccuracies and assist remediation. This promise cannot erase prior grants.
 
-Contributor or authorized representative / signature / date ____________________
+Rights holder or authorized signatory / signature / date ____
 
-Maintainer / verification scope / outcome / date ____________________
+Counterpart or beneficiary / acknowledgement where applicable / date ____
 
-Do not merge unsigned submissions or unresolved conflicts. Apply Sections 14.2 and 14.4 to private records. This form is not a copyright assignment.
+Maintainer review / scope / conflicts resolved / date ____
+
+A sole author may document a signed undertaking to eligible recipients under Section 13.4. Confirm its effectiveness locally. This form does not assign copyright. Do not merge unsigned or conflicting work. Store executed records under Sections 14.2 and 14.4.

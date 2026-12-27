@@ -1,44 +1,45 @@
-# NCAA 2.1 compliance guide
+# NCAA 2.2 compliance and incident guide
 
-Use one record per project and preserve the release history. Keep this file as a blank template. Store completed records privately.
+Private players under Section 2.4 do not maintain these files. Other participants should keep completed records private and publish only the release summary. Use Sections 14.2 and 14.4 for all evidence.
 
-## Before ordinary use and on change
+## Release record
 
-- Project, release, revision, date, reviewer and commercial compliance contact ____
-- Predecessors, continuity evidence, business transfers, control and delivery parties ____
-- Direct and transitive builds, lockfiles, patches, actual services and maintenance routes ____
-- Models, providers, fallback settings, verified routes and evidence references ____
-- Contributor signatures, authority, prior grants and dependency compatibility ____
-- Host and asset exclusions, independent utility, terms and acquisition steps ____
-- Public source URL, exact revision, rebuild check, credits and notices ____
-- Eligibility finding, unresolved questions, actions and next review ____
+- Project, revision, date, reviewer, compliance contact, eligibility decision ____
+- Predecessors, branches, ownership, effective acquisition times and delivery parties ____
+- Actual direct and indirect dependency builds, maintenance and supplier changes ____
+- Models, teacher data, provider attestations, permitted routes and fallback checks ____
+- Founder, internal and external undertakings, authority, prior grants and conflicts ____
+- Original work, commissioned assets, independent exclusions and lawful acquisition ____
+- Controlled tests, first production or beta date, revision mapping and archive URL ____
+- Successful anonymous download, extraction, build check, notices and changes ____
+- Evidence of notice and acceptance where applicable, redaction and access controls ____
+- Last use, distribution, service, grant reliance, holds and retention dates ____
 
-Repeat on the events in Section 14.1. Stop affected use if qualification cannot be verified. Investigate credible reports promptly without collecting unrelated personal data.
+Recheck on changes under 14.1. Do not collect visitor identities for public source downloads. Withhold private data, not lawful public attribution.
 
-## Public release summary
+## Public summary
 
-Publish only after checking the facts. Do not publish private logs, signatures or unredacted incident files.
+> Project and version ____ / review date ____ / contact ____
+> We checked project history, contributions, dependencies, model routes, control and delivery. Eligibility finding ____ / verified exception, baseline and effective date if applicable ____
+> License ____ / source and revision ____ / credits and changes ____
 
-> Project and version ____ · Review date ____ · Contact ____
-> We reviewed project history, contributions, actual dependencies, model routes, control and delivery arrangements. Our eligibility finding is ____. Verified exception, affected clean revisions and effective date, if any ____.
-> Source and revision ____ · License ____ · Changes and credits ____
+## Clocks
 
-## Deadlines
-
-| Record or action | Requirement |
+| Subject | Rule |
 | --- | --- |
-| Source for each release | Keep available throughout use, distribution or service and three years after the last activity. Apply Sections 16-17 during suspension or withdrawal. |
-| Operating evidence | Three years after last use. |
-| Core declarations, grants and provenance | Six years from the later event in Section 14.2. |
-| Request for relevant evidence | Reply within 30 calendar days of receipt unless extended in writing. |
-| Injection objection window | 30 calendar days from the last confirmed delivery of a passing independent report. |
+| Source | Throughout activity plus three years from the last use, distribution or service for that version. Add downtime once. |
+| Unexpected outage of previously compliant source | Repair promptly within seven calendar days of discovery. Stop new distribution while access is broken. No grace for missing, obstructed or mismatched source. |
+| Operating evidence | Three years from the last use, distribution or service of that release. |
+| Core declarations, grants and provenance | Six years from the latest relevant reliance or activity across all covered releases. Recalculate if reliance resumes. |
+| Evidence request | Respond within 30 calendar days of receipt unless extended in writing. |
+| Objections | Allow 30 calendar days beginning the day after the last confirmed delivery of a passing report. Restart for material changes. |
 
-Respect dispute holds and mandatory earlier deletion. Use redaction, secure inspection or verifiable independent attestations across every review.
+Preserve evidence during disputes, anticipated disputes, investigations and holds. Mandatory earlier deletion prevails. Keep lawful redacted proof where possible.
 
-## Incident decision record
+## Incident checklist
 
-1. **Verify and contain.** Record the report, affected releases, chronology and scope. Suspend uncertain use. For a confirmed event stop production, isolate evidence, notify affected parties and withdraw prohibited releases.
-2. **Classify.** Record whether this is a curable breach, unresolved provenance, permanent exclusion or suspected malicious injection. During a curable suspension maintain lawful source and notices for existing releases under Section 16.3. Never continue an offending release to meet a hosting deadline.
-3. **Clean up.** Record controlled copies, dependencies, caches, builds, data and model updates. Note external requests, isolated backups and technical or legal limits. Protect evidence.
-4. **Review an injection claim.** Map evidence to every condition in Section 18.1. Record trusted rebuilds, cleaned revisions, reviewer credentials, independence disclosures, noncontingent fees and signed findings. Keep a secure delivery log for each affected licensor.
-5. **Resolve objections.** Record dates, specific grounds, resolution and binding decisions. Do not restart during review. A missed delivery or unresolved objection blocks ordinary restoration. Document the basis, scope and effective date under Section 18.6. Recheck downstream projects separately.
+1. **Uncertainty or procedural failure.** Pause affected use under Section 16.2. Maintain compliant existing source unless Section 16.3 requires limited withdrawal. Resolve evidence gaps before resuming.
+2. **Prohibited event.** Stop affected operations immediately. Isolate, preserve, notify and withdraw under Section 17. Record external takedown requests and inaccessible backups. Use independent custody when access is barred. No excluded actor may inspect Material under a cleanup pretext.
+3. **Injection claim.** Compile a timeline, affected branches, clean rebuild evidence, control tests, all earlier findings and changes of reviewer. Check each Section 18.1 condition. Record repeat incidents, added safeguards and monitoring.
+4. **Review.** Obtain independence disclosures, noncontingent fees, credentials and a signed report. Log every affected licensor, authorized representative, secure evidence route, receipt, objection and resolution. If delivery fails follow Sections 18.5 and 19.4.
+5. **Decision.** Keep production stopped pending a passing report and the Section 18.6 decision. Record the effective date, restored baseline, descendant checks and unresolved forks. A new incident requires fresh review.

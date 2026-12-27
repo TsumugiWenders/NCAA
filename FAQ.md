@@ -1,10 +1,10 @@
-# NCAA 2.2 examples
+# NCAA 2.3 examples
 
 | Situation | Result under the license |
 | --- | --- |
 | I privately install unchanged mods and ask for unrelated game advice. | Section 2.4 exempts personal play from formal records. Unrelated advice without Material does not count. Using Claude to analyze mod files still violates the ban. |
 | I publish a mod pack or start editing code. | Complete ordinary checks before changing roles. Private-player relief no longer applies to that activity. |
-| A tool I used last year is acquired by Anthropic. | Earlier lawful use and completed outputs remain unaffected. Stop using the tool at actual closing, including offline old builds. Continuing to run it counts. |
+| A tool I used last year is acquired by Anthropic. | Earlier lawful use alone does not disqualify you. At actual closing, stop running even offline builds and stop relying on earlier outputs, including embedded generated code. Isolate and independently replace affected work before continuing. Later removal does not cure continued prohibited use. |
 | A new upstream version used Claude. | An unaffected locked build remains eligible if the affected version or maintenance path was never adopted. Rollback after adoption does not cure exclusion. |
 | A private employee contributes independently. | Affiliation alone is insufficient. Company direction, actual benefit, use of restricted tools or missing rights can block acceptance. |
 | Another model was trained with Claude labels. | Deliberate distillation or a material contribution to learned capability counts. Incidental overlap alone does not. Independent unrelated AI training is not categorically barred. |
@@ -18,5 +18,17 @@
 | A clean branch is restored. | Verified clean descendants may inherit clearance for that event. An old affected branch must establish cleanup separately. |
 | A second injection occurs. | Stop again. Expanded independent review, tested remediation and monitoring are required. Repetition alone is not an automatic denial. |
 | A licensor cannot be reached. | Use authorized representation or effective substituted service with full review, or obtain a binding ruling. Posting alone does not start the clock. |
+
+## Additional boundaries
+
+| Situation | Result |
+| --- | --- |
+| A separate unchanged mod used Claude. Does installing it alongside mine merge the projects? | No. A shared game or load order alone does not merge eligibility. Check real functional dependencies separately. No exemption for public packs. |
+| Another team uses Claude on a shared platform. | No workplace-wide audit. Check whether the platform processes your Project with it or supplies results you adopt. |
+| Can I edit my own original code with Claude and then adopt NCAA? | No. Ownership does not satisfy the author commitment. Removing voluntary Claude edits does not restore eligibility. |
+| A malicious injection was removed. Must the innocent team identify and sue the attacker? | No. Limit review to the incident, cleanup, safeguards and risk. Independent review and formal clearance remain required. |
+| Can I license a port of my signed contribution separately? | Not if it preserves substantially the same protected expression and permits excluded use. Mere functional similarity is insufficient. |
+| Can Anthropic buy the copyright if it assumes the promises? | No. The signer must refuse or carve the rights out of the deal. |
+| Can I sell a general report or generated software to Anthropic later? | No. The output restriction covers later supply regardless of the original customer. Require pass-through commitments from controlled redistribution channels. |
 
 See [LICENSE](LICENSE) for the controlling conditions and [COMPLIANCE.md](COMPLIANCE.md) for evidence and timelines.

@@ -1,5 +1,14 @@
 # Release history
 
+## NCAA 2.3
+
+- Separated private co-installation from actual dependency, integration and public distribution. Limited shared-service checks to relevant work.
+- Ended use of acquired tools and their earlier outputs at effective control. Earlier lawful use by itself remains unaffected.
+- Made original-author assurances a prerequisite. Extended parallel-grant limits to substantially equivalent protected expression and prohibited copyright acquisitions by Anthropic.
+- Covered final general-purpose data and software in later deliveries and controlled redistribution agreements.
+- Limited follow-up for innocent parties after malicious injection without dispensing with verification. Aligned rights statements with disclosed cleanup and acquisition events.
+- Retained the earlier English edition at tag `NCAA-2.2`. No automatic relicensing.
+
 ## NCAA 2.2
 
 - Added a limited pre-entry review and a private-player paperwork exemption. Preserved project-wide exclusions, commercial rights and full covered source publication.

@@ -1,18 +1,20 @@
-NCAA License 2.2
-LicenseRef-NCAA-2.2
+NCAA License 2.3
+LicenseRef-NCAA-2.3
 
 IMPORTANT CONDITIONS
 
-Commercial use is allowed. Publish the entire covered source of an
-Integrated Work, even for internal production. Use of Claude or another
-Restricted Product anywhere in a Project permanently excludes it, except
-for verified malicious injection. Actual dependency versions matter.
-Section 9 governs later acquisitions. Personal players have limited
-paperwork exemptions under Section 2.4, not an exemption from the bans.
+Commercial use is allowed for eligible Projects. Publish the complete
+covered source of an Integrated Work, even for internal production. No
+author may use Claude to edit original Project code. Project-wide
+exclusion applies even to a single use of a Restricted Product. Only
+verified malicious injection has a restoration procedure. Private play has
+limited exemptions.
 
-Read Sections 2, 4-9, 11 and 13-18 before relying on this License.
-External contributions require signed assurances against parallel grants.
-This document contains the complete software license.
+Do not provide Anthropic with covered rights, Material or resulting data
+or software. After an acquisition, stop using acquired tools and their
+earlier outputs as specified in Section 9. Rights holders must sign the
+undertakings in Section 13. Read the complete terms before relying on this
+License.
 
 1. Scope and definitions
 
@@ -35,7 +37,8 @@ its cooperating front ends, back ends, modules, custom plugins and
 dedicated services, regardless of linking, process or network boundaries.
 Merely running an unchanged standalone product or passing on an unchanged
 copy does not create an Integrated Work. Section 11 defines source
-exceptions. They do not narrow the Project for eligibility purposes.
+exceptions. They do not narrow the Project for eligibility purposes. See
+2.4 for independent mods installed together.
 
 1.4 "Anthropic" means Anthropic PBC, its direct and indirect parents,
 subsidiaries, entities under common control and successors to the relevant
@@ -61,15 +64,17 @@ acting for it never qualify. This narrow permission is independent of the
 ordinary grant.
 
 2.2 Before ordinary use, confirm that You and the Project qualify under
-Sections 4-9, complete the applicable initial review under 14.1 or 2.4,
-and verify authority to meet the terms. Later duties arise at their
-specified triggers. Subject to those conditions, each Licensor grants You
-a worldwide, nonexclusive, royalty-free license for the duration of
-applicable rights to use, reproduce, adapt, translate, compile, display,
-perform, run, distribute, sell and host the Material and Integrated Works.
-Each eligible recipient receives rights directly from the relevant
-Licensors. You may not sublicense their rights, relax these terms or imply
-endorsement. No trademark rights or other unstated rights are granted.
+Sections 4-9, complete the applicable initial review under 14.1 or
+2.4-2.5, and verify authority to meet the terms. Adoption of this License
+for original work requires the author conditions in 13.4-13.6. Later
+duties arise at their specified triggers. Subject to those conditions,
+each Licensor grants You a worldwide, nonexclusive, royalty-free license
+for the duration of applicable rights to use, reproduce, adapt, translate,
+compile, display, perform, run, distribute, sell and host the Material and
+Integrated Works. Each eligible recipient receives rights directly from
+the relevant Licensors. You may not sublicense their rights, relax these
+terms or imply endorsement. No trademark rights or other unstated rights
+are granted.
 
 2.3 During suspension, exclusion or termination, only Sections 16-18
 permit limited compliance work for affected rights. These express
@@ -80,24 +85,28 @@ suspended Project.
 
 2.4 A Personal Player is an individual privately installing, configuring
 through ordinary settings or running lawfully obtained, unchanged games or
-mods for noncommercial recreation. Combining unchanged mods for private
-play alone qualifies. Do not use Restricted Products for the covered
-activity, including analysis or modification of Material. Unrelated
-gameplay advice that does not concern the covered Project or use Material
-does not count. Review notices, heed known exclusions and stop affected
-use on credible indications pending clarification. You may rely in good
-faith on release declarations absent contrary evidence. No formal
-dependency investigation, written declaration, audit file, reporting to a
-reviewer or multi-year retention under Section 14 is required. This does
-not make an excluded build eligible. Sections 4-9 still apply. Notify the
-maintainer if You discover a prohibited event. Private play alone does not
-create publication duties.
+mods for noncommercial recreation. Co-installing or loading independent
+unchanged mods in the same private game does not by itself combine them
+into one Project or Integrated Work. Merely sharing a host, load order,
+save or runtime does not transmit exclusion between independent mods.
+Apply eligibility separately to each mod and its actual dependency chain.
+A required library, actual functional dependence, code integration or
+intentional use of one mod to implement another's functions remains
+covered. A disqualified component does not become eligible by
+co-installation.
 
-2.5 Development, code changes, redistribution, public mod packs, providing
-services and business activity fall outside 2.4. Complete the ordinary
-checks before changing roles. Keep roles separate. Another person's
-private conduct does not by itself disqualify an independent upstream
-author or unrelated players.
+2.5 Personal Players must observe the core bans. Do not send Material to
+Claude. Unrelated gameplay advice not involving the covered Project or
+Material does not count. Review notices and stop affected use on credible
+warning pending clarification. Rely in good faith on release declarations
+absent contrary evidence. No formal dependency investigation, written
+declaration, audit file, reviewer reporting or multi-year recordkeeping is
+required. Private play alone creates no publication duty. Notify the
+maintainer on discovering prohibited use. Sections 4-9 still apply.
+Development, code integration, redistribution, public mod packs, services
+and business activity require ordinary checks before changing roles. A
+player's independent conduct does not itself disqualify unrelated players
+or the upstream author.
 
 2.6 Present the full terms and important conditions before recipients
 exercise licensed rights. Acceptance may be recorded by signature,
@@ -136,21 +145,23 @@ not exclude genuinely independent personal activity. All other Project and
 product restrictions still apply.
 
 4.2 Do not directly or indirectly supply Anthropic with Material, access,
-products incorporating it, services running it or results produced with it
-for delivery to Anthropic. Ordinary sales, trials, subscriptions,
-resellers, outsourcing, general-purpose hosted services and intermediaries
-are included. Check parties, effective control and intended recipients for
-transactions and access points You control. Refuse excluded orders and
-block identified prohibited access promptly.
+products incorporating it, services running it or Final Outputs under 4.5.
+This includes sales, gifts, trials, subscriptions, general-purpose
+services, resellers and contractors. Check recipients, effective control
+and intended onward delivery for transactions and access points You
+control. Refuse excluded orders and block identified prohibited access
+promptly.
 
-4.3 Nondirected public availability, including Section 11 publication, is
-not by itself targeted delivery or a grant to Anthropic. No universal
-visitor identification or registration is required. Do not design
-anonymous paths to enable excluded access. On credible notice, promptly
-investigate, preserve proportionate evidence, restrict identified routes
-within Your control and record the outcome. Do not close general public
-source access merely to screen anonymous visitors. An unidentified third
-party's unsolicited access alone does not disqualify the publisher.
+4.3 Nondirected public availability, including required Section 11
+publication, is not by itself targeted delivery or a grant to Anthropic.
+No universal visitor identification or registration is required. This does
+not permit granting Anthropic rights, arranging delivery or knowingly
+fulfilling its request. Do not design anonymous paths to enable excluded
+access. On credible notice, promptly investigate, preserve proportionate
+evidence, restrict identified routes within Your control and record the
+outcome. Do not close general public source access merely to screen
+anonymous visitors. An unidentified third party's unsolicited access alone
+does not disqualify the publisher.
 
 4.4 Benefit under this Section includes a material direct advantage
 arranged for Anthropic, such as joint development for its use, contract
@@ -159,6 +170,27 @@ exploitation of Material. Examine contractual vetoes, actual direction and
 access to shared facilities or models. Mere market effects, incidental
 benefit and passive investment alone do not suffice. Actual control
 independently triggers Section 9.
+
+4.5 "Final Outputs" are final datasets, data products, reports, generated
+software, executable builds and other deliverables produced by running or
+materially using Material. They include general-purpose results made
+before any buyer was identified, with or without protected portions of
+Material. Do not sell, license, give, export, transfer, grant access to or
+arrange delivery of these results to Anthropic, directly or through
+intermediaries, even if the original production was independent and
+lawful. A later sale is a separate act. Changing purpose, format,
+packaging or owner does not exempt the same output.
+
+4.6 For controlled deliveries of Final Outputs to intermediaries for
+redistribution, require an enforceable written undertaking against onward
+supply to Anthropic, including equivalent terms for further
+intermediaries. Decline if it cannot be obtained. On credible notice of
+diversion, stop further supply, investigate and use available contractual
+remedies. Do not authorize Anthropic under a blanket output license.
+Section 4.3 protects genuine nondirected publication, not disguised
+fulfillment. These are conditions on Your conduct, not claims of ownership
+over facts or independent work. They do not automatically bind a stranger
+without a legal basis or require NCAA licensing of every output.
 
 5. Prohibited processing and training
 
@@ -176,9 +208,10 @@ arrange a staged transfer through an apparently unrelated model or lab.
 5.3 This training restriction targets Claude and Anthropic. Training or
 evaluation for an independent, unrelated model is not prohibited solely
 because it involves AI. The other conditions still apply, including source
-release where applicable and the ban on later targeted delivery. An
-independent activity does not retroactively become a prohibited training
-arrangement solely because of an unforeseen later transaction.
+release where applicable and the prohibition on later supply of Final
+Outputs to Anthropic under 4.5-4.6. An independent activity does not
+retroactively become a prohibited training arrangement solely because of
+an unforeseen later transaction.
 
 6. Project-wide eligibility
 
@@ -192,13 +225,22 @@ verified malicious injection.
 including through personnel, vendors, contractors and automation.
 Unrelated personal activity, an unused optional feature that never
 processed Project work and an unsolicited submission neither adopted nor
-used do not count.
+used do not count. Apply 6.4 to shared services.
 
 6.3 An excluded Project may not copy, integrate, link, run, call or
 distribute Material or have it used on its behalf. You may not serve it by
 proxy through wrappers, isolated servers, APIs, hosted computing or other
 intermediaries. Obligations of an outside service user who has not
 accepted this License depend on applicable law and separate agreements.
+
+6.4 A shared system does not count solely because another team uses a
+Restricted Product there. Count actual Project processing, including
+handling Project data, performing a task for the Project or producing a
+result the Project adopts. Unrelated corporate use and incidental
+aggregate metrics not containing Project-specific information and not used
+for Project work do not count. Check relevant routes only. No
+organization-wide investigation is required solely because of shared
+infrastructure.
 
 7. Provenance, models and routing
 
@@ -228,15 +270,16 @@ settings, actual routing records or provider attestations. Recheck after
 changes. If provenance is unresolved, do not use that path or adopt its
 outputs. If the Project has already been exposed and its eligibility is
 uncertain, suspend use under Section 16 pending verification. Missing
-evidence alone is not proof of prohibited use.
+evidence alone is not proof of prohibited use. For Personal Players,
+2.4-2.5 govern the extent of review.
 
 8. Dependencies and continuation
 
-8.1 Subject to the personal review exemption in 2.4, check every depth of
-dependency against the actual versions, builds, patches and maintenance
-paths adopted. A Restricted Product used in designing, developing,
-documenting, testing, building or maintaining that version, or restricted
-outputs embodied in it, counts for the adopting Project even if unknown at
+8.1 Subject to 2.4-2.5, 6.4 and 9.3, check every depth of dependency
+against the actual versions, builds, patches and maintenance paths
+adopted. A Restricted Product used in designing, developing, documenting,
+testing, building or maintaining that version, or restricted outputs
+embodied in it, counts for the adopting Project even if unknown at
 adoption. Renumbering does not reset provenance.
 
 8.2 Activity confined to unadopted upstream versions does not taint a
@@ -256,7 +299,8 @@ descendants of a restored revision.
 independent utility, separable design, maintenance and a real release
 history. A new package name, generic API or separate company does not turn
 a continued core implementation into an independent dependency. Document
-the decision if either classification is reasonably possible.
+the decision if either classification is reasonably possible. Mere private
+co-installation under 2.4 does not require documentation.
 
 9. Changes of control
 
@@ -271,20 +315,40 @@ for the controlled recipient and affected Projects, without notice. If
 unexpected, act immediately on discovery under Section 17. A mere proposal
 without control, prohibited use or delivery does not trigger this clause.
 
-9.3 If Anthropic acquires or gains control of a formerly independent
-product or provider, the restriction on that basis starts when control
-actually takes effect. It covers continued use of acquired products,
-including old local installations, access through intermediaries and new
-calls after closing. Stop such use at closing. Earlier lawful use and
-outputs completed before closing remain unaffected, including continued
-use of those completed outputs without use of the acquired product. Do not
-treat an acquired tool or model itself as an exempt output. Prior
-independent prohibited conduct remains disqualifying. This rule does not
-override 9.2 for a Project itself acquired by Anthropic.
+9.3 When Anthropic gains actual control of a previously independent
+product or provider, the restriction begins at the effective transfer of
+control. Stop using the acquired products immediately, including old local
+installations. From that point do not use, adopt, distribute, deploy,
+maintain in service or rely on their outputs in a Project, even outputs
+completed before acquisition. This includes earlier generated code, data
+and software still embedded or operationally used. Remove, isolate or
+independently replace them before continued operation. Historical lawful
+use alone does not retroactively trigger exclusion. Continued use after
+control changes triggers 16.1 even if discovered later. This rule does not
+excuse earlier prohibited conduct or override 9.2.
 
-9.4 Recheck tool ownership on credible change notice and at material
-supplier changes. If facts are uncertain, suspend the affected path and
-follow 7.3. Late discovery does not postpone the effective date.
+9.4 Recheck ownership on credible notice and material supplier changes. If
+uncertain, suspend affected paths under 7.3. If no post-transfer
+prohibited use occurred, isolated nonoperational retention strictly for
+legal evidence, removal, replacement or verifying cleanup is not continued
+use. Withdraw affected public copies and replace them with compliant
+versions where necessary. This withdrawal overrides 11.5 only for
+incompatible copies. Follow 16.3 for remaining lawful publication and 16.5
+for limited handling. This does not reinstate a Project that continued
+using outputs after the cutoff. Personal Players need only follow 2.4-2.5
+on notice, without an independent ownership audit.
+
+9.5 Rights holders adopting Section 13 must refuse any direct or indirect
+acquisition by Anthropic of copyright in the covered work or its protected
+portions. This includes assignments, exclusive grants, nominee transfers,
+asset transactions and arrangements conferring equivalent ownership or
+control. No assumption of duties makes such a transfer permitted. Check
+beneficial acquirers and reserve the rights from prohibited transactions
+or decline the transaction. Promptly notify affected parties if an
+involuntary transfer is threatened or occurs, oppose it by lawful means
+available and isolate access. This License grants Anthropic no rights by
+transfer. It does not itself invalidate a conveyance or override mandatory
+law.
 
 10. Distribution and attribution
 
@@ -299,7 +363,7 @@ document the reason and obtain any required permission before
 distributing.
 
 10.2 Prominently display author credits, designated attribution, original
-source if provided, NCAA 2.2 and the relevant source location on a release
+source if provided, NCAA 2.3 and the relevant source location on a release
 page, mod listing, credits screen, service interface or main
 documentation. Provide hosted users with the terms and important
 conditions before first use. Do not obscure provenance or imply
@@ -343,7 +407,7 @@ rights are missing, replace the component or refrain from the triggering
 activity. Source exceptions never waive eligibility checks.
 
 11.5 License the entire covered Integrated Work within Your authority
-directly to eligible recipients under NCAA 2.2. Respect compatible terms
+directly to eligible recipients under NCAA 2.3. Respect compatible terms
 on independent components. Provide a working public source URL without
 payment, registration or individual approval, with release and revision
 identifiers. Keep each version available throughout its use, distribution
@@ -351,7 +415,8 @@ or service and for three years after the last of those activities ends.
 For Sections 11 and 14, maintaining a source archive solely for mandatory
 compliance does not by itself restart a retention or availability period.
 Unchanged redistributors may link to a compliant upstream copy while it
-remains available. Sections 16 and 17 govern suspension and withdrawal.
+remains available. Sections 9.4, 16 and 17 govern suspension and
+withdrawal.
 
 11.6 Pre-release testing under 11.1 requires an isolated environment, a
 defined release goal and documented test scope. It ends when a build
@@ -367,11 +432,11 @@ artificial download barriers. Match binaries and deployments to exact
 source revisions and build instructions. Test retrieval, extraction and
 rebuilding on release and after changes. For an unexpected outage of a
 previously compliant source, document discovery and promptly restore it or
-supply an equivalent public mirror within seven calendar days of discovery.
-This repair window excludes deliberate obstruction, missing initial
-source and mismatched code. Do not distribute new copies without a working
-source link. If unresolved by the deadline, 16.2 applies. Add each outage
-to the availability period once.
+supply an equivalent public mirror within seven calendar days of
+discovery. This repair window excludes deliberate obstruction, missing
+initial source and mismatched code. Do not distribute new copies without a
+working source link. If unresolved by the deadline, 16.2 applies. Add each
+outage to the availability period once.
 
 12. Commercial use
 
@@ -386,23 +451,26 @@ never override exclusions.
 13.1 Before merging any external contribution, including a commissioned
 asset, obtain a retained written or electronic signature identifying
 contributor, authority, Project, version, scope, date and the assurances
-in 13.2. A signature may cover defined future submissions; reconfirm
-changed provenance or authority. Signing this section with the required
-details suffices. Do not merge unsigned, unverifiable or unresolved
-conflicting contributions.
+in 13.2, 13.5 and 13.6. A signature may cover defined future submissions;
+reconfirm changed provenance or authority. Signing all of Section 13 with
+the required details suffices. Do not merge unsigned, unverifiable or
+unresolved conflicting contributions.
 
-13.2 The contributor agrees: I control the required rights, have necessary
-employer and third-party approvals and disclose all prior grants, sources
-and restrictions. I used no Restricted Product or restricted output for
-this contribution. I retain my rights and license this contribution
-directly under NCAA 2.2, including Section 3. I will not separately grant,
-offer or arrange rights in this same contribution that permit Anthropic,
-anyone acting for it or an excluded Project to use it. This includes
-general public grants, dual licensing, waivers, public-domain dedications
-and indirect grants, regardless of intent. I will obtain written
-assumption of this commitment before transferring relevant rights. I will
-promptly report inaccuracies and assist remediation. This undertaking
-cannot cancel prior valid grants.
+13.2 The contributor or rights holder agrees: I control the necessary
+rights, have all required approvals and disclose prior grants, sources and
+restrictions. I meet the author conditions in 13.5, with any exceptions
+and clean revisions disclosed under 13.6. I retain my rights and license
+the identified contribution directly under NCAA 2.3, including Section 3.
+I will not authorize Anthropic, its representatives or excluded Projects
+to use that contribution or substantially the same protected expression
+through parallel public grants, dual licenses, waivers, public-domain
+dedications, private arrangements or intermediaries, regardless of intent.
+This covers substantial extracts, edits, ports, translations, splits and
+recombinations retaining protected expression. Similar functionality or
+genuinely independent work alone is insufficient. I will comply with 9.5,
+reject prohibited transfers, obtain written assumption before every
+permitted transfer, promptly report inaccuracies and assist remediation.
+Prior valid grants are not revoked.
 
 13.3 Before inclusion verify scope, signature, provenance and rights. Do
 not accept an original contribution already subject to an inconsistent
@@ -410,42 +478,59 @@ parallel grant. Use Sections 8 and 11 for truly independent third-party
 components. Do not relabel commissioned work. Keep private signatures out
 of the public tree.
 
-13.4 Before first publishing new original covered work under this License,
-obtain the same written undertaking from founding and internal rights
-holders for original covered work under their control. Identify the
-beneficiary or counterpart and preserve the signed instrument. For a sole
-author, document the undertaking to eligible recipients in a signed rights
-statement to the extent effective under applicable law. A license notice
-alone does not bind an owner against independent grants. Downstream
-recipients may rely on the publisher's documented confirmation absent
-contrary evidence. Do not claim that older grants have been revoked.
+13.4 Before designating original work as NCAA 2.3, obtain signed
+undertakings covering 9.5 and all of Section 13 from founding and internal
+rights holders and participating original authors for their respective
+roles. Obtain them before later additions are accepted. Record scope,
+authority, dates, beneficiaries and any necessary employer signatures. For
+a sole author, sign and retain a dated undertaking to eligible recipients
+to the extent legally effective. A license header alone is insufficient to
+establish an owner's promise. Downstream users may rely on the publisher's
+documented confirmation absent contrary evidence.
+
+13.5 I will not use Claude or another Restricted Product to create,
+review, edit, refactor or otherwise modify original Project code,
+including my own code, before or after adopting this License. I confirm no
+such prior use for this Project, subject to 13.6. I accept this as a
+condition of adoption and a separate written commitment even when
+exercising my own rights. Ownership is not an exception. Knowing or
+voluntary use ends eligibility for the Project under 16.1. Merely removing
+that code does not restore it.
+
+13.6 I disclose any relevant formerly independent products, dates of use
+and removal, and any malicious injection, cleanup and verified restoration
+under Section 18. I may truthfully sign for an otherwise eligible clean
+revision where earlier use was lawful under 9.3 and no affected output
+remains in use, or where 18.6-18.7 cleared the incident for that revision.
+I do not certify that a disclosed event never occurred. New or unresolved
+violations remain disqualifying.
 
 14. Declarations, records and confidential review
 
-14.1 Except for 2.4, before first ordinary use, including internal use,
-record the Project, version, reviewer, date, history, tools, dependencies,
-model provenance and eligibility finding. Commercial users must designate
-a compliance contact. Recheck and update on changes to dependencies,
-suppliers, routing, control, major contributions or delivery parties.
-Project teams outside 2.4 must use reasonable controls for repository
-access, release credentials, review of changes and build inputs,
-proportionate to their risks. Provide a nonsensitive summary with each
-distribution and external service stating Project, version, date, contact,
-finding and any verified exception.
+14.1 Except for Personal Players under 2.4-2.5, before first ordinary use,
+including internal use, record the Project, version, reviewer, date,
+history, tools, dependencies, model provenance and eligibility finding.
+Commercial users must designate a compliance contact. Recheck and update
+on changes to dependencies, suppliers, routing, control, major
+contributions or delivery parties. Project teams outside 2.4-2.5 must use
+reasonable controls for repository access, release credentials, review of
+changes and build inputs, proportionate to their risks. Provide a
+nonsensitive summary with each distribution and external service stating
+Project, version, date, contact, finding and any verified exception.
 
-14.2 Except for 2.4, keep operating evidence, including applicable notice
-records, by release for three years after its last use, distribution or
-service, whichever occurs last. Keep core declarations, signed grants and
-version provenance until six years after the latest of last reliance on
-that grant and last use, distribution or service across all releases it
-covers. Record dates and update retention when reliance resumes. Preserve
-relevant records during pending or reasonably anticipated disputes,
-investigations and lawful holds until resolved and ordinary periods have
-elapsed. Applicable law requiring earlier deletion prevails. Keep lawful
-redacted proof when possible. Do not collect unnecessary personal data or
-full prompt logs.
+14.2 Except for 2.4-2.5, keep operating evidence, including applicable
+notice records, by release for three years after its last use,
+distribution or service, whichever occurs last. Keep core declarations,
+signed grants and version provenance until six years after the latest of
+last reliance on that grant and last use, distribution or service across
+all releases it covers. Record dates and update retention when reliance
+resumes. Preserve relevant records during pending or reasonably
+anticipated disputes, investigations and lawful holds until resolved and
+ordinary periods have elapsed. Applicable law requiring earlier deletion
+prevails. Keep lawful redacted proof when possible. Do not collect
+unnecessary personal data or full prompt logs.
 
-14.3 Except as provided in 2.4, a Licensor with specific grounds may
+14.3 Except as provided in 2.4-2.5, a Licensor with specific grounds may
 request relevant evidence in writing, explaining the concern and scope.
 Respond within 30 calendar days of receipt unless extended by written
 agreement. Unjustified refusal, missed deadlines or unresolved eligibility
@@ -476,13 +561,16 @@ tampering. Fraud does not create a right to restoration.
 
 16. Exclusion, suspension and surviving permissions
 
-16.1 Prohibited use or delivery, excluded status or inherited exclusion
-under Sections 4-9 precludes entry or automatically and permanently ends
-affected ordinary copyright and patent grants at the trigger, without
-notice. This applies to the responsible recipient in the affected capacity
-and the affected Project, not every unrelated Project. Removal, rollback,
+16.1 Prohibited use, transfer or delivery, excluded status or inherited
+exclusion under Sections 4-9, or a breach of the original-code ban in
+13.5, precludes entry or automatically and permanently ends affected
+ordinary copyright and patent grants at the trigger, without notice. This
+applies to the responsible recipient in the affected capacity and the
+affected Project, not every unrelated Project. Removal, rollback,
 renaming, transfer, later divestment and the passage of time do not cure
-it. Section 18 is the only injection exception.
+it. Section 18 is the only injection exception. A later breach of an owner
+undertaking does not by itself revoke prior grants to independent
+compliant recipients.
 
 16.2 Subject to the narrow outage rule in 11.7, a procedural failure
 alone, such as missing credit, source, records, signatures or a missed
@@ -507,21 +595,21 @@ the length of that interruption.
 16.3. Only narrowly necessary preservation, notification, cleanup and
 isolated verification under Sections 17-18 remain permitted for the
 persons and tasks expressly listed in 16.5. No other access survives.
-Accrued liability and applicable evidence, confidentiality,
-notice and dispute duties survive. Independent downstream recipients must
-recheck their own Projects; notice alone is not proof that their release
-is affected.
+Accrued liability and applicable evidence, confidentiality, notice and
+dispute duties survive. Independent downstream recipients must recheck
+their own Projects; notice alone is not proof that their release is
+affected.
 
 16.5 Each applicable Licensor grants a limited, nontransferable,
 royalty-free copyright and necessary patent permission solely for the acts
-in 16.3, 16.4, 17 and 18, to the extent originally licensable under
+in 9.4, 16.3, 16.4, 17 and 18, to the extent originally licensable under
 Sections 2 and 3. It survives only as needed for those tasks. It never
-revives a patent grant terminated under 3.2. During suspension the
-recipient may use it. After exclusion only a custodian independent of
-excluded actors, a qualified reviewer or a good-faith applicant strictly
-within 18.2 may use it. Anthropic and anyone responsible for a prohibited
-event have no access under this permission. A custodian receives it
-directly, not through the excluded party.
+revives a patent grant terminated under 3.2. For preventive cleanup under
+9.4 or during suspension the recipient may use it. After exclusion only a
+custodian independent of excluded actors, a qualified reviewer or a
+good-faith applicant strictly within 18.2 may use it. Anthropic and anyone
+responsible for a prohibited event have no access under this permission. A
+custodian receives it directly, not through the excluded party.
 
 17. Containment and cleanup
 
@@ -549,6 +637,12 @@ removal, isolation, lawful preservation and verification, log actions,
 protect evidence and report completion without providing Material to
 excluded actors. If safe custody is unavailable, keep systems isolated and
 notify Licensors. Do not restore ordinary operation on that basis.
+
+17.4 For good-faith Personal Players who neither caused the violation nor
+distributed Material, stopping use, removing or isolating affected local
+copies and notifying the maintainer when reachable suffice, subject to
+mandatory law. They need not reconstruct upstream events. This does not
+authorize continued use of excluded builds.
 
 18. Verified malicious injection
 
@@ -578,8 +672,8 @@ production or release during review.
 18.3 The applicant selects and pays an independent reviewer with
 documented expertise in software provenance and incident investigation.
 Disclose qualifications, fees, clients relevant to conflicts and
-relationships with the parties. No party, event participant, affiliate
-or employee of a party, stakeholder in the outcome or conflicted person may
+relationships with the parties. No party, event participant, affiliate or
+employee of a party, stakeholder in the outcome or conflicted person may
 review. A disclosed ordinary fee is allowed; fees contingent on outcome
 are prohibited. Disclose every previous review of the event, including
 adverse, incomplete and withdrawn reviews, reasons for replacing reviewers
@@ -633,6 +727,17 @@ access and build integrity. Demonstrate effective additional safeguards
 and follow-up monitoring. Repetition alone is not an automatic denial, but
 a failure to correct known weaknesses can defeat 18.1.
 
+18.9 For an innocent party that promptly removes a malicious injection,
+confine the inquiry to the affected scope, evidence of unauthorized
+origin, safeguards, cleanup and recurrence risk. Identifying the attacker,
+pursuing every intermediary, bringing legal claims or reconstructing
+unrelated history is not a condition of restoration. Reuse verified
+incident findings and accept proportionate redacted evidence. Once cleared
+under 18.6, require no repeat investigation or further pursuit of that
+event absent credible new evidence or a repeat event. This does not excuse
+deliberate use, concealment or a separate violation, waive mandatory
+duties or bypass 18.1-18.8.
+
 19. Legal limits, notices and remedies
 
 19.1 Nothing removes nonwaivable rights, expands statutory protection,
@@ -664,7 +769,7 @@ agreement or applicable legal rules.
 
 20. Version and license document
 
-20.1 Only NCAA 2.2 applies when selected. English is the sole controlling
+20.1 Only NCAA 2.3 applies when selected. English is the sole controlling
 text. Translations are informational. There is no automatic upgrade,
 choice of other variants or implied dual license. Companion documents do
 not independently license Material. Earlier releases do not change terms
@@ -680,7 +785,7 @@ the restrictions in Sections 4-6 for Material.
 
 20.3 The original license publisher or its expressly designated successor
 maintains official editions. This edition is identified by the LICENSE
-file at tag NCAA-2.2 in the publisher's original OpenSource-Licenses Git
+file at tag NCAA-2.3 in the publisher's original OpenSource-Licenses Git
 repository. Identify the publisher and distribute a trusted release
 reference with copies where available. For provenance checks, compare the
 commit and exact file digest through an independently trusted channel. A

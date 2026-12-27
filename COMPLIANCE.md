@@ -1,13 +1,15 @@
-# NCAA 2.2 compliance and incident guide
+# NCAA 2.3 compliance and incident guide
 
-Private players under Section 2.4 do not maintain these files. Other participants should keep completed records private and publish only the release summary. Use Sections 14.2 and 14.4 for all evidence.
+Private players under Sections 2.4-2.5 do not maintain these files. Other participants should keep completed records private and publish only the release summary. Use Sections 14.2 and 14.4 for all evidence.
 
 ## Release record
 
 - Project, revision, date, reviewer, compliance contact, eligibility decision ____
-- Predecessors, branches, ownership, effective acquisition times and delivery parties ____
+- Predecessors, branches, ownership, effective acquisition times, blocked transfers and delivery parties ____
 - Actual direct and indirect dependency builds, maintenance and supplier changes ____
-- Models, teacher data, provider attestations, permitted routes and fallback checks ____
+- Relevant model routes, provider evidence and actual shared-service participation only ____
+- Acquired tools, pre-closing output inventory, cutoff and proof of isolation or replacement ____
+- Final data and software recipients, resellers and signed onward restrictions ____
 - Founder, internal and external undertakings, authority, prior grants and conflicts ____
 - Original work, commissioned assets, independent exclusions and lawful acquisition ____
 - Controlled tests, first production or beta date, revision mapping and archive URL ____
@@ -40,6 +42,14 @@ Preserve evidence during disputes, anticipated disputes, investigations and hold
 
 1. **Uncertainty or procedural failure.** Pause affected use under Section 16.2. Maintain compliant existing source unless Section 16.3 requires limited withdrawal. Resolve evidence gaps before resuming.
 2. **Prohibited event.** Stop affected operations immediately. Isolate, preserve, notify and withdraw under Section 17. Record external takedown requests and inaccessible backups. Use independent custody when access is barred. No excluded actor may inspect Material under a cleanup pretext.
-3. **Injection claim.** Compile a timeline, affected branches, clean rebuild evidence, control tests, all earlier findings and changes of reviewer. Check each Section 18.1 condition. Record repeat incidents, added safeguards and monitoring.
+3. **Injection claim.** Compile a timeline, affected branches, clean rebuild evidence, control tests, all earlier findings and changes of reviewer. Check each Section 18.1 condition. After removal focus on necessary evidence. No duty to identify or sue the attacker. Record repeat incidents, added safeguards and monitoring.
 4. **Review.** Obtain independence disclosures, noncontingent fees, credentials and a signed report. Log every affected licensor, authorized representative, secure evidence route, receipt, objection and resolution. If delivery fails follow Sections 18.5 and 19.4.
 5. **Decision.** Keep production stopped pending a passing report and the Section 18.6 decision. Record the effective date, restored baseline, descendant checks and unresolved forks. A new incident requires fresh review.
+
+## Redistribution undertaking for controlled deliveries
+
+Obtain an enforceable written agreement before supplying intermediaries. Identify the outputs, recipient, beneficial buyers, parties, effective date and governing agreement. Adapt this example to the transaction.
+
+> For the identified Final Outputs, the recipient will not supply Anthropic as defined in NCAA 2.3, directly or indirectly, even through later sales of general data or software. Before onward redistribution through intermediaries the recipient will secure equivalent written obligations. The recipient will promptly report diversion and stop affected supply.
+
+Authorized parties, signatures, scope and dates ____

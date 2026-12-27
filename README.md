@@ -1,35 +1,28 @@
-# 常用开源许可证
+# NCAA 自定义许可模板
 
-这里收录了 12 份英文许可证原文，供查阅和选用。收录范围不代表本仓库采用的许可条款。
+以下 8 份许可均永久排除 Anthropic 的一切使用，以及任何人通过 Claude 或其他 Anthropic 产品进行的使用。限制不因时间经过而失效。NCAA 是本仓库自定义后缀。这些模板不符合 OSI 的开源定义，也不是官方 SPDX 许可证。
 
-文件名使用 SPDX 标识符。点击名称可打开本地原文。
+| 许可 | 随附文件 |
+| --- | --- |
+| [MIT-NCAA](licenses/MIT-NCAA.txt) | 单文件 |
+| [Apache-2.0-NCAA](licenses/Apache-2.0-NCAA.txt) | [基础条款](reference/Apache-2.0.txt) |
+| [BSD-2-Clause-NCAA](licenses/BSD-2-Clause-NCAA.txt) | 单文件 |
+| [BSD-3-Clause-NCAA](licenses/BSD-3-Clause-NCAA.txt) | 单文件 |
+| [ISC-NCAA](licenses/ISC-NCAA.txt) | 单文件 |
+| [MPL-2.0-NCAA](licenses/MPL-2.0-NCAA.txt) | [基础条款](reference/MPL-2.0.txt) |
+| [EPL-2.0-NCAA](licenses/EPL-2.0-NCAA.txt) | [基础条款](reference/EPL-2.0.txt) |
+| [Unlicense-NCAA](licenses/Unlicense-NCAA.txt) | 单文件 |
 
-## 宽松许可证
+## 如何使用
 
-- [MIT](licenses/MIT.txt)
-- [Apache-2.0](licenses/Apache-2.0.txt)
-- [BSD-2-Clause](licenses/BSD-2-Clause.txt)
-- [BSD-3-Clause](licenses/BSD-3-Clause.txt)
-- [ISC](licenses/ISC.txt)
+1. 选择一份模板，复制到项目根目录并命名为 LICENSE。表中列有基础条款的，须同时复制对应的 reference 文件并保留路径。
+2. 将所有年份和版权人占位符替换为实际信息。仅对自己有权授权的材料使用，保留第三方声明。
+3. 标记源码时可使用自定义标识，例如 SPDX-License-Identifier: LicenseRef-MIT-NCAA。
 
-## 弱 Copyleft 许可证
+## 范围与限制
 
-- [MPL-2.0](licenses/MPL-2.0.txt)
-- [LGPL-3.0-only](licenses/LGPL-3.0-only.txt)
-- [EPL-2.0](licenses/EPL-2.0.txt)
+reference 目录仅存放引用的未改动原文，不提供独立授权。Unlicense-NCAA 保留版权，不含公有领域声明。模板之间供选择，收录本身不为其他项目变更授权。
 
-## 强 Copyleft 许可证
+永久排除指本许可没有为禁用行为设置解禁日期。它不能撤销先前独立取得的权利，也无法技术性阻止抓取。实际效力取决于适用法律及权利归属。正式发布前建议进行法律审查。
 
-- [GPL-2.0-only](licenses/GPL-2.0-only.txt)
-- [GPL-3.0-only](licenses/GPL-3.0-only.txt)
-- [AGPL-3.0-only](licenses/AGPL-3.0-only.txt)
-
-## 公共领域声明与许可
-
-- [Unlicense](licenses/Unlicense.txt)
-
-## 使用说明
-
-选定许可证后，将相应文本复制到目标项目，并按原文说明填写适用的年份和版权人等信息。此处保留原始占位符。
-
-原文来源为 [SPDX License List Data](https://github.com/spdx/license-list-data/tree/main/text)。
+基础文本来自 [SPDX License List Data](https://github.com/spdx/license-list-data/tree/main/text)。参见 [OSI 开源定义第 5、6 条](https://opensource.org/osd)。

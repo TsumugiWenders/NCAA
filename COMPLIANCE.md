@@ -1,6 +1,6 @@
-# NCAA 2.3 compliance and incident guide
+# NCAA 2.4 compliance and incident guide
 
-Private players under Sections 2.4-2.5 do not maintain these files. Other participants should keep completed records private and publish only the release summary. Use Sections 14.2 and 14.4 for all evidence.
+Private players under Sections 2.4-2.7 do not maintain these files. Other participants should keep completed records private and publish only the release summary. Use Sections 14.2 and 14.4 for all evidence.
 
 ## Release record
 
@@ -9,7 +9,7 @@ Private players under Sections 2.4-2.5 do not maintain these files. Other partic
 - Actual direct and indirect dependency builds, maintenance and supplier changes ____
 - Relevant model routes, provider evidence and actual shared-service participation only ____
 - Acquired tools, pre-closing output inventory, cutoff and proof of isolation or replacement ____
-- Final data and software recipients, resellers and signed onward restrictions ____
+- Final data and software, processed derivatives, end customers, resellers, API or SaaS accounts and proof of onward restrictions ____
 - Founder, internal and external undertakings, authority, prior grants and conflicts ____
 - Original work, commissioned assets, independent exclusions and lawful acquisition ____
 - Controlled tests, first production or beta date, revision mapping and archive URL ____
@@ -17,7 +17,11 @@ Private players under Sections 2.4-2.5 do not maintain these files. Other partic
 - Evidence of notice and acceptance where applicable, redaction and access controls ____
 - Last use, distribution, service, grant reliance, holds and retention dates ____
 
-Recheck on changes under 14.1. Do not collect visitor identities for public source downloads. Withhold private data, not lawful public attribution.
+Review relevant providers periodically under 14.5 and on changes under 14.1. Record copyright owner and contributor authority separately.
+
+For acquisitions, map actual control, cutoff time, prior outputs, affected commits, mirrors and release archives. Restrict affected public copies, preserve lawful isolated evidence, notify downstream maintainers and keep clean required source accessible under 9.7. Do not destroy evidence or assume control over independent forks.
+
+Check platform permissions, downstream obligations, distribution fallback and the [platform checklist](PLATFORMS.md). Do not collect visitor identities for public source downloads. Withhold private data, not lawful public attribution.
 
 ## Public summary
 
@@ -46,10 +50,10 @@ Preserve evidence during disputes, anticipated disputes, investigations and hold
 4. **Review.** Obtain independence disclosures, noncontingent fees, credentials and a signed report. Log every affected licensor, authorized representative, secure evidence route, receipt, objection and resolution. If delivery fails follow Sections 18.5 and 19.4.
 5. **Decision.** Keep production stopped pending a passing report and the Section 18.6 decision. Record the effective date, restored baseline, descendant checks and unresolved forks. A new incident requires fresh review.
 
-## Redistribution undertaking for controlled deliveries
+## Output undertaking for controlled deliveries
 
-Obtain an enforceable written agreement before supplying intermediaries. Identify the outputs, recipient, beneficial buyers, parties, effective date and governing agreement. Adapt this example to the transaction.
+Obtain binding written terms before controlled supply, including to end users and commercial API or SaaS customers. Record electronic acceptance and covered deliveries. Identify the outputs, recipient, beneficial buyers, parties, effective date and governing agreement. Adapt this example to the transaction.
 
-> For the identified Final Outputs, the recipient will not supply Anthropic as defined in NCAA 2.3, directly or indirectly, even through later sales of general data or software. Before onward redistribution through intermediaries the recipient will secure equivalent written obligations. The recipient will promptly report diversion and stop affected supply.
+> For the identified Final Outputs, the recipient will not supply Anthropic as defined in NCAA 2.4, directly or indirectly, even through later sales of general data or software. Before any onward transfer the recipient will secure equivalent written obligations, even if originally purchasing solely for its own use. This covers later processed results that meet Section 4.8. The recipient will promptly report diversion and stop affected supply.
 
 Authorized parties, signatures, scope and dates ____

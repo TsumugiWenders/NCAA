@@ -1,5 +1,13 @@
 # Release history
 
+## NCAA 2.4
+
+- Exempted strictly private noncommercial mod edits from publication and paperwork. Preserved eligibility checks for actual integrations and ordinary duties before sharing.
+- Distinguished incidental gameplay byproducts from generated deliverables, protected content and substantial downstream results.
+- Limited platform permissions to necessary operations. Added a channel checklist without presuming Steam compatibility.
+- Extended written onward restrictions to controlled end-customer, API and hosted deliveries. Clarified reverse acquisitions, public Git history, role-specific undertakings and redistributor source availability.
+- Previous tag: `NCAA-2.3`. Existing grants are not automatically replaced.
+
 ## NCAA 2.3
 
 - Separated private co-installation from actual dependency, integration and public distribution. Limited shared-service checks to relevant work.

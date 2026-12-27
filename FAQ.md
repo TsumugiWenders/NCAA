@@ -1,9 +1,13 @@
-# NCAA 2.3 examples
+# NCAA 2.4 examples
 
 | Situation | Result under the license |
 | --- | --- |
-| I privately install unchanged mods and ask for unrelated game advice. | Section 2.4 exempts personal play from formal records. Unrelated advice without Material does not count. Using Claude to analyze mod files still violates the ban. |
-| I publish a mod pack or start editing code. | Complete ordinary checks before changing roles. Private-player relief no longer applies to that activity. |
+| I privately install unchanged mods and ask for unrelated game advice. | Sections 2.4-2.7 exempt private play from formal records. Unrelated advice without Material does not count. Using Claude to analyze mod files still violates the ban. |
+| I edit XML, translate text or compile a changed mod just for myself. | No publication or signed contribution form solely for private noncommercial use. Claude and the other product bans still apply. |
+| I send my modified files to a friend or publish a pack. | Complete ordinary checks and satisfy publication rules before sharing. |
+| I share a normal gameplay screenshot, save or video. | Not automatically a Final Output. Check for embedded scripts, extracted assets or other protected content. |
+| I generate a paid dataset from game sessions. | A deliberate deliverable is not an incidental byproduct. Check Sections 4.5-4.9. |
+| I use a workshop platform. | Check its current terms. Section 10.3 is limited permission, not automatic platform clearance. |
 | A tool I used last year is acquired by Anthropic. | Earlier lawful use alone does not disqualify you. At actual closing, stop running even offline builds and stop relying on earlier outputs, including embedded generated code. Isolate and independently replace affected work before continuing. Later removal does not cure continued prohibited use. |
 | A new upstream version used Claude. | An unaffected locked build remains eligible if the affected version or maintenance path was never adopted. Rollback after adoption does not cure exclusion. |
 | A private employee contributes independently. | Affiliation alone is insufficient. Company direction, actual benefit, use of restricted tools or missing rights can block acceptance. |
@@ -29,6 +33,9 @@
 | A malicious injection was removed. Must the innocent team identify and sue the attacker? | No. Limit review to the incident, cleanup, safeguards and risk. Independent review and formal clearance remain required. |
 | Can I license a port of my signed contribution separately? | Not if it preserves substantially the same protected expression and permits excluded use. Mere functional similarity is insufficient. |
 | Can Anthropic buy the copyright if it assumes the promises? | No. The signer must refuse or carve the rights out of the deal. |
-| Can I sell a general report or generated software to Anthropic later? | No. The output restriction covers later supply regardless of the original customer. Require pass-through commitments from controlled redistribution channels. |
+| Can I sell a general report or generated software to Anthropic later? | No. The output restriction covers later supply regardless of the original customer. Require written onward restrictions from all controlled recipients, including end customers. |
+| A parent company acquires Anthropic. | Check actual control, group membership, products and cutoff dates under 9.3 and 9.6. A spin-off does not clear Claude. |
+| An old tag contains affected outputs. | Restrict public access to affected content you control. Keep lawful isolated evidence. Deleting only a tag may not remove access. |
+| The upstream source link for my unchanged redistribution goes down. | Stop new distribution without working source and arrange an authorized fallback under 11.7-11.8. |
 
 See [LICENSE](LICENSE) for the controlling conditions and [COMPLIANCE.md](COMPLIANCE.md) for evidence and timelines.

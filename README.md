@@ -13,6 +13,12 @@
 | [EPL-2.0-NCAA](licenses/EPL-2.0-NCAA.txt) | [基础条款](reference/EPL-2.0.txt) |
 | [Unlicense-NCAA](licenses/Unlicense-NCAA.txt) | 单文件 |
 
+## 项目整体的使用资格
+
+全部 8 份许可的第二节第 7 项均适用于直接和间接使用 NCAA 代码的项目。项目中任何部分曾使用 Claude 或 Anthropic 的产品或服务，整个项目就永久失去使用 NCAA 代码的资格。先用后引入也不获授权，先引入后使用则须立即停止使用和分发相关代码，并移除相关代码及引入它的依赖路径。
+
+例如，项目 B 通过库 A 间接依赖 NCAA 代码。即使 B 只用 Claude 编写了与 A 无关的测试，B 也不能继续使用该依赖路径。参与者在无关项目中使用 Claude 不会单独导致 B 失去资格。
+
 ## 如何使用
 
 1. 选择一份模板，复制到项目根目录并命名为 LICENSE。表中列有基础条款的，须同时复制对应的 reference 文件并保留路径。

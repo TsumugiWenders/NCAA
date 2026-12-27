@@ -1,29 +1,45 @@
-# NCAA 2.0 常见问题
+# NCAA 2.1 questions and examples
 
-### 付费 Mod 可以用吗？
+### May I sell a mod for a proprietary game?
 
-可以。合格项目可收取成品、支持或服务费用，但整个衍生项目的对应源码必须免费公开。将私有后端拆到其他仓库不会自动排除源码义务。
+Yes, if eligible. Publish the entire covered mod, including its custom integration code and required changes. Identify the host game, independent SDKs and licensed assets with versions and lawful acquisition instructions. You need not distribute the game's source. The host exception does not waive eligibility checks.
 
-### 仅在公司内部运行也要公开吗？
+### Can I keep a dedicated backend private?
 
-要。第十一章覆盖内部实际使用。仅为准备公开进行的本地编辑、构建和隔离测试可先行进行。原样运行独立成品本身不产生新衍生项目。
+No. Splitting front end and back end into separate repositories or communicating over an API does not exclude a dedicated component. An independent general service may qualify under Section 11.3. Internal production also triggers publication.
 
-### 依赖库 2.0 用过 Claude，项目只锁定 1.0 呢？
+### What if I only use Claude for tests or rewrite its answer?
 
-若 1.0 的开发、构建及实际维护链未受影响，仅未使用的 2.0 不导致失格。若曾采用受影响版本，回退不能恢复。在线服务和实际更新须单独核实。
+Either counts. An automatic fallback counts when actually used. A disabled option alone does not. Pause if you cannot verify a route that already handled project work.
 
-### 仅让 Claude 写测试，或用其他模型重写后再合入呢？
+### Does every AI model trained on public data count as Claude-derived?
 
-两者都触发项目限制。自动路由来源不明时暂停并核实。仅存在从未启用的可选功能本身不触发。
+No. Incidental overlap alone is insufficient. Claude weights, deliberate distillation and teacher-based imitation are covered. Independent unrelated training remains subject to the other terms. Delivering its results to Anthropic is not allowed.
 
-### 外部人员恶意投稿会让项目永久失格吗？
+### Can an Anthropic employee contribute privately?
 
-未经请求且未采用的投稿本身不触发。恶意内容已经混入时，须先停用并按第十七章核查。仅删除提交、声称不知情或自行出具结论均不足以恢复。漏签承诺、普通误选模型也不当然符合例外。
+Only in a genuinely independent capacity, with the necessary rights and no company direction or benefit. The same product bans and signed assurances apply.
 
-### 公开源码会自动授权 Anthropic 吗？
+### What if a dependency later adopts Claude?
 
-不会。非定向公开不等于授予其使用权。可控制的账户、订单及交付入口仍需核查和阻断。许可证无法技术性阻止匿名下载，也不能单凭文字让所有外部人员承担合同义务。
+Check the build and maintenance path actually used. An unrelated unadopted release alone does not taint a clean build. A fork continuing an excluded core implementation cannot avoid that history by calling itself a library.
 
-### 必须把全部配套文档放进项目吗？
+### Does an unsolicited malicious patch disqualify everyone?
 
-只需复制 LICENSE 作为许可正文。必要的签署、核查、声明和公开义务仍须履行，可使用等效表格记录。请勿将私人签名和路由日志公开。
+An unsolicited submission neither adopted nor used does not count. If an attacker plants restricted work through a compromised account, insider or build pipeline, stop and follow Sections 17-18. A mistake or ordinary ignorance is insufficient. A reviewer cannot restore use merely by delivering a report.
+
+### What happens if a licensor objects or cannot be reached?
+
+A timely reasoned objection blocks restoration pending resolution. Keep delivery receipts for all affected licensors. Failed delivery requires confirmed delivery and review or a binding determination. Silence by itself is never enough.
+
+### Must I identify every anonymous visitor?
+
+No. Public source access does not authorize Anthropic. Check controlled transactions and accounts, investigate credible reports and block identified prohibited routes. Publication cannot technically prevent anonymous copying.
+
+### What if I forgot a credit?
+
+Stop ordinary affected activities, correct the notice and verify eligibility. The limited compliance permission preserves existing lawful source access. It does not allow new releases or cure prohibited product use.
+
+### Can I translate or modify the license?
+
+An unofficial translation may accompany the controlling English original. A modified text must carry a different name and identifier. Earlier software grants remain separate.

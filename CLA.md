@@ -1,27 +1,29 @@
-# NCAA 2.0 外部贡献者签署表
+# NCAA 2.1 contribution agreement
 
-合入前签署并私下留档。请附上本次适用的 LICENSE 全文或固定提交链接。本表记录第十三章承诺，无独立许可选项。
+**Private record.** Sign before merging external work. Attach the exact English LICENSE or identify a fixed, accessible copy. A founding rights holder may also sign this undertaking for the identified work.
 
-| 项目 | 填写内容 |
+| Required detail | Entry |
 | --- | --- |
-| 项目、仓库与维护方 | ____ |
-| 贡献者或组织及授权代表、联系方式 | ____ |
-| 贡献范围、提交编号或后续贡献覆盖范围 | ____ |
-| NCAA 2.0 正文固定版本 | ____ |
-| 第三方来源、既有授权、雇主同意及例外清单 | ____ |
-| 来源及工具核查依据 | ____ |
+| Project, repository and maintainer | ____ |
+| Contributor or rights holder and contact | ____ |
+| Representative and authority, if applicable | ____ |
+| Revisions, assets or defined future submissions | ____ |
+| License version and fixed text reference | NCAA 2.1 / ____ |
+| Employer approvals, prior grants and third-party rights | ____ |
+| Origin, tools, evidence references and disclosed limitations | ____ |
 
-## 签署承诺
+## Undertaking
 
-我已阅读 NCAA 2.0 全文，尤其是永久排除、整体源码公开、必要专利授权与清理义务。我确认以下事项。
+I have reviewed the attached license, including its permanent exclusions, source publication, patent, recordkeeping and cleanup requirements. I adopt Section 13.2 in full for the scope above.
 
-- 我有权提交所列贡献，已获得必要的雇主及第三方同意，并已披露既有授权、第三方来源及限制。
-- 我未为该贡献使用禁用产品，也未采用禁用产品经人工、其他模型或中间人处理的成果。
-- 我保留本人版权，按 NCAA 2.0 直接向合格接收者授权，包括第三章适用的专利权利。我不会为绕过该许可另行授权、安排代理或转让权利。此前独立有效的授权不因签署而消失。
-- 来源或授权变化时我会重新确认。发现陈述错误时，我会立即通知维护方并协助定位和清理。
+- I control the necessary rights, have obtained required employer and third-party approvals and have disclosed prior grants, third-party sources and restrictions.
+- I used no Restricted Product or restricted output in this contribution, including through contractors, rewriting, model chains or automated routing.
+- I retain my rights and grant eligible recipients direct rights under NCAA 2.1, including the applicable patent license in Section 3.
+- I will not separately authorize Anthropic, persons acting for it or excluded Projects to use this contribution. I will not arrange indirect grants or transfers to evade this commitment. Before transferring relevant rights I will require successors to assume this undertaking in writing. Existing independent grants are unaffected.
+- I will promptly report inaccuracies, cooperate with remediation and reconfirm changed provenance or authority.
 
-贡献者或授权代表签署及日期 ____________________
+Contributor or authorized representative / signature / date ____________________
 
-维护方核验人、核验范围、结论及日期 ____________________
+Maintainer / verification scope / outcome / date ____________________
 
-未签署、来源不明或存在未解决的权利冲突时不得合入。
+Do not merge unsigned submissions or unresolved conflicts. Apply Sections 14.2 and 14.4 to private records. This form is not a copyright assignment.

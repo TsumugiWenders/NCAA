@@ -1,12 +1,19 @@
-# 版本记录
+# Release history
+
+## NCAA 2.1
+
+- Established English as the controlling language for this edition. Kept a single license, commercial use, public source for integrated works, actual-version dependency review and a verified malicious-injection exception.
+- Separated entry, curable suspension and permanent exclusion. Defined limited source maintenance, preservation and review permissions.
+- Clarified independent AI training, Claude-derived models, employee capacity, routing, project continuity, public access and anonymous delivery.
+- Added source exceptions for independent games, SDKs, runtimes and assets. Custom integration remains covered.
+- Strengthened signed commitments, confidential verification, evidence retention and controls on separate grants.
+- Added independent review credentials, conflict disclosures, confirmed delivery, a reasoned objection period and dispute resolution.
+- Defined license-document copying, adaptation, translation and edition identification.
 
 ## NCAA 2.0
 
-- 将六份 1.0 模板合并为单一许可，允许合格商用，要求署名、必要专利授权及整个衍生项目的公开源码。
-- 按实际采用的依赖版本判断资格。覆盖多模型转换、自动路由、控制权变化、普通客户和间接交付。
-- 外部贡献须签署承诺，内部项目也须建档。明确核验、留存、隔离、清理和恶意注入恢复程序。
-- 旧版本无自动升级。原有闭源、非商业或文件级许可的项目采用本版前须重新审查权利。
+Commit `c8997e0` introduced the single Chinese-language license. That historical text remains authoritative for grants selecting it. This release does not automatically replace those grants.
 
 ## NCAA 1.0
 
-历史提交 `6bdb968` 收录六份独立模板及共用条款摘录。
+Commit `6bdb968` contained six distinct templates. Check the exact historical license before migrating any project.

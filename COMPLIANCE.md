@@ -1,28 +1,44 @@
-# NCAA 2.0 合规记录
+# NCAA 2.1 compliance guide
 
-## 内部记录（勿公开）
+Use one record per project and preserve the release history. Keep this file as a blank template. Store completed records privately.
 
-首次使用前建档，内部使用也适用。发生重大变化时更新。商业项目指定合规联系人。
+## Before ordinary use and on change
 
-- 项目、版本、提交、核查日期、责任人、联系方式及核验结论 ____
-- 历史使用、前身项目、分支继承、控制人、委托方及交付对象 ____
-- 直接和间接依赖的确切版本、构建、锁文件及来源证明 ____
-- 工具、在线服务、模型供应商、实际路由、自动回退及核实依据 ____
-- 贡献签署范围、第三方许可兼容性及审核记录位置 ____
-- 公开源码地址、重建测试结果、版本对应关系及署名位置 ____
-- 变更、异常、处置措施及复查时间 ____
+- Project, release, revision, date, reviewer and commercial compliance contact ____
+- Predecessors, continuity evidence, business transfers, control and delivery parties ____
+- Direct and transitive builds, lockfiles, patches, actual services and maintenance routes ____
+- Models, providers, fallback settings, verified routes and evidence references ____
+- Contributor signatures, authority, prior grants and dependency compatibility ____
+- Host and asset exclusions, independent utility, terms and acquisition steps ____
+- Public source URL, exact revision, rebuild check, credits and notices ____
+- Eligibility finding, unresolved questions, actions and next review ____
 
-停止使用材料后继续保存必要记录三年。争议证据、法定提前删除及脱敏按第 14.2 条执行。核查请求通常须在收到后 30 日内答复。
+Repeat on the events in Section 14.1. Stop affected use if qualification cannot be verified. Investigate credible reports promptly without collecting unrelated personal data.
 
-## 可公开的资格声明摘要
+## Public release summary
 
-仅在核查通过后据实填写。随分发物或服务入口提供，不公开敏感内部证据。
+Publish only after checking the facts. Do not publish private logs, signatures or unredacted incident files.
 
-> 项目及版本 ____，核查日期 ____，声明方与联系渠道 ____。已核查项目历史、实际依赖、贡献来源、模型处理链和控制关系。禁用产品使用记录及适用的第十七章例外情况 ____。当前资格结论 ____。完整源码地址 ____，许可全文 ____。
+> Project and version ____ · Review date ____ · Contact ____
+> We reviewed project history, contributions, actual dependencies, model routes, control and delivery arrangements. Our eligibility finding is ____. Verified exception, affected clean revisions and effective date, if any ____.
+> Source and revision ____ · License ____ · Changes and credits ____
 
-## 事件处理与恢复
+## Deadlines
 
-1. 立即停用、隔离、保全证据，记录时间线、触发原因及受影响版本。通知相关权利人、维护方和可联系的接收者。
-2. 撤回可控发布物，清理服务、构建、镜像、缓存、数据和模型产物。记录无法清理的原因及隔离措施。
-3. 仅涉嫌恶意注入时，逐项核对第 17.3 条，附来源证据、提交差异、原审核记录、清理清单、可信重建结果及其他失格事由排查结论。
-4. 留存权利人书面确认，或无利益冲突的独立专业核验报告及送达凭证。记录生效日期、适用范围和下游重新核查情况。未达到条件不得恢复。
+| Record or action | Requirement |
+| --- | --- |
+| Source for each release | Keep available throughout use, distribution or service and three years after the last activity. Apply Sections 16-17 during suspension or withdrawal. |
+| Operating evidence | Three years after last use. |
+| Core declarations, grants and provenance | Six years from the later event in Section 14.2. |
+| Request for relevant evidence | Reply within 30 calendar days of receipt unless extended in writing. |
+| Injection objection window | 30 calendar days from the last confirmed delivery of a passing independent report. |
+
+Respect dispute holds and mandatory earlier deletion. Use redaction, secure inspection or verifiable independent attestations across every review.
+
+## Incident decision record
+
+1. **Verify and contain.** Record the report, affected releases, chronology and scope. Suspend uncertain use. For a confirmed event stop production, isolate evidence, notify affected parties and withdraw prohibited releases.
+2. **Classify.** Record whether this is a curable breach, unresolved provenance, permanent exclusion or suspected malicious injection. During a curable suspension maintain lawful source and notices for existing releases under Section 16.3. Never continue an offending release to meet a hosting deadline.
+3. **Clean up.** Record controlled copies, dependencies, caches, builds, data and model updates. Note external requests, isolated backups and technical or legal limits. Protect evidence.
+4. **Review an injection claim.** Map evidence to every condition in Section 18.1. Record trusted rebuilds, cleaned revisions, reviewer credentials, independence disclosures, noncontingent fees and signed findings. Keep a secure delivery log for each affected licensor.
+5. **Resolve objections.** Record dates, specific grounds, resolution and binding decisions. Do not restart during review. A missed delivery or unresolved objection blocks ordinary restoration. Document the basis, scope and effective date under Section 18.6. Recheck downstream projects separately.

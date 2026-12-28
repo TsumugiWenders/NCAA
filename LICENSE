@@ -1,5 +1,5 @@
-NCAA License 2.10
-LicenseRef-NCAA-2.10
+NCAA License 2.11
+LicenseRef-NCAA-2.11
 
 IMPORTANT CONDITIONS
 
@@ -8,10 +8,11 @@ optional in all settings, including binary distribution. The Project-wide
 ban on Claude and other Restricted Products starts at first NCAA
 introduction under 6.5. Earlier use is disregarded under 6.6. A single
 prohibited use from that point can permanently exclude the Project.
-Good-faith mistakes allow self-verified recovery under 17.5-17.9.
-Malicious injection requires independent review under Section 18. Players
-and individual developers may use and modify Material privately for their
-own noncommercial purposes under 2.4-2.7. Ordinary gameplay byproducts and
+Good-faith mistakes suspend use until self-verified cleanup under
+17.5-17.10. Innocent victims of malicious injection must pause until
+rights holders approve recovery under Section 18. Players and individual
+developers may use and modify Material privately for their own
+noncommercial purposes under 2.4-2.7. Ordinary gameplay byproducts and
 limited platform distribution are addressed in 4.7 and 10.3-10.5.
 
 Do not provide Anthropic with covered rights, Material or resulting data
@@ -107,13 +108,13 @@ Material does not count. Review notices and stop affected use on credible
 warning pending clarification. Rely in good faith on release declarations
 absent contrary evidence. No formal dependency investigation, written
 declaration, audit file, reviewer reporting or multi-year recordkeeping is
-required. Keep the brief note under 17.8 if seeking recovery for Your own
-mistake. Personal use alone creates no publication duty. Notify the
-maintainer on discovering prohibited use. Sections 4-9 still apply.
-Outside 2.7, development, code integration, redistribution, public mod
-packs, services and business activity require ordinary checks before
-changing roles. A Personal User's independent conduct does not itself
-disqualify unrelated users or the upstream author.
+required. For Your own private mistake follow 17.10 where applicable.
+Otherwise notify the maintainer on discovering prohibited use. Personal
+use alone creates no publication duty. Sections 4-9 still apply. Outside
+2.7, development, code integration, redistribution, public mod packs,
+services and business activity require ordinary checks before changing
+roles. A Personal User's independent conduct does not itself disqualify
+unrelated users or the upstream author.
 
 2.6 Present the full terms and important conditions before recipients
 exercise licensed rights. Acceptance may be recorded by signature,
@@ -278,9 +279,8 @@ training arrangement solely because of an unforeseen later transaction.
 6.1 From and including the Introduction Time, no one may use Claude or any
 other Restricted Product for any part of the Project. One prohibited use,
 even in an unrelated module or without exposing Material, triggers 16.1.
-Only 17.5-17.9 for good-faith mistakes and Section 18 for verified
-malicious injection permit restoration. Apply 6.5-6.7 to all Project
-eligibility decisions.
+Apply 17.5-17.10 to good-faith mistakes and Section 18 to malicious
+injection. Apply 6.5-6.7 to all Project eligibility decisions.
 
 6.2 Calling, running, deploying, integrating or adopting outputs counts,
 including through personnel, vendors, contractors and automation.
@@ -381,13 +381,14 @@ verified clean version. Live services, updates and maintenance count when
 they actually affect the Project. After introduction, rolling back an
 affected version does not erase its adoption.
 
-8.3 A fork, split, merger, rebuild or transfer inherits exclusion when it
-carries forward substantial implementation, key assets or development
-results and continues the original function or business. Assess code
-lineage, release history, technical purpose, control, team continuity,
-asset transfers and distribution channels together. A matching goal,
-common personnel or ownership alone is insufficient. Apply 17.9 or 18.7 as
-appropriate to descendants of a restored revision.
+8.3 A fork, split, merger, rebuild or transfer inherits the applicable
+suspension or exclusion when it carries forward substantial
+implementation, key assets or development results and continues the
+original function or business. Assess code lineage, release history,
+technical purpose, control, team continuity, asset transfers and
+distribution channels together. A matching goal, common personnel or
+ownership alone is insufficient. Apply 17.9 or 18.7 as appropriate to
+descendants of a restored revision.
 
 8.4 Apply the version rule to genuinely independent dependencies. Look for
 independent utility, separable design, maintenance and a real release
@@ -475,7 +476,7 @@ document the reason and obtain any required permission before
 distributing.
 
 10.2 Prominently display author credits, designated attribution, original
-attribution links if provided and NCAA 2.10 on a release page, mod listing,
+attribution links if provided and NCAA 2.11 on a release page, mod listing,
 credits screen, service interface or main documentation. Provide hosted
 users with the terms and important conditions before first use. Do not
 obscure provenance or imply endorsement.
@@ -538,7 +539,7 @@ distribution conditions apply. Voluntary disclosure does not authorize
 delivery to Anthropic or use of Restricted Products.
 
 11.5 License the entire covered Integrated Work within Your authority
-directly to eligible recipients under NCAA 2.10. Respect compatible terms
+directly to eligible recipients under NCAA 2.11. Respect compatible terms
 on independent components. Withholding source does not limit rights in
 copies supplied or waive Sections 4-10, the contribution terms in Section
 13, the records and summaries in Section 14 or applicable incident duties.
@@ -554,7 +555,7 @@ remove recipients' rights. Payment or donations never override exclusions.
 
 13. Contributions and separate grants
 
-13.1 Before inviting or accepting a contribution, make the full NCAA 2.10
+13.1 Before inviting or accepting a contribution, make the full NCAA 2.11
 text readily available and prominently explain the grant, Project-wide
 product restrictions and limits on separate licensing and copyright
 transfers. By knowingly and intentionally submitting identified work for
@@ -572,7 +573,7 @@ authority, I control or have approval for the rights I exercise and
 disclose prior grants, sources and restrictions. I meet the author
 conditions in 13.5, with any exceptions and clean revisions disclosed
 under 13.6. I retain my rights and license my rights in the identified
-contribution directly under NCAA 2.10, including Section 3. I will not
+contribution directly under NCAA 2.11, including Section 3. I will not
 authorize Anthropic, its representatives or excluded Projects to use that
 contribution or substantially the same protected expression through
 parallel public grants, dual licenses, waivers, public-domain dedications,
@@ -594,7 +595,7 @@ relabel commissioned work. Retain proportionate evidence of the version,
 notice, submission and authority under Section 14. Ordinary repository
 records may suffice.
 
-13.4 By affirmatively designating their own work under NCAA 2.10 after
+13.4 By affirmatively designating their own work under NCAA 2.11 after
 notice, a founding author or rights holder accepts 9.5 and this Section in
 their applicable roles. A dated release or authorized commit identifying
 the work and license can record adoption. No separate form or signature is
@@ -611,7 +612,7 @@ Project code, including my own. I accept this as an adoption condition and
 a commitment under this License even when exercising my own rights. I
 confirm compliance for my work from that time subject to 13.6. No promise
 about earlier tool use is required. Removal alone does not restore
-eligibility. Sections 17.5-17.9 and 18 govern restoration.
+eligibility. Sections 17.5-17.10 and 18 govern restoration.
 
 13.6 I identify the Project's Introduction Time and disclose relevant
 events from that point, including control changes, prohibited processing,
@@ -650,8 +651,8 @@ proportionate to their risks. Provide a nonsensitive summary with each
 distribution and external service stating Project, version, date, contact,
 finding and any verified exception.
 
-14.2 Except for 2.4-2.5, keep operating evidence, including applicable
-notice records, by release for three years after its last use,
+14.2 Subject to 2.4-2.5 and 14.7, keep operating evidence, including
+applicable notice records, by release for three years after its last use,
 distribution or service, whichever occurs last. Keep core declarations,
 submission, acceptance and grant records and version provenance until six
 years after the latest of last reliance on that grant and last use,
@@ -698,6 +699,20 @@ verification. Active or opaque model routes remain subject to 7.3. Never
 backdate the baseline or conceal known events. Personal Users retain the
 exemptions in 2.4-2.7.
 
+14.7 For work they release publicly, independent individual developers and
+non-corporate community teams acting on their own behalf are exempt from
+both fixed retention periods in 14.2. Donations and sales of their own
+work do not disqualify them. Companies and work commissioned, directed or
+undertaken on behalf of a company do not qualify. Ordinary sales to
+companies alone do not count as commissioned work. Assess each party and
+Project separately. The exemption does not extend to other parties or
+erase earlier independent obligations. Ordinary repository, release and
+acceptance records may suffice. Keep records needed for current compliance
+and preserve evidence for disputes, investigations and lawful holds under
+14.2. Notices, summaries, reviews, incident records and responses to
+evidence requests under 14.3 remain required where applicable. Failure to
+retain records solely for an exempt period is not a breach.
+
 15. Evasion and proof
 
 15.1 Do not use nominees, corporate shells, splits, resale, outsourcing,
@@ -716,16 +731,22 @@ tampering. Fraud does not create a right to restoration.
 16. Exclusion, suspension and surviving permissions
 
 16.1 Subject to 6.5-6.7, prohibited use, transfer or delivery, excluded
-status or inherited exclusion under Sections 4-9, or a breach of the
-original-code ban in 13.5, precludes entry or automatically and
-permanently ends affected ordinary copyright and patent grants at the
-trigger, without notice. This applies to the responsible recipient in the
-affected capacity and the affected Project, not every unrelated Project.
-Removal, rollback, renaming, transfer, later divestment and the passage of
-time alone do not cure it. The only exceptions are prospective restoration
-under 17.5-17.9 for a good-faith mistake or Section 18 for verified
-malicious injection. A later breach of an owner undertaking does not by
-itself revoke prior grants to independent compliant recipients.
+status or inherited disqualification under Sections 4-9, or breach of 13.5
+immediately blocks entry or stops ordinary copyright and patent
+permissions without notice. Classify each affected party and Project
+separately. Under 8.3 an inherited suspension remains a suspension. A
+good-faith mistake under 17.5 suspends rights until 17.9 applies. For
+innocent parties facing malicious injection, rights are suspended pending
+Section 18 review and approval. While classification is genuinely
+uncertain, suspend under 16.2. A procedural cure alone cannot lift an
+incident suspension. Other than those suspensions, the listed substantive
+violations, deliberate concealment of such events and intentional evasion
+of the ban permanently bar entry or terminate the affected grants from the
+trigger. This includes intentional prohibited use and the attacker's own
+conduct. A claim of mistake or injection cannot protect deliberate
+misconduct. Removal, transfer and time alone do not restore rights.
+Unrelated Projects and prior grants to independent compliant recipients
+are unaffected.
 
 16.2 A procedural failure alone, such as missing credit, records, required
 notice or a missed review, suspends the affected ordinary rights until
@@ -734,12 +755,13 @@ requires the same pause. A missed check alone is not conclusive proof of
 prohibited use. Stop normal distribution, deployment and operation during
 suspension. Cure does not validate past violations or override 16.1.
 
-16.3 During a curable suspension, limited compliance permission under 16.5
-survives solely to preserve, correct and supply required notices and
-records for existing releases and to conduct isolated verification. No new
-commercial delivery, production, feature release or prohibited access is
-authorized. Withdraw prohibited content as required by 9.7. No source
-publication is required to cure a procedural failure.
+16.3 During a procedural suspension under 16.2, subject to the additional
+incident permissions in Sections 17-18, limited compliance permission
+under 16.5 survives solely to preserve, correct and supply required
+notices and records for existing releases and to conduct isolated
+verification. No new commercial delivery, production, feature release or
+prohibited access is authorized. Withdraw prohibited content as required
+by 9.7. No source publication is required to cure a procedural failure.
 
 16.4 On permanent exclusion, Section 17 withdrawal overrides 16.3. Only
 narrowly necessary preservation, notification, cleanup and isolated
@@ -750,18 +772,17 @@ duties survive. Independent downstream recipients must recheck their own
 Projects; notice alone is not proof that their release is affected.
 
 16.5 Each applicable Licensor grants a limited, nontransferable,
-royalty-free copyright and necessary patent permission solely for the acts
-in 9.4, 16.3, 16.4, 17 and 18, to the extent originally licensable under
-Sections 2 and 3. It survives only as needed for those tasks. It never
-revives a patent grant terminated under 3.2. For preventive cleanup under
-9.4 or during suspension the recipient may use it. After exclusion only a
-custodian independent of excluded actors, a qualified reviewer or a
-good-faith applicant strictly within 18.2 may use it. As a limited
-exception, a person who made a good-faith mistake under 17.5 and otherwise
-eligible team members may perform the isolated work in 17.6-17.8. No other
-responsible actor, Anthropic or anyone acting for it has access under this
-permission. A custodian receives it directly, not through the excluded
-party.
+royalty-free copyright and necessary patent permission solely for the
+tasks in 9.4, 16.3, 16.4, 17 and 18, within the original scope of Sections
+2 and 3. It lasts only for those tasks and never revives a patent grant
+lost under 3.2. The recipient may perform preventive cleanup and
+suspension duties. A good-faith user and eligible team members may carry
+out isolated recovery under 17.5-17.10. Innocent applicants, eligible
+rights holders and authorized representatives may conduct isolated cleanup
+and review under Section 18. After permanent exclusion only an independent
+eligible custodian may handle Material for required containment and
+preservation. No permission extends to Anthropic, anyone acting for it or
+an intentional violator.
 
 17. Containment, cleanup and good-faith mistakes
 
@@ -807,12 +828,13 @@ independent prohibited supply, transfer or excluded status. Ignorance of
 the License alone does not excuse a deliberate choice of a known
 Restricted Product.
 
-17.6 Immediately stop affected operations and disable the offending tools,
-integrations and routes. Follow 17.1-17.3 for containment, notice and
-withdrawal. Under 16.5 the person who made the mistake or the affected
-team may inspect, remove, independently replace, rebuild and test in
-isolation solely for cleanup and verification. Do not use Restricted
-Products even for cleanup. No ordinary use may resume pending 17.9.
+17.6 Except where 17.10 applies, immediately stop affected operations and
+disable the offending tools, integrations and routes. Follow 17.1-17.3 for
+containment, notice and withdrawal. Under 16.5 the person who made the
+mistake or the affected team may inspect, remove, independently replace,
+rebuild and test in isolation solely for cleanup and verification. Do not
+use Restricted Products even for cleanup. No ordinary use may resume
+pending 17.9.
 
 17.7 Remove all content introduced by the mistake involving Claude,
 Anthropic (including parents under 1.4) or any other Restricted Product,
@@ -833,21 +855,39 @@ against trusted inputs. Rebuild affected deliverables without restricted
 inputs. If scope or cleanup remains unresolved, do not resume. Keep a
 brief dated record of the cause, affected versions, removals, notices,
 safeguards, checks and clean baseline. Record the time of recovery. Apply
-14.2 and 14.4. Personal Users need only keep this incident note while
-relying on the recovery, without a formal audit or fixed retention period.
+14.2 and 14.4. Where 17.10 applies, follow its simplified process instead.
+Other Personal Users need only keep this incident note while relying on
+the recovery, without a formal audit or fixed retention period.
 
-17.9 Once 17.5-17.8 are satisfied and no other disqualification or
-suspension applies, eligibility and otherwise available ordinary grants
-resume automatically for the affected party and clean Project from that
-time. No outside review, approval or waiting period is required. Apply the
-clean lineage rules of 18.7 to this baseline, with each separately
-affected Project completing its own applicable recovery. Sections
-18.1-18.6 and 18.8-18.9 do not govern mistakes. Each new mistake requires
-fresh cleanup and verification. False claims or incomplete cleanup confer
-no recovery. Credible new evidence triggers Sections 14 and 16. Recovery
-neither authorizes past acts nor revives rights lost under 3.2.
+17.9 Once 17.5-17.8 are satisfied, as modified by 17.10 where applicable,
+and no other disqualification or suspension applies, eligibility and
+otherwise available ordinary grants resume automatically for the affected
+party and clean Project from that time. No outside review, approval or
+waiting period is required. Apply the clean lineage rules of 18.7 to this
+baseline, with each separately affected Project completing its own
+applicable recovery. Sections 18.1-18.6 and 18.8-18.9 do not govern
+mistakes. Each new mistake requires fresh cleanup and verification. False
+claims or incomplete cleanup confer no recovery. Credible new evidence
+triggers Sections 14 and 16. Recovery neither authorizes past acts nor
+revives rights lost under 3.2.
 
-18. Verified malicious injection
+17.10 A Personal User who makes a good-faith mistake solely in private
+noncommercial use under 2.4-2.7 may use this simpler process if no
+affected work was distributed and no other party or shared system was
+exposed, apart from incidental transmission under 17.5. In place of the
+ordinary procedures in 17.1-17.3, 17.6 and 17.8, stop immediately, disable
+the route, remove all incident content and derivatives under 17.7, restore
+or rebuild from clean inputs and personally verify the result. Request
+deletion of external copies under 17.2 where relevant. Keep a short
+private note of the date, mistake, cleanup and verified clean state while
+relying on recovery. No routine notices to maintainers, Licensors or
+downstream users, formal audit or outside approval are required. Preserve
+required evidence. If scope or cleanup is uncertain, stay paused. If
+others were affected, use the ordinary process. This includes any exposure
+of another party or shared system beyond the incidental transmission
+itself. Section 17.9 governs resumption.
+
+18. Rights holder review of malicious injection
 
 18.1 The exception requires all of the following:
 (a) Verifiable evidence shows intentional, unauthorized planting of
@@ -866,51 +906,40 @@ controls under 18.8.
 misselection, mere ignorance or an unsupported allegation is insufficient
 for Section 18. See 17.5-17.9 for good-faith mistakes.
 
-18.2 A good-faith applicant not personally responsible for the prohibited
-conduct and an eligible reviewer may perform only necessary isolated
-forensic, cleanup and verification work pending decision. Preserve a
-timeline, diffs, authority records, submission and acceptance records,
-routing evidence, cleanup inventory and reproducible rebuild results.
-Apply 14.4. Do not resume production or release during review.
+18.2 The innocent applicant may isolate, inspect, clean, rebuild and test
+under 16.5. Keep a proportionate account of the event, affected revisions,
+removals, clean inputs, test results and safeguards. Supply necessary
+evidence securely under 14.4. Keep ordinary operations and releases
+suspended until 18.6 applies.
 
-18.3 The applicant selects and pays an independent reviewer with
-documented expertise in software provenance and incident investigation.
-Disclose qualifications, fees, clients relevant to conflicts and
-relationships with the parties. No party, event participant, affiliate or
-employee of a party, stakeholder in the outcome or conflicted person may
-review. A disclosed ordinary fee is allowed; fees contingent on outcome
-are prohibited. Disclose every previous review of the event, including
-adverse, incomplete and withdrawn reviews, reasons for replacing reviewers
-and available findings. The new reviewer must address material prior
-findings. Concealing an adverse review is material concealment under 18.6.
+18.3 Identify the holders of rights in the affected code or other affected
+Material. Each must review and approve recovery within its authority. A
+representative authorized by all of them may review and approve once for
+all under 19.4. A sole rights holder may review its own cleanup if
+eligible under 18.1. Repository control alone confers no authority. No
+outside auditor, paid review, signed expert report or objection period is
+required.
 
-18.4 Require a signed report addressing each condition, preceding
-findings, methods, evidence, limits, corrective tests, exact cleaned
-revisions and affected branches. Send it and a secure means of checking
-its basis to each affected Licensor or their expressly authorized
-representative under 19.4. A passing report starts a 30-calendar-day
-window for reasoned written objections on the day after the last confirmed
-delivery. A material change to the report restarts notice and the window.
-Without delivery use 18.5. Silence alone never restores eligibility.
+18.4 Review the evidence against 18.1 and 18.8. Identify the Project,
+incident, cleaned revisions and branches, remaining risks and corrective
+tests. Record the reviewer's identity, authority, date and explicit
+decision in a traceable form, such as a repository entry or email. Review
+only what is needed to determine eligibility. Do not require public source
+disclosure.
 
-18.5 A timely written objection identifying contrary evidence, missing
-conditions or reviewer conflicts blocks restoration. Resolve every
-objection in writing or obtain a binding determination. All affected
-parties may agree in writing on a different qualified neutral, authority,
-costs and binding procedure. Otherwise seek a ruling in a competent forum.
-Unreachable parties cannot be bound merely by appointment of a private
-reviewer. Missing delivery requires effective service under 19.4 with full
-review, or a binding ruling resolving notice and the merits. No unilateral
-override is allowed.
+18.5 An outstanding refusal, missing approval or unresolved authority
+leaves recovery pending. Silence, public notice and unsuccessful contact
+do not count as approval. Document attempts under 19.3. Address identified
+deficiencies and resubmit for review. A change affecting the cleanup or
+reviewed scope requires approval of the updated baseline.
 
-18.6 Restore eligibility prospectively only after a passing independent
-report and either expiration of the window with all objections resolved,
-or a binding determination under 18.5 resolving notice, eligibility and
-objections. Record the effective date and verified revisions. A ruling may
-require a fresh report. Restoration never licenses the attacker, validates
-earlier acts or overrides 3.2. Material falsification or concealment
-invalidates restoration. Credible new evidence triggers Sections 14 and
-16.
+18.6 Once 18.1 is satisfied and the last required approval under 18.3-18.5
+is recorded, eligibility and otherwise available grants resume immediately
+for the approved clean revisions, subject to any separate suspension or
+exclusion. Record the effective time. No additional waiting period
+applies. Recovery does not license the attacker, validate earlier acts or
+override 3.2. Material falsification or concealment invalidates recovery.
+Credible new evidence triggers Sections 14 and 16.
 
 18.7 Each verified clean revision becomes a restoration baseline for the
 named Project. Its traceable clean descendants and new forks based solely
@@ -918,18 +947,18 @@ on that clean lineage for the affected code inherit clearance of that
 event without repeat proceedings. Document lineage and check all new
 inputs and independent eligibility. Old affected forks, mixed histories
 containing unresolved changes and downstream Projects already affected do
-not automatically recover. They may join a common review with individual
-findings or establish their own cleanup and restoration under this
-Section. Clean history before a fork is not retroactively disqualified
-solely by a later incident elsewhere. A new incident requires fresh
-review.
+not automatically recover. Each must qualify separately under 17.9 or
+Section 18 as applicable. A common review may record separate findings.
+Clean history before a fork is not retroactively disqualified solely by a
+later incident elsewhere. A new incident requires fresh review.
 
 18.8 Record the cause, remedy and successful control tests before
-restoration. For repeated events require an expanded independent review of
-earlier incidents, prior remediation, remaining exposure, repository
-access and build integrity. Demonstrate effective additional safeguards
-and follow-up monitoring. Repetition alone is not an automatic denial, but
-a failure to correct known weaknesses can defeat 18.1.
+restoration. For repeated events require an expanded review by the rights
+holders or their authorized representative of earlier incidents, prior
+remediation, remaining exposure, repository access and build integrity.
+Demonstrate effective additional safeguards and follow-up monitoring.
+Repetition alone is not an automatic denial, but a failure to correct
+known weaknesses can defeat 18.1.
 
 18.9 For an innocent party that promptly removes a malicious injection,
 confine the inquiry to the affected scope, evidence of unauthorized
@@ -958,22 +987,19 @@ include cessation, damages and other relief.
 
 19.3 Use documented contacts, private security channels or agreed
 traceable addresses. Record reasonable attempts if contact fails. Attempts
-alone are not confirmed delivery under 18.4. Applicable law and competent
-forums are determined by law. Independently operable provisions survive
-invalidity of another provision to the extent legally permitted.
+alone do not constitute approval under Section 18. Applicable law and
+competent forums are determined by law. Independently operable provisions
+survive invalidity of another provision to the extent legally permitted.
 
-19.4 Use a shared representative only with documented authority
-identifying the rights and Licensors represented. For unreachable parties
-try recorded alternative channels and lawful substituted service
-authorized by a competent forum. Document proof and effective date. For
-18.4 a confirmed receipt, authorized agent's receipt or legally effective
-substituted service suffices. Posting a public notice alone does not. A
-binding forum selection or applicable law must follow a valid separate
-agreement or applicable legal rules.
+19.4 A shared representative under 18.3 must have documented authority
+from each affected rights holder covering the identified work and the
+power to review and approve recovery. Keep the scope of that authority
+with the decision. A binding forum selection or applicable law must follow
+a valid separate agreement or applicable legal rules.
 
 20. Version and license document
 
-20.1 Only NCAA 2.10 applies when selected. English is the sole controlling
+20.1 Only NCAA 2.11 applies when selected. English is the sole controlling
 text. Translations are informational. There is no automatic upgrade,
 choice of other variants or implied dual license. Companion documents do
 not independently license Material. Earlier releases do not change terms
@@ -989,9 +1015,10 @@ the restrictions in Sections 4-6 for Material.
 
 20.3 The original license publisher or its expressly designated successor
 maintains official editions. This edition is identified by the LICENSE
-file at tag NCAA-2.10 in the publisher's original OpenSource-Licenses Git
-repository. Identify the publisher and distribute a trusted release
-reference with copies where available. For provenance checks, compare the
-commit and exact file digest through an independently trusted channel. A
-tag or checksum by itself does not authenticate the publisher. Mirrors and
-forks cannot designate official editions.
+file at tag NCAA-2.11 in the official repository at
+https://github.com/TsumugiWenders/NCAA. Identify the publisher and
+distribute a trusted release reference with copies where available. For
+provenance checks, compare the commit and exact file digest through an
+independently trusted channel. A tag or checksum by itself does not
+authenticate the publisher. Mirrors and forks cannot designate official
+editions.

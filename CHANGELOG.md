@@ -1,5 +1,13 @@
 # Release history
 
+## NCAA 2.11
+
+- Good-faith mistakes and malicious injection suspend rights for eligible users pending recovery. Intentional prohibited use, concealment and deliberate evasion permanently disqualify the responsible party and affected project under 16.1.
+- For a private noncommercial mistake confined to personal use under 17.10, stop immediately, disable the route, remove all incident content and derivatives, restore a clean copy and verify it yourself. Request deletion of any external copies. Keep a short private note of the date, mistake, cleanup and clean state. No routine notices or outside approval are required. If others were affected, follow the ordinary process.
+- Independent individuals and non-corporate community teams publicly releasing their own work are exempt from the three-year and six-year retention periods under 14.7. Donations and sales of their own work are allowed. Companies and company-commissioned projects remain subject to both periods. Keep current compliance records and preserve evidence for disputes, investigations and legal holds.
+- After malicious injection, each affected rights holder must review and approve the cleanup, or a representative authorized by all of them may approve once. A sole eligible owner may review their own work. Once Section 18 is satisfied, recovery takes effect with the last required approval. No outside auditor or waiting period is required.
+- Section 20.3 identifies the official TsumugiWenders/NCAA repository.
+
 ## NCAA 2.10
 
 - For a good-faith mistake, stop affected operations immediately, disable the route, notify affected parties and remove all content and derivatives attributable to the incident. Keep lawful earlier work. Verify the cleanup and record the clean revision and recovery time. Eligible projects resume automatically without third-party approval under Sections 17.5-17.9.

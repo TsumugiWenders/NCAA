@@ -1,6 +1,6 @@
-# NCAA 2.10 compliance and incident guide
+# NCAA 2.11 compliance and incident guide
 
-Players and individual developers acting privately for their own noncommercial purposes under Sections 2.4-2.7 do not maintain routine files. Keep the brief incident note below if relying on Section 17.9. Other participants should keep completed records private and publish only the release summary. Use Sections 14.2 and 14.4 for all evidence.
+Players and individual developers acting privately for their own noncommercial purposes under Sections 2.4-2.7 do not maintain routine files. Use the private note under 17.10 for a qualifying personal mistake. Other participants should keep completed records private and publish only the release summary. Use Sections 14.2 and 14.4 for all evidence.
 
 ## Establish the cutoff
 
@@ -12,7 +12,7 @@ Record the earliest adoption of any NCAA version or actual use of covered materi
 
 Show the full license or a direct link before submission. A project may use the following notice alongside its contribution instructions.
 
-> By intentionally submitting this work for inclusion after notice of NCAA 2.10, you accept the applicable terms, grant the rights you control and confirm authority. Sections 6, 9.5 and 13 restrict Claude and Anthropic use, parallel grants and copyright transfers. No separate signature is required.
+> By intentionally submitting this work for inclusion after notice of NCAA 2.11, you accept the applicable terms, grant the rights you control and confirm authority. Sections 6, 9.5 and 13 restrict Claude and Anthropic use, parallel grants and copyright transfers. No separate signature is required.
 
 Record the notice version, submission date, contributor, scope and authority using ordinary project records. If prior notice or intent is unclear, obtain an affirmative reply or resubmission. Keep sensitive details private. The separate controlled-delivery and incident-review rules still apply.
 
@@ -46,18 +46,24 @@ Check platform permissions, downstream obligations, and the [platform checklist]
 
 ## Clocks
 
-Source disclosure is optional for all parties. Section 14.2 still requires compliance records. Use verifiable alternatives to sharing code under 14.4.
+Source disclosure is optional for all parties. Independent individuals and non-corporate community teams publicly releasing their own work are exempt from the three-year and six-year retention periods under 14.7. Donations and sales of their own work are allowed. Companies and company-commissioned projects remain subject to both periods. Keep current compliance records and preserve evidence for disputes, investigations and legal holds. Use verifiable alternatives to sharing code under 14.4.
 
 | Subject | Rule |
 | --- | --- |
 | Operating evidence | Three years from the last use, distribution or service of that release. |
 | Core declarations, grants and provenance | Six years from the latest relevant reliance or activity across all covered releases. Recalculate if reliance resumes. |
 | Evidence request | Respond within 30 calendar days of receipt unless extended in writing. |
-| Objections | Allow 30 calendar days beginning the day after the last confirmed delivery of a passing report. Restart for material changes. |
+| Injection review | Resume only after the required approvals under 18.6. No waiting period applies. |
 
 Preserve evidence during disputes, anticipated disputes, investigations and holds. Mandatory earlier deletion prevails. Keep lawful redacted proof where possible.
 
 ## Incident checklist
+
+Good-faith mistakes and malicious injection suspend rights for eligible users pending recovery. Intentional prohibited use, concealment and deliberate evasion permanently disqualify the responsible party and affected project under 16.1.
+
+For a private noncommercial mistake confined to personal use under 17.10, stop immediately, disable the route, remove all incident content and derivatives, restore a clean copy and verify it yourself. Request deletion of any external copies. Keep a short private note of the date, mistake, cleanup and clean state. No routine notices or outside approval are required. If others were affected, follow the ordinary process.
+
+For other cases, follow the applicable steps below.
 
 1. **Uncertainty or procedural failure.** Pause affected use under Section 16.2. Resolve evidence gaps before resuming.
 2. **Prohibited event.** Stop affected operations immediately. Isolate, preserve, notify and withdraw under Section 17. Record external takedown requests and inaccessible backups. Use independent custody when access is barred. Use only the isolated permissions in 16.5.
@@ -65,14 +71,16 @@ Preserve evidence during disputes, anticipated disputes, investigations and hold
 
    > Incident date and cause ____ / affected versions and route ____ / notifications and deletion requests ____ / removals and rebuilds ____ / safeguards tested ____ / clean revision and recovery time ____
 
-4. **Injection claim.** Compile a timeline, affected branches, clean rebuild evidence, control tests, all earlier findings and changes of reviewer. Check each Section 18.1 condition. After removal focus on necessary evidence. No duty to identify or sue the attacker. Record repeat incidents, added safeguards and monitoring.
-5. **Review.** Obtain independence disclosures, noncontingent fees, credentials and a signed report. Log every affected licensor, authorized representative, secure evidence route, receipt, objection and resolution. If delivery fails follow Sections 18.5 and 19.4.
-6. **Decision.** Keep production stopped pending a passing report and the Section 18.6 decision. Record the effective date, restored baseline, descendant checks and unresolved forks. A new incident requires fresh review.
+4. **Injection claim.** Check Section 18.1. Record the event, affected branches, cleanup, tested safeguards and clean builds. Review earlier safeguards for repeat events. There is no duty to identify or sue the attacker.
+5. **Review.** After malicious injection, each affected rights holder must review and approve the cleanup, or a representative authorized by all of them may approve once. A sole eligible owner may review their own work. Once Section 18 is satisfied, recovery takes effect with the last required approval. No outside auditor or waiting period is required.
+6. **Decision.** Document each decision and the scope of any delegated authority. Missing or refused approvals leave recovery pending. Check clean descendants and unresolved forks separately.
+
+   > Project and incident ____ / clean revisions ____ / affected rights holders ____ / representative and authority ____ / checks and decision ____ / reviewer and date ____ / effective time ____
 
 ## Output undertaking for controlled deliveries
 
 Obtain binding written terms before controlled supply, including to end users and commercial API or SaaS customers. Record electronic acceptance and covered deliveries. Identify the outputs, recipient, beneficial buyers, parties, effective date and governing agreement. Adapt this example to the transaction.
 
-> For the identified Final Outputs, the recipient will not supply Anthropic as defined in NCAA 2.10, directly or indirectly, even through later sales of general data or software. Before any onward transfer the recipient will secure equivalent written obligations, even if originally purchasing solely for its own use. This covers later processed results that meet Section 4.8. The recipient will promptly report diversion and stop affected supply.
+> For the identified Final Outputs, the recipient will not supply Anthropic as defined in NCAA 2.11, directly or indirectly, even through later sales of general data or software. Before any onward transfer the recipient will secure equivalent written obligations, even if originally purchasing solely for its own use. This covers later processed results that meet Section 4.8. The recipient will promptly report diversion and stop affected supply.
 
 Authorized parties, evidence of acceptance, scope and dates ____

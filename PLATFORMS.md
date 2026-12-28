@@ -1,6 +1,6 @@
 # Distribution platform review
 
-NCAA 2.10 grants limited operational permission. It cannot change a platform's terms or establish the platform's acceptance. Complete a separate check for each game, release and channel.
+NCAA 2.11 grants limited operational permission. It cannot change a platform's terms or establish the platform's acceptance. Complete a separate check for each game, release and channel.
 
 | Check | Evidence to retain privately |
 | --- | --- |

@@ -1,5 +1,10 @@
 # Release history
 
+## NCAA 2.8
+
+- Source disclosure is optional for internal use, external distribution and hosted services. Binary-only releases are permitted. Section 11 retains downstream licensing without source hosting, link repair or mirror duties. Attribution, use restrictions and compliance records still apply.
+- Stop using newly restricted tools at the effective transfer of control, including older local versions. Lawful outputs completed before transfer remain usable and distributable. Their presence alone requires no removal of Git history, tags, mirrors or archives.
+
 ## NCAA 2.7
 
 - Removed the separate contributor agreement and mandatory contributor signatures. Section 13 now uses intentional submission after notice or affirmative adoption by an authorized owner.

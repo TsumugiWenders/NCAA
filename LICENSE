@@ -1,24 +1,24 @@
-NCAA License 2.7
-LicenseRef-NCAA-2.7
+NCAA License 2.8
+LicenseRef-NCAA-2.8
 
 IMPORTANT CONDITIONS
 
-Commercial use is allowed for eligible Projects. Publish the complete
-covered source of an Integrated Work, even for internal production. The
-Project-wide ban on Claude and other Restricted Products starts at first
-NCAA introduction under 6.5. Earlier use is disregarded under 6.6. A
-single prohibited use from that point can permanently exclude the Project.
-Only verified malicious injection has a restoration procedure. Private
+Commercial use is allowed for eligible Projects. Source disclosure is
+optional in all settings, including binary distribution. The Project-wide
+ban on Claude and other Restricted Products starts at first NCAA
+introduction under 6.5. Earlier use is disregarded under 6.6. A single
+prohibited use from that point can permanently exclude the Project. Only
+verified malicious injection has a restoration procedure. Private
 noncommercial mod edits need not be published. Ordinary gameplay
 byproducts and limited platform distribution are addressed in 4.7 and
 10.3-10.5.
 
 Do not provide Anthropic with covered rights, Material or resulting data
-or software. After an acquisition, stop using acquired tools and their
-earlier outputs as specified in Section 9. Intentional submission after
-notice or affirmative adoption carries the commitments in Section 13. No
-separate contributor agreement or signature is required. Read the complete
-terms before relying on this License.
+or software. Stop using newly restricted tools at transfer of control.
+Section 9 protects lawful outputs completed before transfer. Intentional
+submission after notice or affirmative adoption carries the commitments in
+Section 13. No separate contributor agreement or signature is required.
+Read the complete terms before relying on this License.
 
 1. Scope and definitions
 
@@ -40,9 +40,9 @@ modifying Material or integrating it into a product or service, including
 its cooperating front ends, back ends, modules, custom plugins and
 dedicated services, regardless of linking, process or network boundaries.
 Merely running an unchanged standalone product or passing on an unchanged
-copy does not create an Integrated Work. Section 11 defines source
-exceptions. They do not narrow the Project for eligibility purposes. See
-2.4 for independent mods installed together.
+copy does not create an Integrated Work. Withholding source does not
+narrow the Project for eligibility purposes. See 2.4 for independent mods
+installed together.
 
 1.4 "Anthropic" means Anthropic PBC, its direct and indirect parents,
 subsidiaries, entities under common control and successors to the relevant
@@ -139,8 +139,8 @@ other applicable bans remain.
 moving a private edit into any other nonexempt activity, satisfy the
 ordinary entry, history, contribution and release duties. Review activity
 from the Introduction Time, including private stages from that point.
-Publish corresponding source by the first nonexempt trigger under 11.1. A
-private label cannot cure previous prohibited use.
+Source disclosure remains optional under Section 11. A private label
+cannot cure previous prohibited use.
 
 3. Patents
 
@@ -177,16 +177,15 @@ and intended onward delivery for transactions and access points You
 control. Refuse excluded orders and block identified prohibited access
 promptly.
 
-4.3 Nondirected public availability, including required Section 11
+4.3 Nondirected public availability, including voluntary source
 publication, is not by itself targeted delivery or a grant to Anthropic.
 No universal visitor identification or registration is required. This does
 not permit granting Anthropic rights, arranging delivery or knowingly
 fulfilling its request. Do not design anonymous paths to enable excluded
 access. On credible notice, promptly investigate, preserve proportionate
 evidence, restrict identified routes within Your control and record the
-outcome. Do not close general public source access merely to screen
-anonymous visitors. An unidentified third party's unsolicited access alone
-does not disqualify the publisher.
+outcome. An unidentified third party's unsolicited access alone does not
+disqualify the publisher.
 
 4.4 Benefit under this Section includes a material direct advantage
 arranged for Anthropic, such as joint development for its use, contract
@@ -266,11 +265,10 @@ arrange a staged transfer through an apparently unrelated model or lab.
 
 5.3 This training restriction targets Claude and Anthropic. Training or
 evaluation for an independent, unrelated model is not prohibited solely
-because it involves AI. The other conditions still apply, including source
-release where applicable and the prohibition on later supply of Final
-Outputs to Anthropic under 4.5-4.9. An independent activity does not
-retroactively become a prohibited training arrangement solely because of
-an unforeseen later transaction.
+because it involves AI. The other conditions still apply, including the
+prohibition on later supply of Final Outputs to Anthropic under 4.5-4.9.
+An independent activity does not retroactively become a prohibited
+training arrangement solely because of an unforeseen later transaction.
 
 6. Project-wide eligibility
 
@@ -325,11 +323,11 @@ required for that period.
 operation, integration or invocation of a Restricted Product itself. Stop
 active sessions, routing, jobs and automated processing before
 introduction. New processing or new restricted outputs from that point
-count, even for work begun earlier. This timing rule controls 6-8, 13-16
-and the treatment of earlier outputs in 9.3. It does not authorize
-Anthropic, delivery to it, copyright transfers to it or evasion. It does
-not erase independent obligations or breaches under earlier grants.
-Section 20.1 applies.
+count, even for work begun earlier. This timing rule covers 6-8 and 13-16.
+Section 9.3 separately protects outputs completed before transfer of
+control. It does not authorize Anthropic, delivery to it, copyright
+transfers to it or evasion. It does not erase independent obligations or
+breaches under earlier grants. Section 20.1 applies.
 
 7. Provenance, models and routing
 
@@ -407,31 +405,27 @@ for the controlled recipient and affected Projects, without notice. If
 unexpected, act immediately on discovery under Section 17. A mere proposal
 without control, prohibited use or delivery does not trigger this clause.
 
-9.3 When a formerly independent product or provider enters the scope of
-1.4-1.5 through a control change, the restriction begins at the effective
-transfer of control. Stop using the acquired products immediately,
-including old local installations. From that point do not use, adopt,
-distribute, deploy, maintain in service or rely on their outputs in a
-Project, including outputs completed before acquisition but at or after
-the Introduction Time. Section 6.6 preserves earlier completed artifacts,
-never the acquired tool itself. Remove, isolate or independently replace
-only the prohibited tools and affected outputs before resuming. Lawful
-use alone does not retroactively trigger exclusion. Prohibited use at or
-after both control change and introduction triggers 16.1 even if
-discovered later. This rule does not excuse earlier prohibited conduct or
-override 9.2.
+9.3 When a formerly independent product or provider first comes within
+1.4-1.5 through a change of control, the restriction begins at the
+effective transfer of control. Stop all use immediately, including old
+local copies, indirect calls, automated tasks and jobs already in
+progress. Subject to 6.5-6.7, prohibited use from that instant triggers
+16.1 even if discovered later. Outputs lawfully completed before transfer
+remain eligible regardless of Introduction Time. You may retain, adopt,
+use, modify, rebuild, deploy and distribute them later without using
+Restricted Products, subject to other applicable rights and conditions.
+Later publication alone does not change completion time. This protection
+does not cover the acquired tool itself, processing by it at or after
+transfer or the results of that processing. It does not excuse independent
+violations or override 9.2.
 
 9.4 Recheck ownership on credible notice and material supplier changes. If
-uncertain, suspend affected paths under 7.3. If no post-transfer
-prohibited use occurred, isolated nonoperational retention strictly for
-legal evidence, removal, replacement or verifying cleanup is not continued
-use. Exclude artifacts preserved by 6.6 from withdrawal. Withdraw affected
-public copies and replace them with compliant versions where necessary.
-This withdrawal overrides 11.5 only for incompatible copies. Follow 16.3
-for remaining lawful publication and 16.5 for limited handling. This does
-not reinstate a Project that continued using outputs after the cutoff.
-Personal Players need only follow 2.4-2.5 on notice, without an
-independent ownership audit.
+uncertain, suspend affected paths under 7.3. Disable or replace the
+acquired tool before resuming affected operations. Isolated nonoperational
+retention strictly for evidence, removal, replacement or cleanup
+verification is not continued use. Follow 16.5 for limited handling.
+Cleanup does not reverse exclusion under 16.1. Personal Players follow
+2.4-2.5 on notice without an independent ownership audit.
 
 9.5 Rights holders adopting Section 13 must refuse any direct or indirect
 acquisition by Anthropic of copyright in the covered work or its protected
@@ -453,17 +447,16 @@ insufficient. Claude in all forms, its derivatives and successors to the
 relevant Anthropic business remain covered despite a sale or spin-off.
 Divestment does not restore an excluded Project.
 
-9.7 At the cutoff stop serving affected files, including publicly
-accessible Git history, tags, mirrors and release archives under Your
-control. Where needed, restrict public access to affected revisions while
-preserving an isolated private evidence copy as allowed by 9.4. Use a
-clean release or separate clean public repository to maintain access to
-unaffected required source. A tag deletion alone is insufficient if
-affected contents remain publicly accessible. Do not destroy required
-evidence. Notify reachable maintainers, mirrors and downstream recipients
-about affected versions and request withdrawal. You need not control
-independent forks. Their operators must assess their own use. Personal
-Players follow 2.5 and 17.4.
+9.7 No withdrawal, history rewrite or downstream recall is required solely
+because a public copy, Git commit, tag, mirror or release archive contains
+outputs protected by 9.3. Stop serving prohibited content under Your
+control, including through historical revisions. Restrict only affected
+content where possible. Deleting a tag alone may leave prohibited files
+accessible. Preserve required evidence, notify reachable maintainers,
+mirrors and downstream recipients of prohibited versions and request
+withdrawal. Independent forks remain their operators' responsibility.
+Sections 16-17 govern actual violations. Personal Players follow 2.5 and
+17.4.
 
 10. Distribution and attribution
 
@@ -478,11 +471,10 @@ document the reason and obtain any required permission before
 distributing.
 
 10.2 Prominently display author credits, designated attribution, original
-source if provided, NCAA 2.7 and the relevant source location on a release
-page, mod listing, credits screen, service interface or main
-documentation. Provide hosted users with the terms and important
-conditions before first use. Do not obscure provenance or imply
-endorsement.
+attribution links if provided and NCAA 2.8 on a release page, mod listing,
+credits screen, service interface or main documentation. Provide hosted
+users with the terms and important conditions before first use. Do not
+obscure provenance or imply endorsement.
 
 10.3 An eligible distributor may give an eligible hosting or workshop
 platform only the nonexclusive operational permissions necessary to store,
@@ -497,148 +489,62 @@ software rights directly under 2.2.
 
 10.4 Verify platform and application-specific terms before upload and upon
 material changes. Confirm authority over each included component, ability
-to preserve notices, supply the source URL and comply with access
-restrictions, takedowns and onward terms. The platform's binding written
-terms may satisfy 4.6 only if they actually provide equivalent protection
-for controlled delivery. For a public listing, distinguish the handoff to
-the platform from subsequent nondirected public access. Do not upload
-where mandatory terms conflict or required rights are missing. No service,
-including Steam Workshop, is deemed compatible by name.
+to preserve notices and comply with access restrictions, takedowns and
+onward terms. The platform's binding written terms may satisfy 4.6 only if
+they actually provide equivalent protection for controlled delivery. For a
+public listing, distinguish the handoff to the platform from subsequent
+nondirected public access. Do not upload where mandatory terms conflict or
+required rights are missing. No service, including Steam Workshop, is
+deemed compatible by name.
 
 10.5 Operational permission lasts only while necessary for compliant
 distribution, subject to Sections 16-17. Stop new platform delivery if
 authority ends. Previously valid independent grants are governed by 19.1.
 A platform acting solely in the narrow role in 10.3 may rely on the
-publisher's current compliance summary and source link absent contrary
-evidence. Purely mechanical hosting and formatting do not alone create a
-new Integrated Work or original contribution. This does not excuse
-prohibited use, missing source, failure to act on notice or separate
-obligations for original changes.
+publisher's current compliance summary absent contrary evidence. Purely
+mechanical hosting and formatting do not alone create a new Integrated
+Work or original contribution. This does not excuse prohibited use,
+failure to act on notice or separate obligations for original changes.
 
-11. Public source for the whole Integrated Work
+11. Optional source disclosure and downstream licensing
 
-11.1 Except for 2.7 and the testing allowance below, at or before the
-earliest actual use, operation, distribution, publication or provision of
-a service involving an Integrated Work, publish its entire corresponding
-source for that version to the public free of charge. This includes
-private deployments, internal business use, paid releases and hosted
-services. Local editing, builds and isolated testing solely to prepare
-release may precede publication. They may not serve users, customers or
-production operations.
+11.1 This License never requires You to publish, provide or offer source
+code to the public, recipients, users or any other party, free of charge
+or otherwise. This applies to Material and the entire Integrated Work,
+including modifications, internal production, testing, commercial
+distribution and hosted services. You may distribute binaries alone.
 
-11.2 Include the preferred editable form of all covered modules, necessary
-assets, build and install scripts, safe example configurations, exact
-dependency versions, necessary patches and instructions to rebuild and run
-the work. Diffs, obfuscated code, binaries or incomplete fragments alone
-are insufficient. Omit secrets, private personal information and
-production data that is not source. Preserve lawful notices under 10.1.
-Provide safe working substitutes where needed. Include generators,
-build-time inputs, effective feature flags and dynamically loaded covered
-modules necessary for materially equivalent functionality. Bit-for-bit
-reproducibility is not required.
+11.2 You may withhold editable assets, build scripts, configurations and
+other development files. You need not provide a source URL, host or mirror
+archives, repair links or maintain source availability. Declining or
+ending voluntary source access alone does not suspend rights or require
+distribution to stop.
 
-11.3 Exclude independent host games, operating systems, external runtimes,
-independently supplied SDKs, ordinary libraries, tools and general
-services that exist independently of the Project and contain no Material.
-Identify their versions, functions, applicable terms and lawful
-acquisition steps. Recipients may need their own lawful copy. Preserve
-notices and do not redistribute without authority.
+11.3 Respect independent rights and obligations for host games, libraries,
+third-party assets and other components. This License grants no authority
+to disclose third-party material or override separate obligations,
+including source duties under other applicable grants.
 
-11.4 Publish original and commissioned Project assets in their preferred
-editable form. For independently created, separately licensed stock art,
-fonts, sound or similar assets containing no Material, identify the exact
-asset, rights, source, acquisition steps and integration requirements
-instead of redistributing restricted originals. Publish Your editable
-changes separately, such as a lawful patch or overlay. Include safe
-substitutes or sufficient instructions for lawful owners to rebuild.
-Custom commissions, integration code, dedicated back ends and moved or
-relabeled Project resources cannot use these exceptions. If necessary
-rights are missing, replace the component or refrain from the triggering
-activity. Source exceptions never waive eligibility checks.
+11.4 If You share source, the same eligibility, notice, attribution and
+distribution conditions apply. Voluntary disclosure does not authorize
+delivery to Anthropic or use of Restricted Products.
 
 11.5 License the entire covered Integrated Work within Your authority
-directly to eligible recipients under NCAA 2.7. Respect compatible terms
-on independent components. Provide a working public source URL without
-payment, registration or individual approval, with release and revision
-identifiers. Keep each version available while You use, distribute or
-serve it. Unless 11.9 applies, keep it available for three more years
-after the last of those activities ends. For Sections 11 and 14,
-maintaining a source archive solely for mandatory compliance does not by
-itself restart a retention or availability period. Unchanged
-redistributors may link to a compliant upstream copy while it remains
-available. Sections 9.4, 9.7, 16 and 17 govern suspension and withdrawal.
-
-11.6 Pre-release testing under 11.1 requires an isolated environment, a
-defined release goal and documented test scope. It ends when a build
-serves actual operations, external users, customers or public or
-invite-only beta participants. Only personnel acting solely as controlled
-testers within the development team may participate before publication.
-Production decisions, live customer workloads or business benefit beyond
-testing trigger publication regardless of labels, duration or payment. Use
-synthetic or sanitized test data.
-
-11.7 Provide reasonably continuous access and usable archives without
-artificial download barriers. Match binaries and deployments to exact
-source revisions and build instructions. Test retrieval, extraction and
-rebuilding on release and after changes. For developers covered by 11.9,
-apply 11.10 instead of the outage rules that follow. For an unexpected
-outage of a previously compliant source, document discovery and promptly
-restore it or supply an equivalent public mirror within seven calendar
-days of discovery. This repair window excludes deliberate obstruction,
-missing initial source and mismatched code. Do not distribute new copies
-without a working source link. If unresolved by the deadline, 16.2
-applies. Add each outage to the availability period once. Repeated outages
-require a documented fix and reliable fallback. A brief return of access
-without resolving the same underlying failure does not restart the repair
-window.
-
-11.8 Each redistributor is responsible for source access for its own
-distributed versions, including unchanged binaries. Subject to 11.9-11.10,
-secure the ability to maintain an authorized mirror or equivalent fallback
-for the required period. If upstream access fails, stop new distribution
-without a working link and apply the applicable outage rule in 11.7 or
-11.10. Notify reachable recipients of the replacement location. Never
-mirror withdrawn prohibited content. Prior lawful copies need not be
-recalled solely for a link outage.
-
-11.9 An independent individual developer or a non-corporate community team
-acting on its own behalf qualifies for source hosting relief. Donations
-and selling or licensing the developer's own work directly or through a
-marketplace do not disqualify the developer. An ordinary purchase by a
-business does not alone constitute a commission. Companies and Projects
-developed for, commissioned by, directed by or carried out on behalf of a
-company do not qualify, even through an individual account. Determine
-eligibility separately for each party and Project. An independent upstream
-author does not exempt a company downstream, and a company's separate use
-does not remove the author's relief. Prior obligations incurred in a
-nonqualifying capacity survive a change of status.
-
-11.10 For qualifying activity under 11.9, no three-year post-activity
-hosting, downtime extension, standing mirror, advance fallback or
-seven-day repair deadline applies. Publish complete matching source on
-time and keep it accessible during active use, distribution or service.
-For an unexpected outage of previously compliant source, take reasonable
-steps upon discovery to restore access or provide a working replacement.
-Pause new distribution while the link is broken, including disabling
-affected downloads under Your control. You may retire the version instead.
-Once Your use, distribution and service of that version all end, no
-further hosting or repair is required. Restore working access before
-resuming. A good-faith outage alone does not suspend other rights while
-these conditions are met. Missing initial source, mismatched source,
-deliberate obstruction and failure to follow this clause remain subject to
-16.2. Section 14.2 recordkeeping is unchanged.
+directly to eligible recipients under NCAA 2.8. Respect compatible terms
+on independent components. Withholding source does not limit rights in
+copies supplied or waive Sections 4-10, the contribution terms in Section
+13, the records and summaries in Section 14 or applicable incident duties.
 
 12. Commercial use
 
 12.1 Eligible Projects may sell products, accept commissions, conduct
-internal business and charge for subscriptions or support. Do not charge
-for access to required public source or use contracts, technical barriers
-or extra conditions to remove recipients' rights. Payment or donations
-never override exclusions.
+internal business and charge for subscriptions or support. Do not use
+contracts, technical barriers or extra conditions to remove recipients'
+rights. Payment or donations never override exclusions.
 
 13. Contributions and separate grants
 
-13.1 Before inviting or accepting a contribution, make the full NCAA 2.7
+13.1 Before inviting or accepting a contribution, make the full NCAA 2.8
 text readily available and prominently explain the grant, Project-wide
 product restrictions and limits on separate licensing and copyright
 transfers. By knowingly and intentionally submitting identified work for
@@ -656,7 +562,7 @@ authority, I control or have approval for the rights I exercise and
 disclose prior grants, sources and restrictions. I meet the author
 conditions in 13.5, with any exceptions and clean revisions disclosed
 under 13.6. I retain my rights and license my rights in the identified
-contribution directly under NCAA 2.7, including Section 3. I will not
+contribution directly under NCAA 2.8, including Section 3. I will not
 authorize Anthropic, its representatives or excluded Projects to use that
 contribution or substantially the same protected expression through
 parallel public grants, dual licenses, waivers, public-domain dedications,
@@ -678,7 +584,7 @@ relabel commissioned work. Retain proportionate evidence of the version,
 notice, submission and authority under Section 14. Ordinary repository
 records may suffice.
 
-13.4 By affirmatively designating their own work under NCAA 2.7 after
+13.4 By affirmatively designating their own work under NCAA 2.8 after
 notice, a founding author or rights holder accepts 9.5 and this Section in
 their applicable roles. A dated release or authorized commit identifying
 the work and license can record adoption. No separate form or signature is
@@ -700,10 +606,10 @@ not restore eligibility.
 13.6 I identify the Project's Introduction Time and disclose relevant
 events from that point, including control changes, prohibited processing,
 malicious injection, cleanup and verified restoration. I may submit or
-designate otherwise eligible work including artifacts under 6.6, permitted
-cleanup under 9.4 or verified revisions under 18.6-18.7. I do not certify
-that disclosed events never occurred. No exception removes the obligation
-to establish authorship, authority and third-party rights.
+designate otherwise eligible work including artifacts under 6.6 or 9.3,
+permitted cleanup under 9.4 or verified revisions under 18.6-18.7. I do
+not certify that disclosed events never occurred. No exception removes the
+obligation to establish authorship, authority and third-party rights.
 
 13.7 Apply Sections 9.5 and 13 by role. Each actual creator assures
 provenance, disclosures and compliance with the ban on Restricted
@@ -752,7 +658,8 @@ agreement. Unjustified refusal, missed deadlines or unresolved eligibility
 suspend the affected activity under Section 16. Late compliance cannot
 cure permanent exclusion.
 
-14.4 All checks, notices, investigations, cleanup and Section 18 reviews
+14.4 Section 11.1 applies to all evidence requests. Use verifiable
+alternatives to source disclosure. All checks, notices, investigations, cleanup and Section 18 reviews
 use only necessary evidence. Redact personal data and secrets, use secure
 channels and permit confidential inspection or verifiable independent
 attestations instead of raw disclosure. Never require passwords, unrelated
@@ -806,35 +713,27 @@ time do not cure it. Section 18 is the only injection exception. A later
 breach of an owner undertaking does not by itself revoke prior grants to
 independent compliant recipients.
 
-16.2 Subject to the applicable outage rules in 11.7 and 11.10, a
-procedural failure alone, such as missing credit, source, records,
-required notice or a missed review, suspends the affected ordinary rights
-until corrected and eligibility verified. Subject to 14.6, unresolved
-provenance requires the same pause. A missed check alone is not conclusive
-proof of prohibited use. Stop normal distribution, deployment and
-operation during suspension. Cure does not validate past violations or
-override 16.1.
+16.2 A procedural failure alone, such as missing credit, records, required
+notice or a missed review, suspends the affected ordinary rights until
+corrected and eligibility verified. Subject to 14.6, unresolved provenance
+requires the same pause. A missed check alone is not conclusive proof of
+prohibited use. Stop normal distribution, deployment and operation during
+suspension. Cure does not validate past violations or override 16.1.
 
 16.3 During a curable suspension, limited compliance permission under 16.5
-survives solely to preserve, correct and supply required source, notices
-and records for existing releases, and to conduct isolated verification.
-Keep prior compliant source available as required by 11.5 and 11.10. No
-new commercial delivery, production, feature release or prohibited access
-is authorized. If continued publication itself would violate law, expose
-restricted content or facilitate a specific prohibited transfer that
-cannot be isolated, withdraw only what is necessary, document the reason
-and restore compliant access promptly when lawful. Never republish a
-version barred under 9.3. Except where 11.9 applies, extend the
-availability period by the length of that interruption.
+survives solely to preserve, correct and supply required notices and
+records for existing releases and to conduct isolated verification. No new
+commercial delivery, production, feature release or prohibited access is
+authorized. Withdraw prohibited content as required by 9.7. No source
+publication is required to cure a procedural failure.
 
-16.4 On permanent exclusion, Section 17 withdrawal overrides 11.5 and
-16.3. Only narrowly necessary preservation, notification, cleanup and
-isolated verification under Sections 17-18 remain permitted for the
-persons and tasks expressly listed in 16.5. No other access survives.
-Accrued liability and applicable evidence, confidentiality, notice and
-dispute duties survive. Independent downstream recipients must recheck
-their own Projects; notice alone is not proof that their release is
-affected.
+16.4 On permanent exclusion, Section 17 withdrawal overrides 16.3. Only
+narrowly necessary preservation, notification, cleanup and isolated
+verification under Sections 17-18 remain permitted for the persons and
+tasks expressly listed in 16.5. No other access survives. Accrued
+liability and applicable evidence, confidentiality, notice and dispute
+duties survive. Independent downstream recipients must recheck their own
+Projects; notice alone is not proof that their release is affected.
 
 16.5 Each applicable Licensor grants a limited, nontransferable,
 royalty-free copyright and necessary patent permission solely for the acts
@@ -1006,7 +905,7 @@ agreement or applicable legal rules.
 
 20. Version and license document
 
-20.1 Only NCAA 2.7 applies when selected. English is the sole controlling
+20.1 Only NCAA 2.8 applies when selected. English is the sole controlling
 text. Translations are informational. There is no automatic upgrade,
 choice of other variants or implied dual license. Companion documents do
 not independently license Material. Earlier releases do not change terms
@@ -1022,7 +921,7 @@ the restrictions in Sections 4-6 for Material.
 
 20.3 The original license publisher or its expressly designated successor
 maintains official editions. This edition is identified by the LICENSE
-file at tag NCAA-2.7 in the publisher's original OpenSource-Licenses Git
+file at tag NCAA-2.8 in the publisher's original OpenSource-Licenses Git
 repository. Identify the publisher and distribute a trusted release
 reference with copies where available. For provenance checks, compare the
 commit and exact file digest through an independently trusted channel. A

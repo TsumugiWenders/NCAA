@@ -1,6 +1,6 @@
-# NCAA 2.4 rights undertaking
+# NCAA 2.5 rights undertaking
 
-Keep completed records private. Attach the exact English LICENSE or a fixed copy. Complete before external work is merged and before designating any founding or internal original work under NCAA 2.4. Do not sign if existing rights conflict.
+Keep completed records private. Attach the exact English LICENSE or a fixed copy. Complete before external work is merged and before designating any founding or internal original work under NCAA 2.5. Do not sign if existing rights conflict.
 
 | Field | Entry |
 | --- | --- |
@@ -8,7 +8,7 @@ Keep completed records private. Attach the exact English LICENSE or a fixed copy
 | Signer, rights holder, contact and representative authority | ____ |
 | Role (founder, internal, external or commissioned) | ____ |
 | Files, assets, revisions or defined future submissions | ____ |
-| Exact license reference | NCAA 2.4 / ____ |
+| Exact license reference | NCAA 2.5 / ____ |
 | Employer permission, prior grants and third-party terms | ____ |
 | Tool and provenance evidence references | ____ |
 
@@ -25,10 +25,10 @@ For each role, record name, capacity, scope, authority, signature and date. Coll
 
 ## Signed promise
 
-I adopt Sections 9.5 and 13 of the attached NCAA 2.4 text for the identified work within my roles under Section 13.7. No signer grants another party's rights without authority. I understand that this limits my ability to license the same contribution elsewhere.
+I adopt Sections 9.5 and 13 of the attached NCAA 2.5 text for the identified work within my roles under Section 13.7. No signer grants another party's rights without authority. I understand that this limits my ability to license the same contribution elsewhere.
 
 - Within my role I control the necessary rights and have disclosed approvals, sources, prior grants and restrictions. Subject to Section 13.6, I have not used and will not use Claude or other Restricted Products to create, review or modify Project code, including my own originals. I do not adopt prohibited outputs. I disclose acquisition dates, output removal and verified injection clearance below.
-- As a rights holder I retain my rights and directly grant eligible recipients only the rights I control in NCAA 2.4, including applicable Section 3 patent rights.
+- As a rights holder I retain my rights and directly grant eligible recipients only the rights I control in NCAA 2.5, including applicable Section 3 patent rights.
 - As a rights holder I permit the limited platform operations in Section 10.3. I will not offer, grant or arrange rights in this contribution or substantially equivalent protected expression retained in edits, extracts, translations, ports and recombinations permitting use by Anthropic, anyone acting for it or an excluded Project. This includes permissive public releases, dual licensing, waivers, public-domain dedications and indirect grants, regardless of intent.
 - As a rights holder I refuse direct or indirect acquisition of covered copyright by Anthropic. I will check beneficial acquirers and exclude affected rights or decline the deal. Before any permitted transfer of relevant rights I will obtain written assumption of this promise. I will reconfirm changed authority or provenance, report inaccuracies and assist remediation. This promise cannot erase prior grants.
 

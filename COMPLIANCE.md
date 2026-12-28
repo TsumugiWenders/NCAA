@@ -1,4 +1,4 @@
-# NCAA 2.4 compliance and incident guide
+# NCAA 2.5 compliance and incident guide
 
 Private players under Sections 2.4-2.7 do not maintain these files. Other participants should keep completed records private and publish only the release summary. Use Sections 14.2 and 14.4 for all evidence.
 
@@ -21,7 +21,7 @@ Review relevant providers periodically under 14.5 and on changes under 14.1. Rec
 
 For acquisitions, map actual control, cutoff time, prior outputs, affected commits, mirrors and release archives. Restrict affected public copies, preserve lawful isolated evidence, notify downstream maintainers and keep clean required source accessible under 9.7. Do not destroy evidence or assume control over independent forks.
 
-Check platform permissions, downstream obligations, distribution fallback and the [platform checklist](PLATFORMS.md). Do not collect visitor identities for public source downloads. Withhold private data, not lawful public attribution.
+Check platform permissions, downstream obligations, any required distribution fallback and the [platform checklist](PLATFORMS.md). Do not collect visitor identities for public source downloads. Withhold private data, not lawful public attribution.
 
 ## Public summary
 
@@ -31,10 +31,14 @@ Check platform permissions, downstream obligations, distribution fallback and th
 
 ## Clocks
 
+Check eligibility by party and project. Independent individuals and non-corporate community teams may accept donations or sell their own work. Companies and work commissioned by companies are outside 11.9. Evidence and declaration retention applies separately under 14.2.
+
 | Subject | Rule |
 | --- | --- |
-| Source | Throughout activity plus three years from the last use, distribution or service for that version. Add downtime once. |
-| Unexpected outage of previously compliant source | Repair promptly within seven calendar days of discovery. Stop new distribution while access is broken. No grace for missing, obstructed or mismatched source. |
+| Source (11.9 eligible) | During active use, distribution or service. No additional hosting term or downtime extension. |
+| Unexpected outage (11.9 eligible) | Pause new distribution. Take reasonable steps to restore the link or retire the version. No fixed deadline or standby mirror. |
+| Source (others) | Throughout activity plus three years from the last use, distribution or service for that version. Add downtime once. |
+| Unexpected outage of previously compliant source (others) | Repair promptly within seven calendar days of discovery. Stop new distribution while access is broken. No grace for missing, obstructed or mismatched source. |
 | Operating evidence | Three years from the last use, distribution or service of that release. |
 | Core declarations, grants and provenance | Six years from the latest relevant reliance or activity across all covered releases. Recalculate if reliance resumes. |
 | Evidence request | Respond within 30 calendar days of receipt unless extended in writing. |
@@ -44,7 +48,7 @@ Preserve evidence during disputes, anticipated disputes, investigations and hold
 
 ## Incident checklist
 
-1. **Uncertainty or procedural failure.** Pause affected use under Section 16.2. Maintain compliant existing source unless Section 16.3 requires limited withdrawal. Resolve evidence gaps before resuming.
+1. **Uncertainty or procedural failure.** Apply the applicable outage exception in 11.7 or 11.10 first. Otherwise pause affected use under Section 16.2. Maintain compliant existing source unless Section 16.3 requires limited withdrawal. Resolve evidence gaps before resuming.
 2. **Prohibited event.** Stop affected operations immediately. Isolate, preserve, notify and withdraw under Section 17. Record external takedown requests and inaccessible backups. Use independent custody when access is barred. No excluded actor may inspect Material under a cleanup pretext.
 3. **Injection claim.** Compile a timeline, affected branches, clean rebuild evidence, control tests, all earlier findings and changes of reviewer. Check each Section 18.1 condition. After removal focus on necessary evidence. No duty to identify or sue the attacker. Record repeat incidents, added safeguards and monitoring.
 4. **Review.** Obtain independence disclosures, noncontingent fees, credentials and a signed report. Log every affected licensor, authorized representative, secure evidence route, receipt, objection and resolution. If delivery fails follow Sections 18.5 and 19.4.
@@ -54,6 +58,6 @@ Preserve evidence during disputes, anticipated disputes, investigations and hold
 
 Obtain binding written terms before controlled supply, including to end users and commercial API or SaaS customers. Record electronic acceptance and covered deliveries. Identify the outputs, recipient, beneficial buyers, parties, effective date and governing agreement. Adapt this example to the transaction.
 
-> For the identified Final Outputs, the recipient will not supply Anthropic as defined in NCAA 2.4, directly or indirectly, even through later sales of general data or software. Before any onward transfer the recipient will secure equivalent written obligations, even if originally purchasing solely for its own use. This covers later processed results that meet Section 4.8. The recipient will promptly report diversion and stop affected supply.
+> For the identified Final Outputs, the recipient will not supply Anthropic as defined in NCAA 2.5, directly or indirectly, even through later sales of general data or software. Before any onward transfer the recipient will secure equivalent written obligations, even if originally purchasing solely for its own use. This covers later processed results that meet Section 4.8. The recipient will promptly report diversion and stop affected supply.
 
 Authorized parties, signatures, scope and dates ____

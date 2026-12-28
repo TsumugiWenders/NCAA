@@ -1,5 +1,5 @@
-NCAA License 2.4
-LicenseRef-NCAA-2.4
+NCAA License 2.5
+LicenseRef-NCAA-2.5
 
 IMPORTANT CONDITIONS
 
@@ -440,7 +440,7 @@ document the reason and obtain any required permission before
 distributing.
 
 10.2 Prominently display author credits, designated attribution, original
-source if provided, NCAA 2.4 and the relevant source location on a release
+source if provided, NCAA 2.5 and the relevant source location on a release
 page, mod listing, credits screen, service interface or main
 documentation. Provide hosted users with the terms and important
 conditions before first use. Do not obscure provenance or imply
@@ -519,16 +519,16 @@ rights are missing, replace the component or refrain from the triggering
 activity. Source exceptions never waive eligibility checks.
 
 11.5 License the entire covered Integrated Work within Your authority
-directly to eligible recipients under NCAA 2.4. Respect compatible terms
+directly to eligible recipients under NCAA 2.5. Respect compatible terms
 on independent components. Provide a working public source URL without
 payment, registration or individual approval, with release and revision
-identifiers. Keep each version available throughout its use, distribution
-or service and for three years after the last of those activities ends.
-For Sections 11 and 14, maintaining a source archive solely for mandatory
-compliance does not by itself restart a retention or availability period.
-Unchanged redistributors may link to a compliant upstream copy while it
-remains available. Sections 9.4, 9.7, 16 and 17 govern suspension and
-withdrawal.
+identifiers. Keep each version available while You use, distribute or
+serve it. Unless 11.9 applies, keep it available for three more years
+after the last of those activities ends. For Sections 11 and 14,
+maintaining a source archive solely for mandatory compliance does not by
+itself restart a retention or availability period. Unchanged
+redistributors may link to a compliant upstream copy while it remains
+available. Sections 9.4, 9.7, 16 and 17 govern suspension and withdrawal.
 
 11.6 Pre-release testing under 11.1 requires an isolated environment, a
 defined release goal and documented test scope. It ends when a build
@@ -542,23 +542,53 @@ synthetic or sanitized test data.
 11.7 Provide reasonably continuous access and usable archives without
 artificial download barriers. Match binaries and deployments to exact
 source revisions and build instructions. Test retrieval, extraction and
-rebuilding on release and after changes. For an unexpected outage of a
-previously compliant source, document discovery and promptly restore it or
-supply an equivalent public mirror within seven calendar days of
-discovery. This repair window excludes deliberate obstruction, missing
-initial source and mismatched code. Do not distribute new copies without a
-working source link. If unresolved by the deadline, 16.2 applies. Add each
-outage to the availability period once. Repeated outages require a
-documented fix and reliable fallback. A brief return of access without
-resolving the same underlying failure does not restart the repair window.
+rebuilding on release and after changes. For developers covered by 11.9,
+apply 11.10 instead of the outage rules that follow. For an unexpected
+outage of a previously compliant source, document discovery and promptly
+restore it or supply an equivalent public mirror within seven calendar
+days of discovery. This repair window excludes deliberate obstruction,
+missing initial source and mismatched code. Do not distribute new copies
+without a working source link. If unresolved by the deadline, 16.2
+applies. Add each outage to the availability period once. Repeated outages
+require a documented fix and reliable fallback. A brief return of access
+without resolving the same underlying failure does not restart the repair
+window.
 
 11.8 Each redistributor is responsible for source access for its own
-distributed versions, including unchanged binaries. Secure the ability to
-maintain an authorized mirror or equivalent fallback for the required
-period. If upstream access fails, stop new distribution without a working
-link and apply 11.7. Notify reachable recipients of the replacement
-location. Never mirror withdrawn prohibited content. Prior lawful copies
-need not be recalled solely for a link outage.
+distributed versions, including unchanged binaries. Subject to 11.9-11.10,
+secure the ability to maintain an authorized mirror or equivalent fallback
+for the required period. If upstream access fails, stop new distribution
+without a working link and apply the applicable outage rule in 11.7 or
+11.10. Notify reachable recipients of the replacement location. Never
+mirror withdrawn prohibited content. Prior lawful copies need not be
+recalled solely for a link outage.
+
+11.9 An independent individual developer or a non-corporate community team
+acting on its own behalf qualifies for source hosting relief. Donations
+and selling or licensing the developer's own work directly or through a
+marketplace do not disqualify the developer. An ordinary purchase by a
+business does not alone constitute a commission. Companies and Projects
+developed for, commissioned by, directed by or carried out on behalf of a
+company do not qualify, even through an individual account. Determine
+eligibility separately for each party and Project. An independent upstream
+author does not exempt a company downstream, and a company's separate use
+does not remove the author's relief. Prior obligations incurred in a
+nonqualifying capacity survive a change of status.
+
+11.10 For qualifying activity under 11.9, no three-year post-activity
+hosting, downtime extension, standing mirror, advance fallback or
+seven-day repair deadline applies. Publish complete matching source on
+time and keep it accessible during active use, distribution or service.
+For an unexpected outage of previously compliant source, take reasonable
+steps upon discovery to restore access or provide a working replacement.
+Pause new distribution while the link is broken, including disabling
+affected downloads under Your control. You may retire the version instead.
+Once Your use, distribution and service of that version all end, no
+further hosting or repair is required. Restore working access before
+resuming. A good-faith outage alone does not suspend other rights while
+these conditions are met. Missing initial source, mismatched source,
+deliberate obstruction and failure to follow this clause remain subject to
+16.2. Section 14.2 recordkeeping is unchanged.
 
 12. Commercial use
 
@@ -584,7 +614,7 @@ authority, I control or have approval for the rights I exercise and
 disclose prior grants, sources and restrictions. I meet the author
 conditions in 13.5, with any exceptions and clean revisions disclosed
 under 13.6. I retain my rights and license my rights in the identified
-contribution directly under NCAA 2.4, including Section 3. I will not
+contribution directly under NCAA 2.5, including Section 3. I will not
 authorize Anthropic, its representatives or excluded Projects to use that
 contribution or substantially the same protected expression through
 parallel public grants, dual licenses, waivers, public-domain dedications,
@@ -603,7 +633,7 @@ components. Do not relabel commissioned work. Keep private signatures out
 of the public tree.
 
 13.4 Except for private activity under 2.7, before designating original
-work as NCAA 2.4, obtain signed undertakings covering 9.5 and all of
+work as NCAA 2.5, obtain signed undertakings covering 9.5 and all of
 Section 13 from founding and internal rights holders and participating
 original authors for their respective roles. Obtain them before later
 additions are accepted. Record scope, authority, dates, beneficiaries and
@@ -718,25 +748,25 @@ it. Section 18 is the only injection exception. A later breach of an owner
 undertaking does not by itself revoke prior grants to independent
 compliant recipients.
 
-16.2 Subject to the narrow outage rule in 11.7, a procedural failure
-alone, such as missing credit, source, records, signatures or a missed
-review, suspends the affected ordinary rights until corrected and
-eligibility verified. Unresolved provenance requires the same pause. A
-missed check alone is not conclusive proof of prohibited use. Stop normal
-distribution, deployment and operation during suspension. Cure does not
-validate past violations or override 16.1.
+16.2 Subject to the applicable outage rules in 11.7 and 11.10, a
+procedural failure alone, such as missing credit, source, records,
+signatures or a missed review, suspends the affected ordinary rights until
+corrected and eligibility verified. Unresolved provenance requires the
+same pause. A missed check alone is not conclusive proof of prohibited
+use. Stop normal distribution, deployment and operation during suspension.
+Cure does not validate past violations or override 16.1.
 
 16.3 During a curable suspension, limited compliance permission under 16.5
 survives solely to preserve, correct and supply required source, notices
 and records for existing releases, and to conduct isolated verification.
-Keep prior compliant source available under 11.5. No new commercial
-delivery, production, feature release or prohibited access is authorized.
-If continued publication itself would violate law, expose restricted
-content or facilitate a specific prohibited transfer that cannot be
-isolated, withdraw only what is necessary, document the reason and restore
-compliant access promptly when lawful. Never republish a version barred
-under 9.3. Extend the availability period by the length of that
-interruption.
+Keep prior compliant source available as required by 11.5 and 11.10. No
+new commercial delivery, production, feature release or prohibited access
+is authorized. If continued publication itself would violate law, expose
+restricted content or facilitate a specific prohibited transfer that
+cannot be isolated, withdraw only what is necessary, document the reason
+and restore compliant access promptly when lawful. Never republish a
+version barred under 9.3. Except where 11.9 applies, extend the
+availability period by the length of that interruption.
 
 16.4 On permanent exclusion, Section 17 withdrawal overrides 11.5 and
 16.3. Only narrowly necessary preservation, notification, cleanup and
@@ -917,7 +947,7 @@ agreement or applicable legal rules.
 
 20. Version and license document
 
-20.1 Only NCAA 2.4 applies when selected. English is the sole controlling
+20.1 Only NCAA 2.5 applies when selected. English is the sole controlling
 text. Translations are informational. There is no automatic upgrade,
 choice of other variants or implied dual license. Companion documents do
 not independently license Material. Earlier releases do not change terms
@@ -933,7 +963,7 @@ the restrictions in Sections 4-6 for Material.
 
 20.3 The original license publisher or its expressly designated successor
 maintains official editions. This edition is identified by the LICENSE
-file at tag NCAA-2.4 in the publisher's original OpenSource-Licenses Git
+file at tag NCAA-2.5 in the publisher's original OpenSource-Licenses Git
 repository. Identify the publisher and distribute a trusted release
 reference with copies where available. For provenance checks, compare the
 commit and exact file digest through an independently trusted channel. A

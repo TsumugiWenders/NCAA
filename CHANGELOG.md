@@ -1,5 +1,12 @@
 # Release history
 
+## NCAA 2.5
+
+- Removed the seven-day outage deadline and three-year post-activity source hosting duty for independent individuals and non-corporate community teams, including those receiving donations or selling their own work.
+- Removed mandatory standby mirrors and downtime extensions for qualifying activity. Kept initial publication, active source access, a pause on new distribution during outages and reasonable restoration or retirement.
+- Retained the existing deadlines for companies and company-commissioned projects. Section 14.2 recordkeeping is unchanged.
+- Previous tag: `NCAA-2.4`. No automatic relicensing.
+
 ## NCAA 2.4
 
 - Exempted strictly private noncommercial mod edits from publication and paperwork. Preserved eligibility checks for actual integrations and ordinary duties before sharing.

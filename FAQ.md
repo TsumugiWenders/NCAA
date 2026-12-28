@@ -1,4 +1,4 @@
-# NCAA 2.4 examples
+# NCAA 2.5 examples
 
 | Situation | Result under the license |
 | --- | --- |
@@ -15,7 +15,10 @@
 | I bought art or need a proprietary game. | Document lawful acquisition for independent third-party assets and the host. Publish your original editable work and lawful changes. Commissioned work requires sufficient rights. |
 | We run an invite-only customer beta. | Publish by that point. Only controlled, isolated development testing solely for release preparation may precede publication. |
 | I want to release my signed contribution under MIT as well. | A parallel grant allowing excluded use conflicts with Section 13. Prior grants are not erased. Resolve conflicts before inclusion. |
-| A previously working archive goes offline. | Repair promptly within seven calendar days or supply a mirror. Pause new distribution without a working link. Extend availability by the interruption. |
+| I sell my own mod and receive donations. | You still qualify under 11.9 if you work independently. Ordinary sales to businesses are distinct from company commissions. |
+| My community team's download link fails. | If eligible, pause new distribution and take reasonable steps to fix it or retire the version. No fixed repair deadline or standby mirror applies. |
+| I stopped distributing a version but still operate it as a service. | Keep its source accessible. Relief from post-activity hosting begins when your use, distribution and service of that version have all ended. |
+| A company hired me to develop the mod. | Both deadlines apply, even if you release it from your personal account. |
 | A source archive never matched the binary. | No outage grace. Suspend affected activity, correct, verify and keep lawful compliance access. |
 | An attacker sends an unsolicited patch. | An unused, unadopted submission alone does not count. If planted work was adopted, contain it and follow Sections 17-18. |
 | A reviewer rejects a claim. | Disclose the adverse review and reasons for any change of reviewer. A passing report alone does not immediately restore use. |
@@ -36,6 +39,6 @@
 | Can I sell a general report or generated software to Anthropic later? | No. The output restriction covers later supply regardless of the original customer. Require written onward restrictions from all controlled recipients, including end customers. |
 | A parent company acquires Anthropic. | Check actual control, group membership, products and cutoff dates under 9.3 and 9.6. A spin-off does not clear Claude. |
 | An old tag contains affected outputs. | Restrict public access to affected content you control. Keep lawful isolated evidence. Deleting only a tag may not remove access. |
-| The upstream source link for my unchanged redistribution goes down. | Stop new distribution without working source and arrange an authorized fallback under 11.7-11.8. |
+| The upstream source link for my unchanged redistribution goes down. | Stop new distribution without working source and apply 11.10 if eligible. Otherwise follow 11.7-11.8. |
 
 See [LICENSE](LICENSE) for the controlling conditions and [COMPLIANCE.md](COMPLIANCE.md) for evidence and timelines.

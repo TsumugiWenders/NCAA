@@ -1,6 +1,6 @@
 # Distribution platform review
 
-NCAA 2.4 grants limited operational permission. It cannot change a platform's terms or establish the platform's acceptance. Complete a separate check for each game, release and channel.
+NCAA 2.5 grants limited operational permission. It cannot change a platform's terms or establish the platform's acceptance. Complete a separate check for each game, release and channel.
 
 | Check | Evidence to retain privately |
 | --- | --- |
@@ -8,7 +8,7 @@ NCAA 2.4 grants limited operational permission. It cannot change a platform's te
 | Technical scope | Hosting, caching, delivery, security checks, previews and minimal compatibility changes only under Section 10.3 |
 | Access and outputs | Restricted Product controls, no excluded delivery, and equivalent written onward terms where Section 4.6 applies |
 | User terms | Visible license, credits, change notices, working source URL, exact revision and qualification summary |
-| Withdrawal | Update and takedown process, surviving rights, backup limits and a lawful source fallback |
+| Withdrawal | Update and takedown process, surviving rights, backup limits and a lawful source fallback where required under Sections 11.8-11.10 |
 
 ## Steam Workshop
 

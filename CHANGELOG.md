@@ -1,5 +1,11 @@
 # Release history
 
+## NCAA 2.9
+
+- Players and individual developers may use and modify software privately for their own noncommercial purposes without formal audits or recordkeeping. Compliant commercial use is permitted. The ban on Claude and other Restricted Products applies in both cases from first NCAA introduction.
+
+- Section 11.1 clarifies that authors and rights holders decide within their authority whether to publish source code, share it selectively or keep it private. The choice does not change downstream licensing, attribution or restrictions on Claude and Anthropic.
+
 ## NCAA 2.8
 
 - Source disclosure is optional for internal use, external distribution and hosted services. Binary-only releases are permitted. Section 11 retains downstream licensing without source hosting, link repair or mirror duties. Attribution, use restrictions and compliance records still apply.

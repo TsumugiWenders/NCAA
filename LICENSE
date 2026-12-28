@@ -1,5 +1,5 @@
-NCAA License 2.8
-LicenseRef-NCAA-2.8
+NCAA License 2.9
+LicenseRef-NCAA-2.9
 
 IMPORTANT CONDITIONS
 
@@ -8,10 +8,10 @@ optional in all settings, including binary distribution. The Project-wide
 ban on Claude and other Restricted Products starts at first NCAA
 introduction under 6.5. Earlier use is disregarded under 6.6. A single
 prohibited use from that point can permanently exclude the Project. Only
-verified malicious injection has a restoration procedure. Private
-noncommercial mod edits need not be published. Ordinary gameplay
-byproducts and limited platform distribution are addressed in 4.7 and
-10.3-10.5.
+verified malicious injection has a restoration procedure. Players and
+individual developers may use and modify Material privately for their own
+noncommercial purposes under 2.4-2.7. Ordinary gameplay byproducts and
+limited platform distribution are addressed in 4.7 and 10.3-10.5.
 
 Do not provide Anthropic with covered rights, Material or resulting data
 or software. Stop using newly restricted tools at transfer of control.
@@ -88,30 +88,30 @@ never authorize Anthropic, anyone acting for it, production use or a
 Restricted Product. The pre-entry review cannot be used to continue a
 suspended Project.
 
-2.4 A Personal Player is an individual privately installing, configuring
-through ordinary settings or running lawfully obtained games or mods for
-noncommercial recreation, including private modifications under 2.7.
-Co-installing or loading independent unchanged mods in the same private
-game does not by itself combine them into one Project or Integrated Work.
-Merely sharing a host, load order, save or runtime does not transmit
-exclusion between independent mods. Apply eligibility separately to each
-mod and its actual dependency chain. A required library, actual functional
-dependence, code integration or intentional use of one mod to implement
-another's functions remains covered. A disqualified component does not
-become eligible by co-installation.
+2.4 A Personal User is an individual, including a player or individual
+developer, using lawfully obtained Material privately for their own
+noncommercial purposes under 2.7. Co-installing or loading independent
+unchanged mods in the same private game does not by itself combine them
+into one Project or Integrated Work. Merely sharing a host, load order,
+save or runtime does not transmit exclusion between independent mods.
+Apply eligibility separately to each mod and its actual dependency chain.
+A required library, actual functional dependence, code integration or
+intentional use of one mod to implement another's functions remains
+covered. A disqualified component does not become eligible by
+co-installation.
 
-2.5 Personal Players must observe the core bans. Do not send Material to
+2.5 Personal Users must observe the core bans. Do not send Material to
 Claude. Unrelated gameplay advice not involving the covered Project or
 Material does not count. Review notices and stop affected use on credible
 warning pending clarification. Rely in good faith on release declarations
 absent contrary evidence. No formal dependency investigation, written
 declaration, audit file, reviewer reporting or multi-year recordkeeping is
-required. Private play alone creates no publication duty. Notify the
+required. Personal use alone creates no publication duty. Notify the
 maintainer on discovering prohibited use. Sections 4-9 still apply.
 Outside 2.7, development, code integration, redistribution, public mod
 packs, services and business activity require ordinary checks before
-changing roles. A player's independent conduct does not itself disqualify
-unrelated players or the upstream author.
+changing roles. A Personal User's independent conduct does not itself
+disqualify unrelated users or the upstream author.
 
 2.6 Present the full terms and important conditions before recipients
 exercise licensed rights. Acceptance may be recorded by signature,
@@ -123,24 +123,25 @@ notice and acceptance under 14.2. No visitor registration is required for
 public source access. Section 19.1 applies. Section 13 governs
 contribution and adoption without a separate signature.
 
-2.7 A Personal Player may privately edit and run lawfully obtained
-Material solely for that individual's own noncommercial play, including
-local XML patches, translations, texture edits, source changes and locally
-compiled mods. Section 2.5 applies. No source publication, release
-declaration, formal audit or contribution paperwork is required solely for
-that activity. Private backup under the player's exclusive control is
-allowed. Actual dependencies and integrations still count for eligibility.
-Never use Claude for editing or send Material for processing by Restricted
-Products. Public distribution, sharing modified files, customer testing,
+2.7 Personal Users may freely use, copy, modify, integrate, compile, test
+and run Material for their own private noncommercial purposes, including
+gameplay, learning, experiments, local applications and mod development.
+Section 2.5 applies. No source publication, release declaration, formal
+audit or contribution paperwork is required solely for that activity.
+Private backup under the individual's exclusive control is allowed. Actual
+dependencies and integrations still count for eligibility. Never use
+Claude for editing or send Material for processing by Restricted Products.
+Public distribution, sharing modified files, customer testing,
 organizational use, paid work and hosted services do not qualify. All
 other applicable bans remain.
 
 2.8 Before sharing modified files, contributing, distributing a pack or
 moving a private edit into any other nonexempt activity, satisfy the
 ordinary entry, history, contribution and release duties. Review activity
-from the Introduction Time, including private stages from that point.
-Source disclosure remains optional under Section 11. A private label
-cannot cure previous prohibited use.
+from the Introduction Time, including private stages from that point,
+using reasonably available evidence under 14.6. No retroactive creation of
+exempt records is required. Source disclosure remains optional under
+Section 11. A private label cannot cure previous prohibited use.
 
 3. Patents
 
@@ -358,7 +359,7 @@ changes. If provenance is unresolved, do not use that path or adopt its
 outputs. If the Project has already been exposed and its eligibility is
 uncertain, suspend use under Section 16 pending verification. Apply the
 evidence rule in 14.6. Missing evidence alone is not proof of prohibited
-use. For Personal Players, 2.4-2.5 govern the extent of review.
+use. For Personal Users, 2.4-2.5 govern the extent of review.
 
 8. Dependencies and continuation
 
@@ -389,8 +390,8 @@ descendants of a restored revision.
 independent utility, separable design, maintenance and a real release
 history. A new package name, generic API or separate company does not turn
 a continued core implementation into an independent dependency. Document
-the decision if either classification is reasonably possible. Mere private
-co-installation under 2.4 does not require documentation.
+the decision if either classification is reasonably possible. Personal
+Users are exempt from this documentation duty under 2.5.
 
 9. Changes of control
 
@@ -424,7 +425,7 @@ uncertain, suspend affected paths under 7.3. Disable or replace the
 acquired tool before resuming affected operations. Isolated nonoperational
 retention strictly for evidence, removal, replacement or cleanup
 verification is not continued use. Follow 16.5 for limited handling.
-Cleanup does not reverse exclusion under 16.1. Personal Players follow
+Cleanup does not reverse exclusion under 16.1. Personal Users follow
 2.4-2.5 on notice without an independent ownership audit.
 
 9.5 Rights holders adopting Section 13 must refuse any direct or indirect
@@ -455,7 +456,7 @@ content where possible. Deleting a tag alone may leave prohibited files
 accessible. Preserve required evidence, notify reachable maintainers,
 mirrors and downstream recipients of prohibited versions and request
 withdrawal. Independent forks remain their operators' responsibility.
-Sections 16-17 govern actual violations. Personal Players follow 2.5 and
+Sections 16-17 govern actual violations. Personal Users follow 2.5 and
 17.4.
 
 10. Distribution and attribution
@@ -471,7 +472,7 @@ document the reason and obtain any required permission before
 distributing.
 
 10.2 Prominently display author credits, designated attribution, original
-attribution links if provided and NCAA 2.8 on a release page, mod listing,
+attribution links if provided and NCAA 2.9 on a release page, mod listing,
 credits screen, service interface or main documentation. Provide hosted
 users with the terms and important conditions before first use. Do not
 obscure provenance or imply endorsement.
@@ -508,11 +509,15 @@ failure to act on notice or separate obligations for original changes.
 
 11. Optional source disclosure and downstream licensing
 
-11.1 This License never requires You to publish, provide or offer source
-code to the public, recipients, users or any other party, free of charge
-or otherwise. This applies to Material and the entire Integrated Work,
-including modifications, internal production, testing, commercial
-distribution and hosted services. You may distribute binaries alone.
+11.1 Authors and rights holders decide, within their respective authority,
+whether to publish source code, share it selectively or keep it private.
+This License neither requires nor prohibits disclosure as such. No party
+must provide or offer source to the public, recipients or users under
+this License, free of charge or otherwise. This applies to Material and
+the entire Integrated Work, including modifications, internal production,
+testing, commercial distribution and hosted services. You may distribute
+binaries alone. Sections 11.3-11.5 govern rights and conditions when
+sharing the work.
 
 11.2 You may withhold editable assets, build scripts, configurations and
 other development files. You need not provide a source URL, host or mirror
@@ -530,21 +535,23 @@ distribution conditions apply. Voluntary disclosure does not authorize
 delivery to Anthropic or use of Restricted Products.
 
 11.5 License the entire covered Integrated Work within Your authority
-directly to eligible recipients under NCAA 2.8. Respect compatible terms
+directly to eligible recipients under NCAA 2.9. Respect compatible terms
 on independent components. Withholding source does not limit rights in
 copies supplied or waive Sections 4-10, the contribution terms in Section
 13, the records and summaries in Section 14 or applicable incident duties.
 
 12. Commercial use
 
-12.1 Eligible Projects may sell products, accept commissions, conduct
-internal business and charge for subscriptions or support. Do not use
-contracts, technical barriers or extra conditions to remove recipients'
-rights. Payment or donations never override exclusions.
+12.1 Commercial use is permitted for Projects that comply with this
+License, including the ban on Claude and other Restricted Products from
+the Introduction Time. Eligible Projects may sell products, accept
+commissions, conduct internal business and charge for subscriptions or
+support. Do not use contracts, technical barriers or extra conditions to
+remove recipients' rights. Payment or donations never override exclusions.
 
 13. Contributions and separate grants
 
-13.1 Before inviting or accepting a contribution, make the full NCAA 2.8
+13.1 Before inviting or accepting a contribution, make the full NCAA 2.9
 text readily available and prominently explain the grant, Project-wide
 product restrictions and limits on separate licensing and copyright
 transfers. By knowingly and intentionally submitting identified work for
@@ -562,7 +569,7 @@ authority, I control or have approval for the rights I exercise and
 disclose prior grants, sources and restrictions. I meet the author
 conditions in 13.5, with any exceptions and clean revisions disclosed
 under 13.6. I retain my rights and license my rights in the identified
-contribution directly under NCAA 2.8, including Section 3. I will not
+contribution directly under NCAA 2.9, including Section 3. I will not
 authorize Anthropic, its representatives or excluded Projects to use that
 contribution or substantially the same protected expression through
 parallel public grants, dual licenses, waivers, public-domain dedications,
@@ -584,7 +591,7 @@ relabel commissioned work. Retain proportionate evidence of the version,
 notice, submission and authority under Section 14. Ordinary repository
 records may suffice.
 
-13.4 By affirmatively designating their own work under NCAA 2.8 after
+13.4 By affirmatively designating their own work under NCAA 2.9 after
 notice, a founding author or rights holder accepts 9.5 and this Section in
 their applicable roles. A dated release or authorized commit identifying
 the work and license can record adoption. No separate form or signature is
@@ -625,7 +632,7 @@ competing license.
 
 14. Declarations, records and confidential review
 
-14.1 Except for Personal Players under 2.4, 2.5 and 2.7, before first
+14.1 Except for Personal Users under 2.4, 2.5 and 2.7, before first
 ordinary use, including internal use, record the Project, version,
 reviewer, date, Introduction Time, reference revision or equivalent
 evidence, actual dependency baseline, tools, current model routes and
@@ -633,7 +640,7 @@ eligibility finding. If adoption is pending, confirm the actual event when
 it occurs. Commercial users must designate a compliance contact. Recheck
 and update on changes to dependencies, suppliers, routing, control, major
 contributions or delivery parties. Project teams outside the
-private-player exception must use reasonable controls for repository
+personal-use exception must use reasonable controls for repository
 access, release credentials, review of changes and build inputs,
 proportionate to their risks. Provide a nonsensitive summary with each
 distribution and external service stating Project, version, date, contact,
@@ -667,14 +674,14 @@ secrets or unrestricted system access. Reviewers and recipients must
 protect evidence, limit access and use it only for verification, dispute
 resolution or legal compliance. Redaction must leave claims verifiable.
 
-14.5 Record checks of suppliers relevant to actual Project use at
-adoption, on credible change notices, after changes to routing or control
-and periodically in proportion to risk. For activity from introduction use
-available revisions, build records, supplier attestations and contribution
-evidence. Subject to 14.6, isolate uncertain portions pending review and
-independently replace when necessary. Replacement cannot cure an
-established exclusion. No company-wide audit or formal Personal Player
-review is required.
+14.5 Except for Personal Users under 2.4-2.7, record checks of suppliers
+relevant to actual Project use at adoption, on credible change notices,
+after changes to routing or control and periodically in proportion to
+risk. For activity from introduction use available revisions, build
+records, supplier attestations and contribution evidence. Subject to 14.6,
+isolate uncertain portions pending review and independently replace when
+necessary. Replacement cannot cure an established exclusion. No
+company-wide audit or formal Personal User review is required.
 
 14.6 A dated commit, signed release, lockfile, build record or comparable
 credible evidence can establish timing and the starting inventory. Use
@@ -683,7 +690,7 @@ complete upstream tool history alone does not require suspension,
 replacement or exclusion. If specific credible facts indicate possible
 prohibited use at or after introduction, pause affected use pending
 verification. Active or opaque model routes remain subject to 7.3. Never
-backdate the baseline or conceal known events. Personal Players retain the
+backdate the baseline or conceal known events. Personal Users retain the
 exemptions in 2.4-2.7.
 
 15. Evasion and proof
@@ -773,7 +780,7 @@ protect evidence and report completion without providing Material to
 excluded actors. If safe custody is unavailable, keep systems isolated and
 notify Licensors. Do not restore ordinary operation on that basis.
 
-17.4 For good-faith Personal Players, including private modifiers, who
+17.4 For good-faith Personal Users, including private modifiers, who
 neither caused the violation nor distributed Material, stopping use,
 removing or isolating affected local copies and notifying the maintainer
 when reachable suffice, subject to mandatory law. They need not
@@ -905,7 +912,7 @@ agreement or applicable legal rules.
 
 20. Version and license document
 
-20.1 Only NCAA 2.8 applies when selected. English is the sole controlling
+20.1 Only NCAA 2.9 applies when selected. English is the sole controlling
 text. Translations are informational. There is no automatic upgrade,
 choice of other variants or implied dual license. Companion documents do
 not independently license Material. Earlier releases do not change terms
@@ -921,7 +928,7 @@ the restrictions in Sections 4-6 for Material.
 
 20.3 The original license publisher or its expressly designated successor
 maintains official editions. This edition is identified by the LICENSE
-file at tag NCAA-2.8 in the publisher's original OpenSource-Licenses Git
+file at tag NCAA-2.9 in the publisher's original OpenSource-Licenses Git
 repository. Identify the publisher and distribute a trusted release
 reference with copies where available. For provenance checks, compare the
 commit and exact file digest through an independently trusted channel. A

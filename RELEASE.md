@@ -1,31 +1,34 @@
-# NCAA 2.8 release notes
+# NCAA 2.9 release notes
 
 **Status** - Official stable edition
 
-[License text](https://github.com/TsumugiWenders/NCAA/blob/NCAA-2.8/LICENSE) | [Tagged source](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.8) | [Changes since 2.7](https://github.com/TsumugiWenders/NCAA/compare/NCAA-2.7...NCAA-2.8)
+[License text](https://github.com/TsumugiWenders/NCAA/blob/NCAA-2.9/LICENSE) | [Tagged source](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.9) | [Changes since 2.8](https://github.com/TsumugiWenders/NCAA/compare/NCAA-2.8...NCAA-2.9)
 
-## Source disclosure and acquired tools
+## Personal and commercial use
 
-- Source disclosure is optional for internal use, external distribution and hosted services. Binary-only releases are permitted. Section 11 retains downstream licensing without source hosting, link repair or mirror duties. Attribution, use restrictions and compliance records still apply.
-- Stop using newly restricted tools at the effective transfer of control, including older local versions. Lawful outputs completed before transfer remain usable and distributable. Their presence alone requires no removal of Git history, tags, mirrors or archives.
+Players and individual developers may use and modify software privately for their own noncommercial purposes without formal audits or recordkeeping. Compliant commercial use is permitted. The ban on Claude and other Restricted Products applies in both cases from first NCAA introduction.
+
+## Who decides whether to share source code?
+
+Section 11.1 clarifies that authors and rights holders decide within their authority whether to publish source code, share it selectively or keep it private. The choice does not change downstream licensing, attribution or restrictions on Claude and Anthropic.
 
 Earlier licenses and separate obligations do not automatically change. The complete English [license](LICENSE) governs. See the [compliance guide](COMPLIANCE.md).
 
 ## Version and integrity
 
-The official repository is [TsumugiWenders/NCAA](https://github.com/TsumugiWenders/NCAA). Tag `NCAA-2.8` identifies the stable edition. The license file uses UTF-8 without a byte order mark and LF line endings.
+The official repository is [TsumugiWenders/NCAA](https://github.com/TsumugiWenders/NCAA). Tag `NCAA-2.9` identifies the stable edition. The license file uses UTF-8 without a byte order mark and LF line endings.
 
 | Item | Value |
 | --- | --- |
-| Identifier | LicenseRef-NCAA-2.8 |
-| LICENSE SHA-256 | `66DFDEED4F1AE44E14E5DB9AB7DDF4922AFED643C7678DB168045E5E11569CE1` |
-| Previous tag | NCAA-2.7 |
+| Identifier | LicenseRef-NCAA-2.9 |
+| LICENSE SHA-256 | `A69D4C4DB2F5CAB661102E261796B8769577DD8CAD639E64DFBCB2D292B772EB` |
+| Previous tag | NCAA-2.8 |
 
 From a trusted checkout, use PowerShell to inspect the tagged commit, compare the file and verify the digest.
 
 ```powershell
-git rev-list -1 NCAA-2.8
-git diff --exit-code NCAA-2.8 -- LICENSE
+git rev-list -1 NCAA-2.9
+git diff --exit-code NCAA-2.9 -- LICENSE
 Get-FileHash -LiteralPath LICENSE -Algorithm SHA256
 ```
 

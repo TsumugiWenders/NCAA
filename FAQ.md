@@ -1,10 +1,12 @@
-# NCAA 2.8 examples
+# NCAA 2.9 examples
 
 | Situation | Result under the license |
 | --- | --- |
 | Do I need to sign a CLA or use a signed commit? | No. Read the terms before intentionally submitting work for inclusion. Adoption by original owners works through affirmative designation. |
 | Someone sends a patch without seeing the terms. | Provide notice and obtain an affirmative reply or resubmission before merging. Silence is insufficient. |
 | I privately install unchanged mods and ask for unrelated game advice. | Sections 2.4-2.7 exempt private play from formal records. Unrelated advice without Material does not count. Using Claude to analyze mod files still violates the ban. |
+| Can I build a personal app unrelated to games? | Yes. Private noncommercial development and testing require no formal audit or records. The product bans still apply. |
+| Can I later sell that app? | Yes, if compliant. Before switching roles, review activity since first introduction using available evidence and meet the ordinary duties. You need not recreate exempt records. |
 | I edit XML, translate text or compile a changed mod just for myself. | No publication duty solely for private noncommercial use. Claude and the other product bans still apply. |
 | I send my modified files to a friend or publish a pack. | Complete ordinary checks and include the license, notices and summary before sharing. |
 | I share a normal gameplay screenshot, save or video. | Not automatically a Final Output. Check for embedded scripts, extracted assets or other protected content. |
@@ -18,8 +20,9 @@
 | We run an invite-only customer beta. | Show the terms and provide the service summary. Source disclosure is optional. |
 | I want to release my contribution under MIT as well. | A parallel grant allowing excluded use conflicts with Section 13. Prior grants are not erased. Resolve conflicts before inclusion. |
 | We use the software only in production inside our company. | No source delivery or publication is required. Keep internal compliance records under Section 14. |
+| Who decides whether to publish source? | Authors and rights holders decide within their authority. If someone else owns the work, confirm permission before publishing. Sharing source does not change the license. |
 | Can I sell a binary without its source? | Yes. Include the license, attribution, changes and declaration. Eligible recipients retain their rights under 11.5. |
-| My voluntary source mirror goes offline. | NCAA 2.8 imposes no repair deadline or distribution pause. Check separate commitments. |
+| My voluntary source mirror goes offline. | NCAA 2.9 imposes no repair deadline or distribution pause. Check separate commitments. |
 | An attacker sends an unsolicited patch. | An unused, unadopted submission alone does not count. If planted work was adopted, contain it and follow Sections 17-18. |
 | A reviewer rejects a claim. | Disclose the adverse review and reasons for any change of reviewer. A passing report alone does not immediately restore use. |
 | A clean branch is restored. | Verified clean descendants may inherit clearance for that event. An old affected branch must establish cleanup separately. |
@@ -32,7 +35,7 @@
 | --- | --- |
 | A separate unchanged mod used Claude. Does installing it alongside mine merge the projects? | No. A shared game or load order alone does not merge eligibility. Check real functional dependencies separately. No exemption for public packs. |
 | Another team uses Claude on a shared platform. | No workplace-wide audit. Check whether the platform processes your Project with it or supplies results you adopt. |
-| Can I use Claude before first NCAA introduction? | Yes, for eligibility under NCAA 2.8. Completed earlier code may stay. Stop all restricted processing before first introduction. Your rights to publish the code must still be verified. |
+| Can I use Claude before first NCAA introduction? | Yes, for eligibility under NCAA 2.9. Completed earlier code may stay. Stop all restricted processing before first introduction. Your rights to publish the code must still be verified. |
 | My dependency predates introduction and lacks AI logs. | No historical negative proof is required. Keep credible version evidence. Running a restricted model after introduction is still prohibited. |
 | An upstream build used Claude after my cutoff. | If you adopt that affected build, the use counts even if learned later. A release date by itself does not prove when the work happened. |
 | Does upgrading from 2.5 reset the date? | No. Use the original introduction date. Earlier grants and independent obligations are not automatically replaced. |

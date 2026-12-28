@@ -1,6 +1,8 @@
 # NCAA 2.4
 
-[English license](LICENSE) | [Rights undertaking](CLA.md) | [Compliance and review](COMPLIANCE.md) | [Examples](FAQ.md) | [Release history](CHANGELOG.md) | [Integrity record](RELEASE.md)
+**Official stable edition** | [View the tagged version](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.4)
+
+[English license](LICENSE) | [Rights undertaking](CLA.md) | [Compliance and review](COMPLIANCE.md) | [Examples](FAQ.md) | [Release history](CHANGELOG.md) | [Official release notes](RELEASE.md)
 
 NCAA 2.4 permits commercial use by eligible projects and requires free public source for the entire covered integrated work, including internal production. Personal, noncommercial edits kept solely for private play are exempt from publication. Its restrictions on recipients and use fall outside the [Open Source Definition](https://opensource.org/osd).
 

@@ -1,6 +1,6 @@
-# NCAA 2.9 compliance and incident guide
+# NCAA 2.10 compliance and incident guide
 
-Players and individual developers acting privately for their own noncommercial purposes under Sections 2.4-2.7 do not maintain these files. Other participants should keep completed records private and publish only the release summary. Use Sections 14.2 and 14.4 for all evidence.
+Players and individual developers acting privately for their own noncommercial purposes under Sections 2.4-2.7 do not maintain routine files. Keep the brief incident note below if relying on Section 17.9. Other participants should keep completed records private and publish only the release summary. Use Sections 14.2 and 14.4 for all evidence.
 
 ## Establish the cutoff
 
@@ -12,7 +12,7 @@ Record the earliest adoption of any NCAA version or actual use of covered materi
 
 Show the full license or a direct link before submission. A project may use the following notice alongside its contribution instructions.
 
-> By intentionally submitting this work for inclusion after notice of NCAA 2.9, you accept the applicable terms, grant the rights you control and confirm authority. Sections 6, 9.5 and 13 restrict Claude and Anthropic use, parallel grants and copyright transfers. No separate signature is required.
+> By intentionally submitting this work for inclusion after notice of NCAA 2.10, you accept the applicable terms, grant the rights you control and confirm authority. Sections 6, 9.5 and 13 restrict Claude and Anthropic use, parallel grants and copyright transfers. No separate signature is required.
 
 Record the notice version, submission date, contributor, scope and authority using ordinary project records. If prior notice or intent is unclear, obtain an affirmative reply or resubmission. Keep sensitive details private. The separate controlled-delivery and incident-review rules still apply.
 
@@ -60,15 +60,19 @@ Preserve evidence during disputes, anticipated disputes, investigations and hold
 ## Incident checklist
 
 1. **Uncertainty or procedural failure.** Pause affected use under Section 16.2. Resolve evidence gaps before resuming.
-2. **Prohibited event.** Stop affected operations immediately. Isolate, preserve, notify and withdraw under Section 17. Record external takedown requests and inaccessible backups. Use independent custody when access is barred. No excluded actor may inspect Material under a cleanup pretext.
-3. **Injection claim.** Compile a timeline, affected branches, clean rebuild evidence, control tests, all earlier findings and changes of reviewer. Check each Section 18.1 condition. After removal focus on necessary evidence. No duty to identify or sue the attacker. Record repeat incidents, added safeguards and monitoring.
-4. **Review.** Obtain independence disclosures, noncontingent fees, credentials and a signed report. Log every affected licensor, authorized representative, secure evidence route, receipt, objection and resolution. If delivery fails follow Sections 18.5 and 19.4.
-5. **Decision.** Keep production stopped pending a passing report and the Section 18.6 decision. Record the effective date, restored baseline, descendant checks and unresolved forks. A new incident requires fresh review.
+2. **Prohibited event.** Stop affected operations immediately. Isolate, preserve, notify and withdraw under Section 17. Record external takedown requests and inaccessible backups. Use independent custody when access is barred. Use only the isolated permissions in 16.5.
+3. **Good-faith mistake.** For a good-faith mistake, stop affected operations immediately, disable the route, notify affected parties and remove all content and derivatives attributable to the incident. Keep lawful earlier work. Verify the cleanup and record the clean revision and recovery time. Eligible projects resume automatically without third-party approval under Sections 17.5-17.9. Check branches, history, tags, mirrors, builds, data and caches. Replace dependent work independently. Request deletion of external copies and block backup restoration. If cleanup is uncertain, stay paused. The remaining steps apply only to malicious injection.
+
+   > Incident date and cause ____ / affected versions and route ____ / notifications and deletion requests ____ / removals and rebuilds ____ / safeguards tested ____ / clean revision and recovery time ____
+
+4. **Injection claim.** Compile a timeline, affected branches, clean rebuild evidence, control tests, all earlier findings and changes of reviewer. Check each Section 18.1 condition. After removal focus on necessary evidence. No duty to identify or sue the attacker. Record repeat incidents, added safeguards and monitoring.
+5. **Review.** Obtain independence disclosures, noncontingent fees, credentials and a signed report. Log every affected licensor, authorized representative, secure evidence route, receipt, objection and resolution. If delivery fails follow Sections 18.5 and 19.4.
+6. **Decision.** Keep production stopped pending a passing report and the Section 18.6 decision. Record the effective date, restored baseline, descendant checks and unresolved forks. A new incident requires fresh review.
 
 ## Output undertaking for controlled deliveries
 
 Obtain binding written terms before controlled supply, including to end users and commercial API or SaaS customers. Record electronic acceptance and covered deliveries. Identify the outputs, recipient, beneficial buyers, parties, effective date and governing agreement. Adapt this example to the transaction.
 
-> For the identified Final Outputs, the recipient will not supply Anthropic as defined in NCAA 2.9, directly or indirectly, even through later sales of general data or software. Before any onward transfer the recipient will secure equivalent written obligations, even if originally purchasing solely for its own use. This covers later processed results that meet Section 4.8. The recipient will promptly report diversion and stop affected supply.
+> For the identified Final Outputs, the recipient will not supply Anthropic as defined in NCAA 2.10, directly or indirectly, even through later sales of general data or software. Before any onward transfer the recipient will secure equivalent written obligations, even if originally purchasing solely for its own use. This covers later processed results that meet Section 4.8. The recipient will promptly report diversion and stop affected supply.
 
 Authorized parties, evidence of acceptance, scope and dates ____

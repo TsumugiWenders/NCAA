@@ -1,5 +1,10 @@
 # Release history
 
+## NCAA 2.10
+
+- For a good-faith mistake, stop affected operations immediately, disable the route, notify affected parties and remove all content and derivatives attributable to the incident. Keep lawful earlier work. Verify the cleanup and record the clean revision and recovery time. Eligible projects resume automatically without third-party approval under Sections 17.5-17.9.
+- Deliberate use and concealment remain excluded. Section 18 continues to govern malicious injection.
+
 ## NCAA 2.9
 
 - Players and individual developers may use and modify software privately for their own noncommercial purposes without formal audits or recordkeeping. Compliant commercial use is permitted. The ban on Claude and other Restricted Products applies in both cases from first NCAA introduction.

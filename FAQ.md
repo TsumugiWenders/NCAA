@@ -1,4 +1,4 @@
-# NCAA 2.9 examples
+# NCAA 2.10 examples
 
 | Situation | Result under the license |
 | --- | --- |
@@ -13,7 +13,7 @@
 | I generate a paid dataset from game sessions. | A deliberate deliverable is not an incidental byproduct. Check Sections 4.5-4.9. |
 | I use a workshop platform. | Check its current terms. Section 10.3 is limited permission, not automatic platform clearance. |
 | Anthropic buys a tool I used. | Stop using every version when control transfers. Lawful outputs completed earlier remain usable even if created after NCAA introduction. A job started earlier must stop at transfer. |
-| A new upstream version used Claude. | Under 8.1 an unaffected locked build remains eligible if the affected version or maintenance path was never adopted. Rollback after adoption does not cure exclusion. |
+| A new upstream version used Claude. | Under 8.1 an unaffected locked build remains eligible if the affected version or maintenance path was never adopted. Rollback alone is insufficient. For accidental adoption follow 17.5-17.9. |
 | A private employee contributes independently. | Affiliation alone is insufficient. Company direction, actual benefit, use of restricted tools or missing rights can block acceptance. |
 | Another model was trained with Claude labels. | Deliberate distillation or a material contribution to learned capability counts. Incidental overlap alone does not. Independent unrelated AI training is not categorically barred. |
 | I bought art or need a proprietary game. | Document lawful acquisition for independent third-party assets and the host. Commissioned work requires sufficient rights. |
@@ -22,7 +22,10 @@
 | We use the software only in production inside our company. | No source delivery or publication is required. Keep internal compliance records under Section 14. |
 | Who decides whether to publish source? | Authors and rights holders decide within their authority. If someone else owns the work, confirm permission before publishing. Sharing source does not change the license. |
 | Can I sell a binary without its source? | Yes. Include the license, attribution, changes and declaration. Eligible recipients retain their rights under 11.5. |
-| My voluntary source mirror goes offline. | NCAA 2.9 imposes no repair deadline or distribution pause. Check separate commitments. |
+| My voluntary source mirror goes offline. | NCAA 2.10 imposes no repair deadline or distribution pause. Check separate commitments. |
+| I selected Claude by mistake. Can I recover? | Yes, under 17.5-17.9. Stop, contain, notify, remove all affected results and derivatives, verify and keep a short record. No independent approval is required. |
+| I sent existing code by mistake but used no response. | Keep the lawful original. Disable the route, request deletion of external copies, verify no results were used and complete the incident record and notices. |
+| Can I knowingly use Claude and delete the output later? | No. Intentional use, concealment and continuing after discovery do not qualify. |
 | An attacker sends an unsolicited patch. | An unused, unadopted submission alone does not count. If planted work was adopted, contain it and follow Sections 17-18. |
 | A reviewer rejects a claim. | Disclose the adverse review and reasons for any change of reviewer. A passing report alone does not immediately restore use. |
 | A clean branch is restored. | Verified clean descendants may inherit clearance for that event. An old affected branch must establish cleanup separately. |
@@ -35,7 +38,7 @@
 | --- | --- |
 | A separate unchanged mod used Claude. Does installing it alongside mine merge the projects? | No. A shared game or load order alone does not merge eligibility. Check real functional dependencies separately. No exemption for public packs. |
 | Another team uses Claude on a shared platform. | No workplace-wide audit. Check whether the platform processes your Project with it or supplies results you adopt. |
-| Can I use Claude before first NCAA introduction? | Yes, for eligibility under NCAA 2.9. Completed earlier code may stay. Stop all restricted processing before first introduction. Your rights to publish the code must still be verified. |
+| Can I use Claude before first NCAA introduction? | Yes, for eligibility under NCAA 2.10. Completed earlier code may stay. Stop all restricted processing before first introduction. Your rights to publish the code must still be verified. |
 | My dependency predates introduction and lacks AI logs. | No historical negative proof is required. Keep credible version evidence. Running a restricted model after introduction is still prohibited. |
 | An upstream build used Claude after my cutoff. | If you adopt that affected build, the use counts even if learned later. A release date by itself does not prove when the work happened. |
 | Does upgrading from 2.5 reset the date? | No. Use the original introduction date. Earlier grants and independent obligations are not automatically replaced. |

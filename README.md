@@ -1,6 +1,6 @@
-# NCAA 2.9
+# NCAA 2.10
 
-**Official stable edition** | [View the tagged version](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.9)
+**Official stable edition** | [View the tagged version](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.10)
 
 [English license](LICENSE) | [Compliance and review](COMPLIANCE.md) | [Examples](FAQ.md) | [Release history](CHANGELOG.md) | [Official release notes](RELEASE.md)
 
@@ -16,7 +16,13 @@ Restrictions on recipients and use place NCAA outside the [Open Source Definitio
 
 From that point, even a single prohibited use for tests, documentation or an unrelated module can permanently exclude the project. Disable restricted tools and automated routes before entry. Changing versions or repositories does not restart the clock. See Sections 6.1, 6.5-6.7, 8.1 and 14.6.
 
-## Contributing under NCAA 2.9
+## Accidental use
+
+For a good-faith mistake, stop affected operations immediately, disable the route, notify affected parties and remove all content and derivatives attributable to the incident. Keep lawful earlier work. Verify the cleanup and record the clean revision and recovery time. Eligible projects resume automatically without third-party approval under Sections 17.5-17.9.
+
+Knowing use and concealment do not qualify. Malicious injection still requires independent review under Section 18.
+
+## Contributing under NCAA 2.10
 
 Read the [full license](LICENSE), especially Sections 6, 9.5 and 13, before contributing. By intentionally submitting work for inclusion after notice, you accept the terms for the rights you control. No separate contributor agreement, signature or sign-off is required.
 
@@ -28,7 +34,7 @@ Stop using a newly restricted tool when control transfers, including old local v
 
 ## Optional source disclosure
 
-Authors and rights holders decide within their authority whether to publish source, share it selectively or keep it private. This choice applies to internal production, hosted services and external releases. Section 11 requires no source download, mirror or repair schedule. Eligible recipients still receive NCAA 2.9 rights in the covered work. Preserve attribution, license notices and compliance records. Check independent third-party obligations separately.
+Authors and rights holders decide within their authority whether to publish source, share it selectively or keep it private. This choice applies to internal production, hosted services and external releases. Section 11 requires no source download, mirror or repair schedule. Eligible recipients still receive NCAA 2.10 rights in the covered work. Preserve attribution, license notices and compliance records. Check independent third-party obligations separately.
 
 ## Find your role
 
@@ -51,9 +57,9 @@ Authors and rights holders decide within their authority whether to publish sour
 ## Release checklist
 
 1. Determine the scope, first NCAA introduction, predecessor continuity and lawful third-party inputs. Confine any pre-entry review to Section 2.1. Complete the applicable checks before ordinary use.
-2. After verifying authority for all applicable roles, copy [LICENSE](LICENSE) intact. Add project, release, rights holders, lawful attribution and a monitored notice channel to accompanying records. The custom identifier is `SPDX-License-Identifier: LicenseRef-NCAA-2.9`. It does not replace the text.
+2. After verifying authority for all applicable roles, copy [LICENSE](LICENSE) intact. Add project, release, rights holders, lawful attribution and a monitored notice channel to accompanying records. The custom identifier is `SPDX-License-Identifier: LicenseRef-NCAA-2.10`. It does not replace the text.
 3. Present the important terms before use. Keep proportionate records of the notice and submission. Protect sensitive evidence.
 4. Include the license, credits and changes with distributions, including binary releases. Verify rights in all included components.
 5. Attach the declaration, and review changes in dependencies, routes, recipients and ownership. Use the [incident checklist](COMPLIANCE.md) when a problem arises.
 
-Only LICENSE states the software terms. Ordinary repository records can document informed submission. Review jurisdiction-specific requirements before adoption. Earlier licenses do not automatically change. The previous English edition remains at tag `NCAA-2.8`.
+Only LICENSE states the software terms. Ordinary repository records can document informed submission. Review jurisdiction-specific requirements before adoption. Earlier licenses do not automatically change. The previous English edition remains at tag `NCAA-2.9`.

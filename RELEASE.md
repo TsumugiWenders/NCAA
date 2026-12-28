@@ -1,34 +1,32 @@
-# NCAA 2.9 release notes
+# NCAA 2.10 release notes
 
 **Status** - Official stable edition
 
-[License text](https://github.com/TsumugiWenders/NCAA/blob/NCAA-2.9/LICENSE) | [Tagged source](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.9) | [Changes since 2.8](https://github.com/TsumugiWenders/NCAA/compare/NCAA-2.8...NCAA-2.9)
+[License text](https://github.com/TsumugiWenders/NCAA/blob/NCAA-2.10/LICENSE) | [Tagged source](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.10) | [Changes since 2.9](https://github.com/TsumugiWenders/NCAA/compare/NCAA-2.9...NCAA-2.10)
 
-## Personal and commercial use
+## Recovery after accidental use
 
-Players and individual developers may use and modify software privately for their own noncommercial purposes without formal audits or recordkeeping. Compliant commercial use is permitted. The ban on Claude and other Restricted Products applies in both cases from first NCAA introduction.
+For a good-faith mistake, stop affected operations immediately, disable the route, notify affected parties and remove all content and derivatives attributable to the incident. Keep lawful earlier work. Verify the cleanup and record the clean revision and recovery time. Eligible projects resume automatically without third-party approval under Sections 17.5-17.9.
 
-## Who decides whether to share source code?
-
-Section 11.1 clarifies that authors and rights holders decide within their authority whether to publish source code, share it selectively or keep it private. The choice does not change downstream licensing, attribution or restrictions on Claude and Anthropic.
+This covers mistakes such as model misselection or unexpected routing. Deliberate use, concealment and continued use after discovery do not qualify. Independent review still applies to malicious injection. See the [incident checklist](COMPLIANCE.md) for a record template.
 
 Earlier licenses and separate obligations do not automatically change. The complete English [license](LICENSE) governs. See the [compliance guide](COMPLIANCE.md).
 
 ## Version and integrity
 
-The official repository is [TsumugiWenders/NCAA](https://github.com/TsumugiWenders/NCAA). Tag `NCAA-2.9` identifies the stable edition. The license file uses UTF-8 without a byte order mark and LF line endings.
+The official repository is [TsumugiWenders/NCAA](https://github.com/TsumugiWenders/NCAA). Tag `NCAA-2.10` identifies the stable edition. The license file uses UTF-8 without a byte order mark and LF line endings.
 
 | Item | Value |
 | --- | --- |
-| Identifier | LicenseRef-NCAA-2.9 |
-| LICENSE SHA-256 | `A69D4C4DB2F5CAB661102E261796B8769577DD8CAD639E64DFBCB2D292B772EB` |
-| Previous tag | NCAA-2.8 |
+| Identifier | LicenseRef-NCAA-2.10 |
+| LICENSE SHA-256 | `F867945004EB85839366B32D7CB85596A4024948DC71129D32A846BBAE291836` |
+| Previous tag | NCAA-2.9 |
 
 From a trusted checkout, use PowerShell to inspect the tagged commit, compare the file and verify the digest.
 
 ```powershell
-git rev-list -1 NCAA-2.9
-git diff --exit-code NCAA-2.9 -- LICENSE
+git rev-list -1 NCAA-2.10
+git diff --exit-code NCAA-2.10 -- LICENSE
 Get-FileHash -LiteralPath LICENSE -Algorithm SHA256
 ```
 

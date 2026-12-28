@@ -1,5 +1,11 @@
 # Release history
 
+## NCAA 2.6
+
+- Start the project-wide ban at the first NCAA introduction. Preserve earlier completed work and dependencies without demanding proof of an AI-free history.
+- Align author assurances, upstream evidence, private development, acquisition rules and suspension with the same cutoff.
+- Preserve the independent-developer hosting exemption. No reset on migration or reintroduction. Prior grants remain separate.
+
 ## NCAA 2.5
 
 - Removed the seven-day outage deadline and three-year post-activity source hosting duty for independent individuals and non-corporate community teams, including those receiving donations or selling their own work.

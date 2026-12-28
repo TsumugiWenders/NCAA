@@ -1,14 +1,14 @@
-# NCAA 2.5 release notes
+# NCAA 2.6 release notes
 
 **Status** - Official stable edition
 
-[License text](https://github.com/TsumugiWenders/NCAA/blob/NCAA-2.5/LICENSE) | [Tagged source](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.5) | [Changes since 2.4](https://github.com/TsumugiWenders/NCAA/compare/NCAA-2.4...NCAA-2.5)
+[License text](https://github.com/TsumugiWenders/NCAA/blob/NCAA-2.6/LICENSE) | [Tagged source](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.6) | [Changes since 2.5](https://github.com/TsumugiWenders/NCAA/compare/NCAA-2.5...NCAA-2.6)
 
-## Independent developer relief
+## First NCAA introduction
 
-Sections 11.9 and 11.10 remove the seven-day repair deadline, mandatory fallback mirror, downtime extensions and three-year post-activity source hosting term for independent individual developers and non-corporate community teams. Donations or sales of their own work do not remove the exemption.
+The project-wide restriction starts when a project first adopts any NCAA edition or first uses covered material, whichever comes first. Keep a dated revision and an inventory of the actual dependencies. Pre-existing work can remain without proving a negative across the entire upstream history.
 
-Publish complete matching source and maintain access during active use, distribution or service. If a previously working link breaks, pause new distribution and take reasonable steps to restore access or retire that version. Companies and work commissioned by companies keep the original deadlines. Section 14.2 evidence retention is unchanged.
+Restricted tools must stop before introduction. Later processing, including automated routes and affected dependency builds, remains subject to the ban. The cutoff does not reset on a version change. Prior grants and third-party rights remain separate.
 
 ## Adoption
 
@@ -16,19 +16,19 @@ Existing grants do not automatically change. Review the [rights undertaking](CLA
 
 ## Version and integrity
 
-The official repository is [TsumugiWenders/NCAA](https://github.com/TsumugiWenders/NCAA). Tag `NCAA-2.5` identifies the stable edition. The license file uses UTF-8 without a byte order mark and LF line endings.
+The official repository is [TsumugiWenders/NCAA](https://github.com/TsumugiWenders/NCAA). Tag `NCAA-2.6` identifies the stable edition. The license file uses UTF-8 without a byte order mark and LF line endings.
 
 | Item | Value |
 | --- | --- |
-| Identifier | LicenseRef-NCAA-2.5 |
-| LICENSE SHA-256 | `E74684E798E51D30B745EAC44BBF8B6ACA68C045C67FF609BCA848F85CAE81CF` |
-| Previous tag | NCAA-2.4 |
+| Identifier | LicenseRef-NCAA-2.6 |
+| LICENSE SHA-256 | `8788236DECB769D91837FE32B12892623FA819986BA53A6A4605B4D83B40D47E` |
+| Previous tag | NCAA-2.5 |
 
 From a trusted checkout, use PowerShell to inspect the tagged commit, compare the file and verify the digest.
 
 ```powershell
-git rev-list -1 NCAA-2.5
-git diff --exit-code NCAA-2.5 -- LICENSE
+git rev-list -1 NCAA-2.6
+git diff --exit-code NCAA-2.6 -- LICENSE
 Get-FileHash -LiteralPath LICENSE -Algorithm SHA256
 ```
 

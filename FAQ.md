@@ -1,4 +1,4 @@
-# NCAA 2.5 examples
+# NCAA 2.6 examples
 
 | Situation | Result under the license |
 | --- | --- |
@@ -8,8 +8,8 @@
 | I share a normal gameplay screenshot, save or video. | Not automatically a Final Output. Check for embedded scripts, extracted assets or other protected content. |
 | I generate a paid dataset from game sessions. | A deliberate deliverable is not an incidental byproduct. Check Sections 4.5-4.9. |
 | I use a workshop platform. | Check its current terms. Section 10.3 is limited permission, not automatic platform clearance. |
-| A tool I used last year is acquired by Anthropic. | Earlier lawful use alone does not disqualify you. At actual closing, stop running even offline builds and stop relying on earlier outputs, including embedded generated code. Isolate and independently replace affected work before continuing. Later removal does not cure continued prohibited use. |
-| A new upstream version used Claude. | An unaffected locked build remains eligible if the affected version or maintenance path was never adopted. Rollback after adoption does not cure exclusion. |
+| Anthropic buys a tool I used. | Stop using it at transfer of control. Section 6.6 preserves outputs completed before first NCAA introduction. Section 9.3 applies to later outputs, even if made before the acquisition. |
+| A new upstream version used Claude. | Under 8.1 an unaffected locked build remains eligible if the affected version or maintenance path was never adopted. Rollback after adoption does not cure exclusion. |
 | A private employee contributes independently. | Affiliation alone is insufficient. Company direction, actual benefit, use of restricted tools or missing rights can block acceptance. |
 | Another model was trained with Claude labels. | Deliberate distillation or a material contribution to learned capability counts. Incidental overlap alone does not. Independent unrelated AI training is not categorically barred. |
 | I bought art or need a proprietary game. | Document lawful acquisition for independent third-party assets and the host. Publish your original editable work and lawful changes. Commissioned work requires sufficient rights. |
@@ -32,7 +32,10 @@
 | --- | --- |
 | A separate unchanged mod used Claude. Does installing it alongside mine merge the projects? | No. A shared game or load order alone does not merge eligibility. Check real functional dependencies separately. No exemption for public packs. |
 | Another team uses Claude on a shared platform. | No workplace-wide audit. Check whether the platform processes your Project with it or supplies results you adopt. |
-| Can I edit my own original code with Claude and then adopt NCAA? | No. Ownership does not satisfy the author commitment. Removing voluntary Claude edits does not restore eligibility. |
+| Can I use Claude before first NCAA introduction? | Yes, for eligibility under 2.6. Completed earlier code may stay. Stop all restricted processing before first introduction. Your rights to publish the code must still be verified. |
+| My dependency predates introduction and lacks AI logs. | No historical negative proof is required. Keep credible version evidence. Running a restricted model after introduction is still prohibited. |
+| An upstream build used Claude after my cutoff. | If you adopt that affected build, the use counts even if learned later. A release date by itself does not prove when the work happened. |
+| Does upgrading from 2.5 reset the date? | No. Use the original introduction date. Earlier grants and independent obligations are not automatically replaced. |
 | A malicious injection was removed. Must the innocent team identify and sue the attacker? | No. Limit review to the incident, cleanup, safeguards and risk. Independent review and formal clearance remain required. |
 | Can I license a port of my signed contribution separately? | Not if it preserves substantially the same protected expression and permits excluded use. Mere functional similarity is insufficient. |
 | Can Anthropic buy the copyright if it assumes the promises? | No. The signer must refuse or carve the rights out of the deal. |

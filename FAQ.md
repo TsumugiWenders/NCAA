@@ -1,9 +1,11 @@
-# NCAA 2.6 examples
+# NCAA 2.7 examples
 
 | Situation | Result under the license |
 | --- | --- |
+| Do I need to sign a CLA or use a signed commit? | No. Read the terms before intentionally submitting work for inclusion. Adoption by original owners works through affirmative designation. |
+| Someone sends a patch without seeing the terms. | Provide notice and obtain an affirmative reply or resubmission before merging. Silence is insufficient. |
 | I privately install unchanged mods and ask for unrelated game advice. | Sections 2.4-2.7 exempt private play from formal records. Unrelated advice without Material does not count. Using Claude to analyze mod files still violates the ban. |
-| I edit XML, translate text or compile a changed mod just for myself. | No publication or signed contribution form solely for private noncommercial use. Claude and the other product bans still apply. |
+| I edit XML, translate text or compile a changed mod just for myself. | No publication duty solely for private noncommercial use. Claude and the other product bans still apply. |
 | I send my modified files to a friend or publish a pack. | Complete ordinary checks and satisfy publication rules before sharing. |
 | I share a normal gameplay screenshot, save or video. | Not automatically a Final Output. Check for embedded scripts, extracted assets or other protected content. |
 | I generate a paid dataset from game sessions. | A deliberate deliverable is not an incidental byproduct. Check Sections 4.5-4.9. |
@@ -14,7 +16,7 @@
 | Another model was trained with Claude labels. | Deliberate distillation or a material contribution to learned capability counts. Incidental overlap alone does not. Independent unrelated AI training is not categorically barred. |
 | I bought art or need a proprietary game. | Document lawful acquisition for independent third-party assets and the host. Publish your original editable work and lawful changes. Commissioned work requires sufficient rights. |
 | We run an invite-only customer beta. | Publish by that point. Only controlled, isolated development testing solely for release preparation may precede publication. |
-| I want to release my signed contribution under MIT as well. | A parallel grant allowing excluded use conflicts with Section 13. Prior grants are not erased. Resolve conflicts before inclusion. |
+| I want to release my contribution under MIT as well. | A parallel grant allowing excluded use conflicts with Section 13. Prior grants are not erased. Resolve conflicts before inclusion. |
 | I sell my own mod and receive donations. | You still qualify under 11.9 if you work independently. Ordinary sales to businesses are distinct from company commissions. |
 | My community team's download link fails. | If eligible, pause new distribution and take reasonable steps to fix it or retire the version. No fixed repair deadline or standby mirror applies. |
 | I stopped distributing a version but still operate it as a service. | Keep its source accessible. Relief from post-activity hosting begins when your use, distribution and service of that version have all ended. |
@@ -32,13 +34,13 @@
 | --- | --- |
 | A separate unchanged mod used Claude. Does installing it alongside mine merge the projects? | No. A shared game or load order alone does not merge eligibility. Check real functional dependencies separately. No exemption for public packs. |
 | Another team uses Claude on a shared platform. | No workplace-wide audit. Check whether the platform processes your Project with it or supplies results you adopt. |
-| Can I use Claude before first NCAA introduction? | Yes, for eligibility under 2.6. Completed earlier code may stay. Stop all restricted processing before first introduction. Your rights to publish the code must still be verified. |
+| Can I use Claude before first NCAA introduction? | Yes, for eligibility under 2.7. Completed earlier code may stay. Stop all restricted processing before first introduction. Your rights to publish the code must still be verified. |
 | My dependency predates introduction and lacks AI logs. | No historical negative proof is required. Keep credible version evidence. Running a restricted model after introduction is still prohibited. |
 | An upstream build used Claude after my cutoff. | If you adopt that affected build, the use counts even if learned later. A release date by itself does not prove when the work happened. |
 | Does upgrading from 2.5 reset the date? | No. Use the original introduction date. Earlier grants and independent obligations are not automatically replaced. |
 | A malicious injection was removed. Must the innocent team identify and sue the attacker? | No. Limit review to the incident, cleanup, safeguards and risk. Independent review and formal clearance remain required. |
-| Can I license a port of my signed contribution separately? | Not if it preserves substantially the same protected expression and permits excluded use. Mere functional similarity is insufficient. |
-| Can Anthropic buy the copyright if it assumes the promises? | No. The signer must refuse or carve the rights out of the deal. |
+| Can I license a port of my contribution separately? | Not if it preserves substantially the same protected expression and permits excluded use. Mere functional similarity is insufficient. |
+| Can Anthropic buy the copyright if it assumes the promises? | No. The rights holder must refuse or carve the rights out of the deal. |
 | Can I sell a general report or generated software to Anthropic later? | No. The output restriction covers later supply regardless of the original customer. Require written onward restrictions from all controlled recipients, including end customers. |
 | A parent company acquires Anthropic. | Check actual control, group membership, products and cutoff dates under 9.3 and 9.6. A spin-off does not clear Claude. |
 | An old tag contains affected outputs. | Restrict public access to affected content you control. Keep lawful isolated evidence. Deleting only a tag may not remove access. |

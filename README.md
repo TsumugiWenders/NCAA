@@ -1,16 +1,20 @@
-# NCAA 2.6
+# NCAA 2.7
 
-**Official stable edition** | [View the tagged version](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.6)
+**Official stable edition** | [View the tagged version](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.7)
 
-[English license](LICENSE) | [Rights undertaking](CLA.md) | [Compliance and review](COMPLIANCE.md) | [Examples](FAQ.md) | [Release history](CHANGELOG.md) | [Official release notes](RELEASE.md)
+[English license](LICENSE) | [Compliance and review](COMPLIANCE.md) | [Examples](FAQ.md) | [Release history](CHANGELOG.md) | [Official release notes](RELEASE.md)
 
-NCAA 2.6 permits commercial use by eligible projects and requires free public source for the entire covered integrated work, including internal production. Personal, noncommercial edits kept solely for private play are exempt from publication. Its restrictions on recipients and use fall outside the [Open Source Definition](https://opensource.org/osd).
+NCAA 2.7 permits commercial use by eligible projects and requires free public source for the entire covered integrated work, including internal production. Personal, noncommercial edits kept solely for private play are exempt from publication. Its restrictions on recipients and use fall outside the [Open Source Definition](https://opensource.org/osd).
 
 **The cutoff is the first NCAA introduction.** Use the earlier of adopting any NCAA edition or using NCAA-covered material, including through dependencies. Keep a dated revision and dependency inventory. Earlier Claude or Anthropic tool use alone does not exclude a project. Existing code, documents and builds may stay. No proof of a completely AI-free past is required.
 
 From that point, even a single prohibited use for tests, documentation or an unrelated module can permanently exclude the project. Disable restricted tools and automated routes before entry. Changing versions or repositories does not restart the clock. See Sections 6.1, 6.5-6.7, 8.1 and 14.6.
 
-**Before adoption**, original authors and rights holders must sign the applicable commitments, including the ban on Claude editing their own Project code. Reject any copyright transfer to Anthropic. Do not supply it with final data products or software, even if originally made for general sale.
+## Contributing under NCAA 2.7
+
+Read the [full license](LICENSE), especially Sections 6, 9.5 and 13, before contributing. By intentionally submitting work for inclusion after notice, you accept the terms for the rights you control. No separate contributor agreement, signature or sign-off is required.
+
+You retain ownership and grant eligible recipients the applicable copyright and patent rights. Confirm authority, disclose prior grants and respect the ban on Claude and Anthropic products from first NCAA introduction. Do not authorize excluded use through another license or transfer covered copyright to Anthropic. Obtain any necessary employer or co-owner permission.
 
 If Anthropic acquires a tool, stop using the acquired tool and affected outputs under Section 9.3. Completed artifacts from before first NCAA introduction remain covered by Section 6.6.
 
@@ -25,10 +29,10 @@ Companies and company-commissioned projects retain both deadlines. Section 14.2 
 | Role | Before proceeding |
 | --- | --- |
 | Private player | Read the notices. You may install independent mods and make strictly private local changes without audit files or publication. Never send covered material to Claude. Stop affected use on credible warning. |
-| Developer or mod author | Check eligibility and rights. Obtain signed commitments for original contributions. Publish the whole covered work, including your integration code. |
+| Developer or mod author | Check eligibility and rights. Provide notice before submission and verify authority. Publish the whole covered work, including your integration code. |
 | Distributor | Verify the exact version, working source link, credits, notices, changes and public declaration. Public mod packs are outside the player exception. |
 | Commercial or hosted operator | Designate a compliance contact. Check controllers and recipients. Paid services must still publish source free of charge. |
-| Contributor or rights holder | Disclose prior grants. Do not make the same contribution available under another grant that allows excluded use. Check Section 13 before signing. |
+| Contributor or rights holder | Disclose prior grants. Do not make the same contribution available under another grant that allows excluded use. Read Section 13 before submitting. |
 
 ## Private play and public distribution
 
@@ -41,9 +45,9 @@ Companies and company-commissioned projects retain both deadlines. Section 14.2 
 ## Release checklist
 
 1. Determine the scope, first NCAA introduction, predecessor continuity and lawful third-party inputs. Confine any pre-entry review to Section 2.1. Complete the applicable checks before ordinary use.
-2. After obtaining signatures for all applicable roles, copy [LICENSE](LICENSE) intact. Add project, release, rights holders, lawful attribution and a monitored notice channel to accompanying records. The custom identifier is `SPDX-License-Identifier: LicenseRef-NCAA-2.6`. It does not replace the text.
-3. Present the important terms before use. Keep applicable acceptance records private. Keep the [signed undertakings](CLA.md) separate from the public tree.
+2. After verifying authority for all applicable roles, copy [LICENSE](LICENSE) intact. Add project, release, rights holders, lawful attribution and a monitored notice channel to accompanying records. The custom identifier is `SPDX-License-Identifier: LicenseRef-NCAA-2.7`. It does not replace the text.
+3. Present the important terms before use. Keep proportionate records of the notice and submission. Protect sensitive evidence.
 4. Publish the exact source, editable original assets, integration changes and build instructions by the first trigger in Section 11. Document independent host and asset requirements without unlawfully redistributing them.
 5. Test actual download and rebuilding, attach the declaration, and review changes in dependencies, routes, recipients and ownership. Use the [incident checklist](COMPLIANCE.md) when a problem arises.
 
-Only LICENSE states the software terms. Equivalent signed forms and private records may be used. Review jurisdiction-specific requirements before adoption. Earlier licenses do not automatically change. The previous English edition remains at tag `NCAA-2.5`.
+Only LICENSE states the software terms. Ordinary repository records can document informed submission. Review jurisdiction-specific requirements before adoption. Earlier licenses do not automatically change. The previous English edition remains at tag `NCAA-2.6`.

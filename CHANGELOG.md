@@ -1,5 +1,11 @@
 # Release history
 
+## NCAA 2.7
+
+- Removed the separate contributor agreement and mandatory contributor signatures. Section 13 now uses intentional submission after notice or affirmative adoption by an authorized owner.
+- Preserved rights checks, disclosure obligations, the introduction cutoff, product exclusions, parallel licensing and copyright transfer limits.
+- Prior grants and commitments are not automatically replaced. Previous tag: `NCAA-2.6`.
+
 ## NCAA 2.6
 
 - Start the project-wide ban at the first NCAA introduction. Preserve earlier completed work and dependencies without demanding proof of an AI-free history.

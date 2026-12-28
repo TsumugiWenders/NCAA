@@ -1,34 +1,32 @@
-# NCAA 2.6 release notes
+# NCAA 2.7 release notes
 
 **Status** - Official stable edition
 
-[License text](https://github.com/TsumugiWenders/NCAA/blob/NCAA-2.6/LICENSE) | [Tagged source](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.6) | [Changes since 2.5](https://github.com/TsumugiWenders/NCAA/compare/NCAA-2.5...NCAA-2.6)
+[License text](https://github.com/TsumugiWenders/NCAA/blob/NCAA-2.7/LICENSE) | [Tagged source](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.7) | [Changes since 2.6](https://github.com/TsumugiWenders/NCAA/compare/NCAA-2.6...NCAA-2.7)
 
-## First NCAA introduction
+## Contribution by informed submission
 
-The project-wide restriction starts when a project first adopts any NCAA edition or first uses covered material, whichever comes first. Keep a dated revision and an inventory of the actual dependencies. Pre-existing work can remain without proving a negative across the entire upstream history.
+NCAA 2.7 removes the separate contributor license agreement and mandatory signatures for adoption or contribution. A contributor who intentionally submits work for inclusion after notice accepts the applicable terms within their authority. Founding owners can adopt by affirmative designation.
 
-Restricted tools must stop before introduction. Later processing, including automated routes and affected dependency builds, remains subject to the ban. The cutoff does not reset on a version change. Prior grants and third-party rights remain separate.
+Keep the version, notice, submission and rights evidence. If prior notice or intent is unclear, request an affirmative reply or resubmission before merging. See the [compliance guide](COMPLIANCE.md).
 
-## Adoption
-
-Existing grants do not automatically change. Review the [rights undertaking](CLA.md) and [compliance guide](COMPLIANCE.md) before adopting this version. The complete English license governs.
+The restrictions on Claude and Anthropic from first NCAA introduction, parallel grants and copyright transfers remain. Earlier agreements and licenses do not automatically change. The complete English license governs.
 
 ## Version and integrity
 
-The official repository is [TsumugiWenders/NCAA](https://github.com/TsumugiWenders/NCAA). Tag `NCAA-2.6` identifies the stable edition. The license file uses UTF-8 without a byte order mark and LF line endings.
+The official repository is [TsumugiWenders/NCAA](https://github.com/TsumugiWenders/NCAA). Tag `NCAA-2.7` identifies the stable edition. The license file uses UTF-8 without a byte order mark and LF line endings.
 
 | Item | Value |
 | --- | --- |
-| Identifier | LicenseRef-NCAA-2.6 |
-| LICENSE SHA-256 | `8788236DECB769D91837FE32B12892623FA819986BA53A6A4605B4D83B40D47E` |
-| Previous tag | NCAA-2.5 |
+| Identifier | LicenseRef-NCAA-2.7 |
+| LICENSE SHA-256 | `9C0FAC682EE1B286095AC33720E2EA2BCB8305E926872C91A1939AFB5B57DE2C` |
+| Previous tag | NCAA-2.6 |
 
 From a trusted checkout, use PowerShell to inspect the tagged commit, compare the file and verify the digest.
 
 ```powershell
-git rev-list -1 NCAA-2.6
-git diff --exit-code NCAA-2.6 -- LICENSE
+git rev-list -1 NCAA-2.7
+git diff --exit-code NCAA-2.7 -- LICENSE
 Get-FileHash -LiteralPath LICENSE -Algorithm SHA256
 ```
 

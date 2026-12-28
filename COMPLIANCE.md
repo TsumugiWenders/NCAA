@@ -1,10 +1,18 @@
-# NCAA 2.6 compliance and incident guide
+# NCAA 2.7 compliance and incident guide
 
 Private players under Sections 2.4-2.7 do not maintain these files. Other participants should keep completed records private and publish only the release summary. Use Sections 14.2 and 14.4 for all evidence.
 
 ## Establish the cutoff
 
 Record the earliest adoption of any NCAA version or actual use of covered material, including indirect use. Capture a revision, lockfile or other credible evidence. Record active services and disable restricted routes before introduction. Review changes from this point. Missing older logs alone do not require a purge or suspension. Check publication rights independently.
+
+## Contribution notice
+
+Show the full license or a direct link before submission. A project may use the following notice alongside its contribution instructions.
+
+> By intentionally submitting this work for inclusion after notice of NCAA 2.7, you accept the applicable terms, grant the rights you control and confirm authority. Sections 6, 9.5 and 13 restrict Claude and Anthropic use, parallel grants and copyright transfers. No separate signature is required.
+
+Record the notice version, submission date, contributor, scope and authority using ordinary project records. If prior notice or intent is unclear, obtain an affirmative reply or resubmission. Keep sensitive details private. The separate controlled-delivery and incident-review rules still apply.
 
 ## Release record
 
@@ -16,7 +24,7 @@ Record the earliest adoption of any NCAA version or actual use of covered materi
 - Relevant model routes, provider evidence and actual shared-service participation only ____
 - Acquired tools, affected outputs from introduction through closing, cutoff and proof of isolation or replacement ____
 - Final data and software, processed derivatives, end customers, resellers, API or SaaS accounts and proof of onward restrictions ____
-- Founder, internal and external undertakings, authority, prior grants and conflicts ____
+- Adoption and submission records, notice version, authority, prior grants and conflicts ____
 - Original work, commissioned assets, independent exclusions and lawful acquisition ____
 - Controlled tests, first production or beta date, revision mapping and archive URL ____
 - Successful anonymous download, extraction, build check, notices and changes ____
@@ -64,6 +72,6 @@ Preserve evidence during disputes, anticipated disputes, investigations and hold
 
 Obtain binding written terms before controlled supply, including to end users and commercial API or SaaS customers. Record electronic acceptance and covered deliveries. Identify the outputs, recipient, beneficial buyers, parties, effective date and governing agreement. Adapt this example to the transaction.
 
-> For the identified Final Outputs, the recipient will not supply Anthropic as defined in NCAA 2.6, directly or indirectly, even through later sales of general data or software. Before any onward transfer the recipient will secure equivalent written obligations, even if originally purchasing solely for its own use. This covers later processed results that meet Section 4.8. The recipient will promptly report diversion and stop affected supply.
+> For the identified Final Outputs, the recipient will not supply Anthropic as defined in NCAA 2.7, directly or indirectly, even through later sales of general data or software. Before any onward transfer the recipient will secure equivalent written obligations, even if originally purchasing solely for its own use. This covers later processed results that meet Section 4.8. The recipient will promptly report diversion and stop affected supply.
 
-Authorized parties, signatures, scope and dates ____
+Authorized parties, evidence of acceptance, scope and dates ____

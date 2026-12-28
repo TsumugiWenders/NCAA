@@ -1,5 +1,5 @@
-NCAA License 2.6
-LicenseRef-NCAA-2.6
+NCAA License 2.7
+LicenseRef-NCAA-2.7
 
 IMPORTANT CONDITIONS
 
@@ -15,9 +15,10 @@ byproducts and limited platform distribution are addressed in 4.7 and
 
 Do not provide Anthropic with covered rights, Material or resulting data
 or software. After an acquisition, stop using acquired tools and their
-earlier outputs as specified in Section 9. Rights holders must sign the
-undertakings in Section 13. Read the complete terms before relying on this
-License.
+earlier outputs as specified in Section 9. Intentional submission after
+notice or affirmative adoption carries the commitments in Section 13. No
+separate contributor agreement or signature is required. Read the complete
+terms before relying on this License.
 
 1. Scope and definitions
 
@@ -69,7 +70,7 @@ ordinary grant.
 2.2 Before ordinary use, confirm that You and the Project qualify under
 Sections 4-9, complete the applicable initial review under 14.1 or
 2.4-2.5, and verify authority to meet the terms. Adoption of this License
-for original work requires the author conditions in 13.4-13.6. Later
+for original work requires the author conditions in 13.1-13.7. Later
 duties arise at their specified triggers. Subject to those conditions,
 each Licensor grants You a worldwide, nonexclusive, royalty-free license
 for the duration of applicable rights to use, reproduce, adapt, translate,
@@ -119,23 +120,24 @@ exercise of a right requiring this License. Silence, mere receipt or
 reading is insufficient. If You decline, do not exercise rights requiring
 permission. For controlled transactions retain proportionate evidence of
 notice and acceptance under 14.2. No visitor registration is required for
-public source access. Section 19.1 applies.
+public source access. Section 19.1 applies. Section 13 governs
+contribution and adoption without a separate signature.
 
 2.7 A Personal Player may privately edit and run lawfully obtained
 Material solely for that individual's own noncommercial play, including
 local XML patches, translations, texture edits, source changes and locally
 compiled mods. Section 2.5 applies. No source publication, release
-declaration, formal audit or signed contribution paperwork is required
-solely for that activity. Private backup under the player's exclusive
-control is allowed. Actual dependencies and integrations still count for
-eligibility. Never use Claude for editing or send Material for processing
-by Restricted Products. Public distribution, sharing modified files,
-customer testing, organizational use, paid work and hosted services do not
-qualify. All other applicable bans remain.
+declaration, formal audit or contribution paperwork is required solely for
+that activity. Private backup under the player's exclusive control is
+allowed. Actual dependencies and integrations still count for eligibility.
+Never use Claude for editing or send Material for processing by Restricted
+Products. Public distribution, sharing modified files, customer testing,
+organizational use, paid work and hosted services do not qualify. All
+other applicable bans remain.
 
 2.8 Before sharing modified files, contributing, distributing a pack or
 moving a private edit into any other nonexempt activity, satisfy the
-ordinary entry, history, signature and release duties. Review activity
+ordinary entry, history, contribution and release duties. Review activity
 from the Introduction Time, including private stages from that point.
 Publish corresponding source by the first nonexempt trigger under 11.1. A
 private label cannot cure previous prohibited use.
@@ -303,7 +305,7 @@ infrastructure.
 Project adopts any version of NCAA for its work or first incorporates,
 uses or relies on NCAA-covered material, directly or through a dependency.
 Private development and internal builds count. Mere inspection solely
-under 2.1 does not count. Publication, a later signature, a new
+under 2.1 does not count. Publication, later acceptance, a new
 contributor, changing versions, removal and reintroduction, or moving
 repositories cannot reset the time. A continuing Project under 8.3
 inherits its predecessor's time. An independent consumer of a dependency
@@ -476,7 +478,7 @@ document the reason and obtain any required permission before
 distributing.
 
 10.2 Prominently display author credits, designated attribution, original
-source if provided, NCAA 2.6 and the relevant source location on a release
+source if provided, NCAA 2.7 and the relevant source location on a release
 page, mod listing, credits screen, service interface or main
 documentation. Provide hosted users with the terms and important
 conditions before first use. Do not obscure provenance or imply
@@ -555,7 +557,7 @@ rights are missing, replace the component or refrain from the triggering
 activity. Source exceptions never waive eligibility checks.
 
 11.5 License the entire covered Integrated Work within Your authority
-directly to eligible recipients under NCAA 2.6. Respect compatible terms
+directly to eligible recipients under NCAA 2.7. Respect compatible terms
 on independent components. Provide a working public source URL without
 payment, registration or individual approval, with release and revision
 identifiers. Keep each version available while You use, distribute or
@@ -636,21 +638,25 @@ never override exclusions.
 
 13. Contributions and separate grants
 
-13.1 Except for private activity under 2.7, before merging any external
-contribution, including a commissioned asset, obtain a retained written or
-electronic signature identifying contributor, authority, Project, version,
-scope, date and the assurances in 13.2, 13.5 and 13.6. A signature may
-cover defined future submissions; reconfirm changed provenance or
-authority. Use the role allocations in 13.7. Signing this Section with the
-required details suffices. Do not merge unsigned, unverifiable or
-unresolved conflicting contributions.
+13.1 Before inviting or accepting a contribution, make the full NCAA 2.7
+text readily available and prominently explain the grant, Project-wide
+product restrictions and limits on separate licensing and copyright
+transfers. By knowingly and intentionally submitting identified work for
+inclusion after that notice, a contributor accepts the applicable terms of
+this License, including 9.5 and this Section, within their authority.
+Examples include a pull request, a patch sent for inclusion or a direct
+commit intended for integration. No separate contributor license
+agreement, signature, signed commit or sign-off line is required. Private
+activity under 2.7, silence, mere authorship, an unsolicited copy by
+someone else or discussion without an intent to contribute does not
+constitute submission.
 
 13.2 The contributor or rights holder agrees: Within my documented
 authority, I control or have approval for the rights I exercise and
 disclose prior grants, sources and restrictions. I meet the author
 conditions in 13.5, with any exceptions and clean revisions disclosed
 under 13.6. I retain my rights and license my rights in the identified
-contribution directly under NCAA 2.6, including Section 3. I will not
+contribution directly under NCAA 2.7, including Section 3. I will not
 authorize Anthropic, its representatives or excluded Projects to use that
 contribution or substantially the same protected expression through
 parallel public grants, dual licenses, waivers, public-domain dedications,
@@ -662,50 +668,54 @@ reject prohibited transfers, obtain written assumption before every
 permitted transfer, promptly report inaccuracies and assist remediation.
 Prior valid grants are not revoked.
 
-13.3 Before inclusion verify scope, signature, provenance and rights. Do
-not accept an original contribution already subject to an inconsistent
-parallel grant. Use Sections 8 and 11 for truly independent third-party
-components. Do not relabel commissioned work. Keep private signatures out
-of the public tree.
+13.3 Before inclusion, verify notice, scope, provenance and authority. If
+notice was missing, intent is unclear or the submitter disputes these
+terms, obtain informed affirmative acceptance, such as a reply or
+resubmission after notice, before merging. Do not merge unresolved
+conflicts, unverified rights or work subject to an inconsistent parallel
+grant. Apply Sections 8 and 11 to genuine independent components. Do not
+relabel commissioned work. Retain proportionate evidence of the version,
+notice, submission and authority under Section 14. Ordinary repository
+records may suffice.
 
-13.4 Except for private activity under 2.7, before designating original
-work as NCAA 2.6, obtain signed undertakings covering 9.5 and all of
-Section 13 from founding and internal rights holders and participating
-original authors for their respective roles. Obtain them before later
-additions are accepted. Record scope, authority, dates, beneficiaries and
-any necessary employer signatures. For a sole author, sign and retain a
-dated undertaking to eligible recipients to the extent legally effective.
-A license header alone is insufficient to establish an owner's promise.
-Downstream users may rely on the publisher's documented confirmation
-absent contrary evidence.
+13.4 By affirmatively designating their own work under NCAA 2.7 after
+notice, a founding author or rights holder accepts 9.5 and this Section in
+their applicable roles. A dated release or authorized commit identifying
+the work and license can record adoption. No separate form or signature is
+required. Verify consent and authority for internal, employee, third-party
+and commissioned work before inclusion. A designation by someone without
+authority cannot bind another owner. Do not infer acceptance from earlier
+releases or migrate prior contributions without sufficient rights.
+Downstream users may rely on documented publisher confirmation absent
+contrary evidence.
 
 13.5 From the Project's Introduction Time I will not use Claude or another
 Restricted Product to create, review, edit, refactor or otherwise modify
 Project code, including my own. I accept this as an adoption condition and
-a separate commitment even when exercising my own rights. I confirm
-compliance for my work from that time subject to 13.6. No promise about
-earlier tool use is required. Removing later prohibited work does not
-restore eligibility.
+a commitment under this License even when exercising my own rights. I
+confirm compliance for my work from that time subject to 13.6. No promise
+about earlier tool use is required. Removing later prohibited work does
+not restore eligibility.
 
 13.6 I identify the Project's Introduction Time and disclose relevant
 events from that point, including control changes, prohibited processing,
-malicious injection, cleanup and verified restoration. I may sign for
-otherwise eligible work including artifacts under 6.6, permitted cleanup
-under 9.4 or verified revisions under 18.6-18.7. I do not certify that
-disclosed events never occurred. No exception removes the obligation to
-establish authorship, authority and third-party rights.
+malicious injection, cleanup and verified restoration. I may submit or
+designate otherwise eligible work including artifacts under 6.6, permitted
+cleanup under 9.4 or verified revisions under 18.6-18.7. I do not certify
+that disclosed events never occurred. No exception removes the obligation
+to establish authorship, authority and third-party rights.
 
 13.7 Apply Sections 9.5 and 13 by role. Each actual creator assures
 provenance, disclosures and compliance with the ban on Restricted
 Products. Each rights holder grants only rights it controls and undertakes
 the licensing, acquisition and transfer restrictions, including authority
-for permitted platform distribution. Maintainers verify signatures,
-authority, releases and compliance records. Representatives act only
-within documented authority. Obtain all necessary roles separately where
-ownership and authorship differ. One signer may cover several roles with
-authority. An employee's signature alone does not convey employer rights.
-The limited platform permission in 10.3 does not authorize a competing
-license.
+for permitted platform distribution. Maintainers verify notice,
+acceptance, authority, releases and compliance records. Representatives
+act only within documented authority. When authorship and ownership
+differ, verify authority for each role. An authorized person may act in
+several roles. An employee's submission alone does not convey employer
+rights. The limited platform permission in 10.3 does not authorize a
+competing license.
 
 14. Declarations, records and confidential review
 
@@ -726,14 +736,14 @@ finding and any verified exception.
 14.2 Except for 2.4-2.5, keep operating evidence, including applicable
 notice records, by release for three years after its last use,
 distribution or service, whichever occurs last. Keep core declarations,
-signed grants and version provenance until six years after the latest of
-last reliance on that grant and last use, distribution or service across
-all releases it covers. Record dates and update retention when reliance
-resumes. Preserve relevant records during pending or reasonably
-anticipated disputes, investigations and lawful holds until resolved and
-ordinary periods have elapsed. Applicable law requiring earlier deletion
-prevails. Keep lawful redacted proof when possible. Do not collect
-unnecessary personal data or full prompt logs.
+submission, acceptance and grant records and version provenance until six
+years after the latest of last reliance on that grant and last use,
+distribution or service across all releases it covers. Record dates and
+update retention when reliance resumes. Preserve relevant records during
+pending or reasonably anticipated disputes, investigations and lawful
+holds until resolved and ordinary periods have elapsed. Applicable law
+requiring earlier deletion prevails. Keep lawful redacted proof when
+possible. Do not collect unnecessary personal data or full prompt logs.
 
 14.3 Except as provided in 2.4-2.5, a Licensor with specific grounds may
 request relevant evidence in writing, explaining the concern and scope.
@@ -798,11 +808,12 @@ independent compliant recipients.
 
 16.2 Subject to the applicable outage rules in 11.7 and 11.10, a
 procedural failure alone, such as missing credit, source, records,
-signatures or a missed review, suspends the affected ordinary rights until
-corrected and eligibility verified. Subject to 14.6, unresolved provenance
-requires the same pause. A missed check alone is not conclusive proof of
-prohibited use. Stop normal distribution, deployment and operation during
-suspension. Cure does not validate past violations or override 16.1.
+required notice or a missed review, suspends the affected ordinary rights
+until corrected and eligibility verified. Subject to 14.6, unresolved
+provenance requires the same pause. A missed check alone is not conclusive
+proof of prohibited use. Stop normal distribution, deployment and
+operation during suspension. Cure does not validate past violations or
+override 16.1.
 
 16.3 During a curable suspension, limited compliance permission under 16.5
 survives solely to preserve, correct and supply required source, notices
@@ -891,9 +902,9 @@ misselection, mere ignorance or an unsupported allegation is insufficient.
 18.2 A good-faith applicant not personally responsible for the prohibited
 conduct and an eligible reviewer may perform only necessary isolated
 forensic, cleanup and verification work pending decision. Preserve a
-timeline, diffs, authority records, signatures, routing evidence, cleanup
-inventory and reproducible rebuild results. Apply 14.4. Do not resume
-production or release during review.
+timeline, diffs, authority records, submission and acceptance records,
+routing evidence, cleanup inventory and reproducible rebuild results.
+Apply 14.4. Do not resume production or release during review.
 
 18.3 The applicant selects and pays an independent reviewer with
 documented expertise in software provenance and incident investigation.
@@ -995,7 +1006,7 @@ agreement or applicable legal rules.
 
 20. Version and license document
 
-20.1 Only NCAA 2.6 applies when selected. English is the sole controlling
+20.1 Only NCAA 2.7 applies when selected. English is the sole controlling
 text. Translations are informational. There is no automatic upgrade,
 choice of other variants or implied dual license. Companion documents do
 not independently license Material. Earlier releases do not change terms
@@ -1011,7 +1022,7 @@ the restrictions in Sections 4-6 for Material.
 
 20.3 The original license publisher or its expressly designated successor
 maintains official editions. This edition is identified by the LICENSE
-file at tag NCAA-2.6 in the publisher's original OpenSource-Licenses Git
+file at tag NCAA-2.7 in the publisher's original OpenSource-Licenses Git
 repository. Identify the publisher and distribute a trusted release
 reference with copies where available. For provenance checks, compare the
 commit and exact file digest through an independently trusted channel. A

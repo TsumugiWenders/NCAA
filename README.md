@@ -1,6 +1,6 @@
 # NCAA 2.11
 
-[![License: NCAA-2.11](badge.svg)](LICENSE)
+[![License: NCAA-2.11](badge.svg)](LICENSE) [![License: NCAA](badge-unversioned.svg)](LICENSE)
 
 **Official stable edition** | [View the tagged version](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.11)
 

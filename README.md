@@ -1,5 +1,7 @@
 # NCAA 2.11
 
+[![License: NCAA-2.11](badge.svg)](LICENSE)
+
 **Official stable edition** | [View the tagged version](https://github.com/TsumugiWenders/NCAA/tree/NCAA-2.11)
 
 [English license](LICENSE) | [Compliance and review](COMPLIANCE.md) | [Examples](FAQ.md) | [Release history](CHANGELOG.md) | [Official release notes](RELEASE.md)
